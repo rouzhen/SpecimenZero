@@ -36,9 +36,9 @@ public class PlayerMovement : MonoBehaviour
         playerStatus.position = transform.position;
 
         // Visual control
-        animator.SetBool("running", math.abs(rb.linearVelocityX) > 0);
-        animator.SetBool("jumping", !isGrounded && (rb.linearVelocityY > 0));
-        animator.SetBool("falling", !isGrounded && (rb.linearVelocityY <= 0));
+        animator.SetBool("run", math.abs(rb.linearVelocityX) > 0);
+        animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0));
+        animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0));
     }
 
     public void PlayerDie()

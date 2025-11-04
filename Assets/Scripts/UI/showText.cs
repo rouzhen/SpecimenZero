@@ -4,40 +4,39 @@ using UnityEngine;
 
 public class ShowTextOnTrigger : MonoBehaviour
 {
-    public TMP_Text textToShow; // Assign in Inspector (UI or world TMP)
+    public TMP_Text textToShow;
     public string playerTag = "Player"; // Tag your player
     public bool oneShot = true;
     public float fadeDuration = 1f;
     public PlayerStatus playerStatus;
 
     bool hasShown = false;
+    public float xThreshold = 0f; // set in Inspector when using X
+    public float yThreshold = 0f; // set in Inspector when using Y
 
     void Awake()
     {
         // set all to false
-        textToShow.gameObject.SetActive(false);
+        if (textToShow != null)
+        {
+            Color cc = textToShow.color;
+            cc.a = 0f;
+            textToShow.color = cc;
+        }
     }
 
     void Update()
     {
         //x-axis of player from player status SO
-        if (5 > playerStatus.x && playerStatus.x > 0)
+        if (playerStatus.x >= xThreshold && playerStatus.y >= yThreshold && hasShown == false)
         {
-            // start fade-in coroutine which will enable the object and lerp alpha
             hasShown = true;
             StartCoroutine(FadeInCoroutine());
-        }
-        else
-        {
-            hasShown = false;
-            textToShow.gameObject.SetActive(false);
         }
     }
 
     IEnumerator FadeInCoroutine()
     {
-        // make sure the object is active so we can change its color
-        textToShow.gameObject.SetActive(true);
 
         Color c = textToShow.color;
         c.a = 0f;

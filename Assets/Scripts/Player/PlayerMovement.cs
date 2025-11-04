@@ -1,6 +1,6 @@
 using System;
 using Unity.Mathematics;
-using UnityEditor.UI;
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
@@ -10,7 +10,8 @@ public class PlayerMovement : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
-    [NonSerialized] public bool disableMove = false;
+    [NonSerialized]
+    public bool disableMove = false;
 
     // PRIVATE
     private Rigidbody2D rb;
@@ -29,7 +30,6 @@ public class PlayerMovement : MonoBehaviour
         cd = gameObject.GetComponent<Collider2D>();
         sr = gameObject.GetComponent<SpriteRenderer>();
         animator = gameObject.GetComponent<Animator>();
-
     }
 
     void Update()
@@ -104,7 +104,6 @@ public class PlayerMovement : MonoBehaviour
         }
 
         rb.linearVelocity = v;
-
     }
 
     public void Facing(int dir)
@@ -118,9 +117,11 @@ public class PlayerMovement : MonoBehaviour
             sr.flipX = false;
         }
     }
+
     public void MoveCheck(int value)
     {
-        if (disableMove) return;
+        if (disableMove)
+            return;
         dir = value;
         Facing(dir);
         moving = dir != 0;

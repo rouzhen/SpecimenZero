@@ -31,6 +31,24 @@ public class CharacterSwap : MonoBehaviour
         StartCoroutine(SwapCoroutine());
     }
 
+    public void DropKey()
+    {
+        // Echo -> Void
+        if (!playerStatus.voidMode)
+        {
+            var keyPrefab = gameConstants.keyPrefab;
+
+            var pos = playerStatus.position;
+            var keyObj = Instantiate(keyPrefab, pos, Quaternion.identity);
+
+            var rb = keyObj.GetComponent<Rigidbody2D>();
+            rb.bodyType = RigidbodyType2D.Dynamic;
+
+            playerStatus.holdingKey = false;
+        }
+    }
+
+
     private IEnumerator SwapCoroutine()
     {
         playerStatus.voidMode = !playerStatus.voidMode;
@@ -38,7 +56,7 @@ public class CharacterSwap : MonoBehaviour
         var activePlayer = playerStatus.voidMode ? echo : vvoid;
         var nextPlayer = playerStatus.voidMode ? vvoid : echo;
 
-        // 스왑
+        // Swap
         activePlayer.SetActive(false);
         yield return null;
         nextPlayer.transform.position = playerStatus.position;

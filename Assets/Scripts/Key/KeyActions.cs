@@ -7,12 +7,16 @@ public class KeyActions : MonoBehaviour
 
     public void OnTriggerEnter2D(Collider2D other)
     {
-        //gameConstants.playerLayer에 걸렸으면...
-        if (!playerStatus.voidMode) CollectKey();
+        if (((1 << other.gameObject.layer) & gameConstants.playerLayer) != 0)
+        {
+            if (!playerStatus.voidMode)
+                CollectKey();
+        }
 
-        //gameConstants.groundLayer에 걸렸으면...
-        // BounceOff
+        if (((1 << other.gameObject.layer) & gameConstants.groundLayer) != 0)
+            BounceOff();
     }
+
     public void CollectKey()
     {
         playerStatus.holdingKey = true;
@@ -21,7 +25,11 @@ public class KeyActions : MonoBehaviour
 
     public void BounceOff()
     {
-        // 현재 위치에서 0.1 unit 위로 움직이고
-        // bodyType Static으로 변경
+        transform.position += Vector3.up * 0.1f;
+
+        var rb = GetComponent<Rigidbody2D>();
+        if (rb != null)
+            rb.bodyType = RigidbodyType2D.Static;
     }
+
 }

@@ -24,7 +24,6 @@ public class PlayerActions : MonoBehaviour
 
     public void DisableInput()
     {
-        Debug.Log("씨발이거실행은된거냐?");
         var rb = gameObject.GetComponent<Rigidbody2D>();
         rb.bodyType = RigidbodyType2D.Static;
 

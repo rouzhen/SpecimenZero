@@ -1,8 +1,10 @@
+using UnityEditor;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "GameConstants", menuName = "Scriptable Objects/GameConstants")]
 public class GameConstants : ScriptableObject
 {
+    [Header("Variables")]
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;
     public float maxSpeedX = 30f;
@@ -12,10 +14,23 @@ public class GameConstants : ScriptableObject
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
 
-    // LAYER
+    [Header("Layers")]
     public LayerMask groundLayer;
+    public LayerMask playerLayer;
+    public LayerMask trapLayer;
 
-    // Camera
+    [Header("Camera")]
+
     public float cameraSmoothSpeed = 5f;
     public Vector3 cameraOffset = Vector3.zero;
+
+    [Header("Game Events")]
+
+    public SimpleGameEvent onPlayerDie;
+    public SimpleGameEvent onGameRestart;
+    public SimpleGameEvent onGamePause;
+    public SimpleGameEvent onGameResume;
+
+    [Header("Prefabs")]
+    public GameObject keyPrefab;
 }

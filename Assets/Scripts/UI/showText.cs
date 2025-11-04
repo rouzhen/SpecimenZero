@@ -21,11 +21,16 @@ public class ShowTextOnTrigger : MonoBehaviour
     void Update()
     {
         //x-axis of player from player status SO
-        if (playerStatus.x > 0)
+        if (5 > playerStatus.x && playerStatus.x > 0)
         {
             // start fade-in coroutine which will enable the object and lerp alpha
             hasShown = true;
             StartCoroutine(FadeInCoroutine());
+        }
+        else
+        {
+            hasShown = false;
+            textToShow.gameObject.SetActive(false);
         }
     }
 

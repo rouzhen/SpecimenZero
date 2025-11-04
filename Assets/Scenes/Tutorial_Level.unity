@@ -317,7 +317,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &430031692
 RectTransform:
   m_ObjectHideFlags: 0
@@ -49050,6 +49050,7 @@ GameObject:
   - component: {fileID: 1007565006}
   - component: {fileID: 1007565005}
   - component: {fileID: 1007565004}
+  - component: {fileID: 1007565008}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -49144,6 +49145,23 @@ RectTransform:
   m_AnchoredPosition: {x: 221.79999, y: 125}
   m_SizeDelta: {x: 443.59998, y: 250}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1007565008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1007565003}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03207844ff414094886aa898cf6f004a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textToShow: {fileID: 430031693}
+  playerTag: Player
+  oneShot: 1
+  fadeDuration: 1
+  playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
 --- !u!1 &1250297078
 GameObject:
   m_ObjectHideFlags: 0
@@ -51205,6 +51223,28 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1560750458}
   m_CullTransparentMesh: 1
+--- !u!1 &1570122956 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5824617709075905835, guid: adfa178683282ca43b11148f70c090fa, type: 3}
+  m_PrefabInstance: {fileID: 2061635542}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1570122961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570122956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03207844ff414094886aa898cf6f004a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textToShow: {fileID: 0}
+  playerTag: Player
+  oneShot: 1
+  fadeDuration: 1
+  playerStatus: {fileID: 0}
 --- !u!1 &1749521984
 GameObject:
   m_ObjectHideFlags: 0
@@ -51474,7 +51514,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5824617709075905835, guid: adfa178683282ca43b11148f70c090fa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1570122961}
   m_SourcePrefab: {fileID: 100100000, guid: adfa178683282ca43b11148f70c090fa, type: 3}
 --- !u!1 &2077047455
 GameObject:

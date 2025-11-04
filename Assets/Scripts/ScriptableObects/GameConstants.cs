@@ -14,8 +14,16 @@ public class GameConstants : ScriptableObject
 
     // LAYER
     public LayerMask groundLayer;
+    public LayerMask playerLayer;
+    public LayerMask trapLayer;
 
     // Camera
     public float cameraSmoothSpeed = 5f;
     public Vector3 cameraOffset = Vector3.zero;
+
+    // Game Events
+    public SimpleGameEvent onPlayerDie;
+    public SimpleGameEvent onGameRestart;
+    public SimpleGameEvent onGamePause;
+    public SimpleGameEvent onGameResume;
 }

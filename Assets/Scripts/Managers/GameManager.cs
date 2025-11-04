@@ -1,32 +1,26 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.InputSystem;
 
 public class GameManager : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
-    // Private 
-    private GameObject player;
 
-    void Awake()
+    public void OnRestartGame()
     {
-        // 씬에서 "Player" 찾아서 연결
-        // 실패하면
-    }
-    public void DisableInput()
-    {
-        // 죽으면 Input 막기
-    }
+        // THIS FUNCTION SHOULD BE ONLY INVOKED BY EVENTLISTNER
+        // PLS DON'T CALL THIS FUNCTION VIA INSPECTOR OR CODE
 
-    public void RestartGame()
-    {
-        // Scene Load
+        // Reset player status
+        playerStatus.voidMode = false;
+        playerStatus.holdingKey = false;
+
+        // Reset Timescale
+        Time.timeScale = 1f;
+
+        // Scene Reload
+        var currentScene = SceneManager.GetActiveScene();
+        SceneManager.LoadScene(currentScene.buildIndex);
     }
-
-    public void PlayerDie()
-    {
-        // DisableInput() 하고
-        // Animation
-    }
-
-
 }

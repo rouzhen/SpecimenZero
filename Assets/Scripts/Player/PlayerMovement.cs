@@ -1,3 +1,4 @@
+using System;
 using Unity.Mathematics;
 using UnityEditor.UI;
 using UnityEngine;
@@ -9,6 +10,7 @@ public class PlayerMovement : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
+    [NonSerialized] public bool disableMove = false;
 
     // PRIVATE
     private Rigidbody2D rb;
@@ -37,8 +39,8 @@ public class PlayerMovement : MonoBehaviour
 
         // Visual control
         animator.SetBool("run", math.abs(rb.linearVelocityX) > 0);
-        animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0));
-        animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0));
+        // animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0));
+        // animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0));
     }
 
     public void PlayerDie()
@@ -48,6 +50,9 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        if (disableMove)
+            return;
+
         // Movement (x axis)
         if (moving)
             Move(dir);
@@ -115,6 +120,7 @@ public class PlayerMovement : MonoBehaviour
     }
     public void MoveCheck(int value)
     {
+        if (disableMove) return;
         dir = value;
         Facing(dir);
         moving = dir != 0;

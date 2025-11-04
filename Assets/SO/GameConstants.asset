@@ -16,10 +16,21 @@ MonoBehaviour:
   PlayerMaxSpeedX: 20
   maxSpeedX: 30
   PlayerJumpForce: 8
-  PlayerAttackForce: 20
   PlayerGroundCheckDistance: 0.8
-  PlayerDashForce: 15
-  flickerInterval: 0.1
+  flyAccel: 10
+  flyMaxSpeed: 10
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  trapLayer:
+    serializedVersion: 2
+    m_Bits: 64
+  cameraSmoothSpeed: 5
+  cameraOffset: {x: 0, y: 0, z: 0}
+  onPlayerDie: {fileID: 11400000, guid: 767b8fcff46d04d47bafabbff954c98c, type: 2}
+  onGameRestart: {fileID: 11400000, guid: 59cc5ae6ac381ec4ba675ca37f942be7, type: 2}
+  onGamePause: {fileID: 11400000, guid: 0ecc51762526ea3408be00b1f88596f0, type: 2}
+  onGameResume: {fileID: 11400000, guid: d84994bc180934f4890bfcb8ac833eaa, type: 2}

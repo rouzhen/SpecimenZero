@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: a46997ecd40a9b0479a68130784ba6c9
+guid: d8cddf66360e9d64c90ca20600e93ab6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6466681958913603457
-    second: Echo-running-1_0
+      213: 5021694443136076190
+    second: Echo-Running (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -51,7 +51,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 1080
+  spritePixelsToUnits: 820
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -100,23 +100,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Echo-running-1_0
+      name: Echo-Running (1)_0
       rect:
         serializedVersion: 2
-        x: 0
-        y: 0
-        width: 1080
-        height: 1080
+        x: 1150
+        y: 593
+        width: 580
+        height: 820
       alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+      pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 187f87ccaf44eb950800000000000000
-      internalID: 6466681958913603457
+      spriteID: e99cdad6d74a0b540800000000000000
+      internalID: 5021694443136076190
       vertices: []
       indices: 
       edges: []
@@ -125,7 +125,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: edbd369aac53f544f922158c55c2dc1b
+    spriteID: 15bd0453dbe2d1a49a89f5086c3e8902
     internalID: 0
     vertices: []
     indices: 
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Echo-running-1_0: 6466681958913603457
+      Echo-Running (1)_0: 5021694443136076190
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

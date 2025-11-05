@@ -54,8 +54,10 @@ public class PlayerMovement : MonoBehaviour
             return;
 
         // Movement (x axis)
-        if (moving)
-            Move(dir);
+        Move(dir);
+
+        // Fall
+        Fall();
 
         // Ground check & jump
         isGrounded = Physics2D.Raycast(
@@ -91,16 +93,21 @@ public class PlayerMovement : MonoBehaviour
 
     public void Move(int dir)
     {
+        // Debug.Log($"Dir value {dir}");
         var v = rb.linearVelocity;
         if (dir != 0)
         {
-            float targetVX = dir * gameConstants.maxSpeedX;
+            float targetVX = dir * gameConstants.PlayerMaxSpeedX;
             float accel = gameConstants.PlayerAccelX;
 
             v.x = Mathf.MoveTowards(v.x, targetVX, accel * Time.fixedDeltaTime);
 
-            if (Mathf.Abs(v.x) > gameConstants.maxSpeedX)
-                v.x = Mathf.Sign(v.x) * gameConstants.maxSpeedX;
+            if (Mathf.Abs(v.x) > gameConstants.PlayerMaxSpeedX)
+                v.x = Mathf.Sign(v.x) * gameConstants.PlayerMaxSpeedX;
+        }
+        else
+        {
+            v.x = Mathf.MoveTowards(v.x, 0f, gameConstants.PlayerDeccelX * Time.fixedDeltaTime);
         }
 
         rb.linearVelocity = v;
@@ -130,5 +137,16 @@ public class PlayerMovement : MonoBehaviour
     public void Jump(bool b)
     {
         jumpPressed = b;
+    }
+
+    public void Fall()
+    {
+        // Additional Gravity when falling (for smooth control)
+        var v = rb.linearVelocity;
+        if (v.y < 0)
+        {
+            v.y -= gameConstants.PlayerFallingForce * Time.fixedDeltaTime;
+        }
+        rb.linearVelocity = v;
     }
 }

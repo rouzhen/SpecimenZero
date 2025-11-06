@@ -10,9 +10,6 @@ public class PlayerMovement : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
-    [NonSerialized]
-    public bool disableMove = false;
-
     // PRIVATE
     private Rigidbody2D rb;
     private Collider2D cd;
@@ -50,7 +47,7 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (disableMove)
+        if (playerStatus.disableInput)
             return;
 
         // Movement (x axis)
@@ -127,7 +124,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void MoveCheck(int value)
     {
-        if (disableMove)
+        if (playerStatus.disableInput)
             return;
         dir = value;
         Facing(dir);

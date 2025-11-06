@@ -4,15 +4,20 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "GameConstants", menuName = "Scriptable Objects/GameConstants")]
 public class GameConstants : ScriptableObject
 {
-    [Header("Variables")]
+    [Header("Player-related Variables")]
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;
-    public float maxSpeedX = 30f;
+    public float PlayerDeccelX = 10f;
     public float PlayerJumpForce = 8f;
+    public float PlayerFallingForce = 5f;
+    public float PlayerInitialFallingSpeed = 5f;
     public float PlayerGroundCheckDistance = 0.8f;
 
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
+    [Header("Stage-specific Variables")]
+    public float MaxCorruptionTime = 10f;
+
 
     [Header("Layers")]
     public LayerMask groundLayer;
@@ -27,9 +32,11 @@ public class GameConstants : ScriptableObject
     [Header("Game Events")]
 
     public SimpleGameEvent onPlayerDie;
+    public SimpleGameEvent onEnableDeadUI;
     public SimpleGameEvent onGameRestart;
     public SimpleGameEvent onGamePause;
     public SimpleGameEvent onGameResume;
+    public FloatGameEvent onCorrupt;
 
     [Header("Prefabs")]
     public GameObject keyPrefab;

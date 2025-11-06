@@ -12,13 +12,16 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03608c35221c15844adc1c059727fb5a, type: 3}
   m_Name: GameConstants
   m_EditorClassIdentifier: 
-  PlayerAccelX: 20
-  PlayerMaxSpeedX: 20
-  maxSpeedX: 30
-  PlayerJumpForce: 8
+  PlayerAccelX: 100
+  PlayerMaxSpeedX: 4.5
+  PlayerDeccelX: 100
+  PlayerJumpForce: 7
+  PlayerFallingForce: 16
+  PlayerInitialFallingSpeed: 5.5
   PlayerGroundCheckDistance: 0.8
   flyAccel: 10
   flyMaxSpeed: 10
+  MaxCorruptionTime: 20
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -30,8 +33,10 @@ MonoBehaviour:
     m_Bits: 64
   cameraSmoothSpeed: 5
   cameraOffset: {x: 0, y: 0, z: 0}
-  onPlayerDie: {fileID: 11400000, guid: 767b8fcff46d04d47bafabbff954c98c, type: 2}
+  onPlayerDie: {fileID: 11400000, guid: e34a91ff4cb14aa4e927f900567f2dd5, type: 2}
+  onEnableDeadUI: {fileID: 11400000, guid: 767b8fcff46d04d47bafabbff954c98c, type: 2}
   onGameRestart: {fileID: 11400000, guid: 59cc5ae6ac381ec4ba675ca37f942be7, type: 2}
   onGamePause: {fileID: 11400000, guid: 0ecc51762526ea3408be00b1f88596f0, type: 2}
   onGameResume: {fileID: 11400000, guid: d84994bc180934f4890bfcb8ac833eaa, type: 2}
+  onCorrupt: {fileID: 11400000, guid: 67687a56078d53240bfd0777a12da5e5, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}

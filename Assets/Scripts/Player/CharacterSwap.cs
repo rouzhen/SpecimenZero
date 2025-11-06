@@ -28,12 +28,17 @@ public class CharacterSwap : MonoBehaviour
 
     public void Swap()
     {
+        if (playerStatus.disableInput) return;
         StartCoroutine(SwapCoroutine());
     }
 
     public void DropKey()
     {
+        if (playerStatus.disableInput) return;
         // Echo -> Void
+        if (!playerStatus.holdingKey)
+            return;
+
         if (!playerStatus.voidMode)
         {
             var keyPrefab = gameConstants.keyPrefab;
@@ -47,7 +52,6 @@ public class CharacterSwap : MonoBehaviour
             playerStatus.holdingKey = false;
         }
     }
-
 
     private IEnumerator SwapCoroutine()
     {

@@ -1,6 +1,5 @@
 using System;
 using Unity.Mathematics;
-using UnityEditor.UI;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
@@ -9,8 +8,6 @@ public class PlayerMovement : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
-
-    [NonSerialized] public bool disableMove = false;
 
     // PRIVATE
     private Rigidbody2D rb;
@@ -29,7 +26,6 @@ public class PlayerMovement : MonoBehaviour
         cd = gameObject.GetComponent<Collider2D>();
         sr = gameObject.GetComponent<SpriteRenderer>();
         animator = gameObject.GetComponent<Animator>();
-
     }
 
     void Update()
@@ -37,8 +33,26 @@ public class PlayerMovement : MonoBehaviour
         // Player Position Storing
         playerStatus.position = transform.position;
 
+        animator.SetBool("run", math.abs(rb.linearVelocityX) > 0.1);
+        // Jump Animation
+
+        if (!isGrounded)
+        {
+            if (rb.linearVelocityY > 0)
+            {
+                animator.SetBool("jump", true);
+            }
+            else
+            {
+                animator.SetBool("jump", false);
+            }
+        }
+        else
+        {
+            animator.SetBool("jump", false);
+        }
+
         // Visual control
-        animator.SetBool("run", math.abs(rb.linearVelocityX) > 0);
         // animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0));
         // animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0));
     }
@@ -50,12 +64,14 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (disableMove)
+        if (playerStatus.disableInput)
             return;
 
         // Movement (x axis)
-        if (moving)
-            Move(dir);
+        Move(dir);
+
+        // Fall
+        Fall();
 
         // Ground check & jump
         isGrounded = Physics2D.Raycast(
@@ -91,20 +107,24 @@ public class PlayerMovement : MonoBehaviour
 
     public void Move(int dir)
     {
+        // Debug.Log($"Dir value {dir}");
         var v = rb.linearVelocity;
         if (dir != 0)
         {
-            float targetVX = dir * gameConstants.maxSpeedX;
+            float targetVX = dir * gameConstants.PlayerMaxSpeedX;
             float accel = gameConstants.PlayerAccelX;
 
             v.x = Mathf.MoveTowards(v.x, targetVX, accel * Time.fixedDeltaTime);
 
-            if (Mathf.Abs(v.x) > gameConstants.maxSpeedX)
-                v.x = Mathf.Sign(v.x) * gameConstants.maxSpeedX;
+            if (Mathf.Abs(v.x) > gameConstants.PlayerMaxSpeedX)
+                v.x = Mathf.Sign(v.x) * gameConstants.PlayerMaxSpeedX;
+        }
+        else
+        {
+            v.x = Mathf.MoveTowards(v.x, 0f, gameConstants.PlayerDeccelX * Time.fixedDeltaTime);
         }
 
         rb.linearVelocity = v;
-
     }
 
     public void Facing(int dir)
@@ -118,9 +138,11 @@ public class PlayerMovement : MonoBehaviour
             sr.flipX = false;
         }
     }
+
     public void MoveCheck(int value)
     {
-        if (disableMove) return;
+        if (playerStatus.disableInput)
+            return;
         dir = value;
         Facing(dir);
         moving = dir != 0;
@@ -129,5 +151,16 @@ public class PlayerMovement : MonoBehaviour
     public void Jump(bool b)
     {
         jumpPressed = b;
+    }
+
+    public void Fall()
+    {
+        // Additional Gravity when falling (for smooth control)
+        var v = rb.linearVelocity;
+        if (v.y < 0)
+        {
+            v.y -= gameConstants.PlayerFallingForce * Time.fixedDeltaTime;
+        }
+        rb.linearVelocity = v;
     }
 }

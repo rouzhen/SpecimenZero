@@ -36,6 +36,9 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onGameRestart;
     public SimpleGameEvent onGamePause;
     public SimpleGameEvent onGameResume;
+    public SimpleGameEvent onSceneChange;
+    public SimpleGameEvent onKeyCollect;
+    public SimpleGameEvent onKeyDrop;
     public FloatGameEvent onCorrupt;
 
     [Header("Prefabs")]

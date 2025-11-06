@@ -125,37 +125,15 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Rendered-jumping-4_0
-      rect:
-        serializedVersion: 2
-        x: 1148
-        y: 1226
-        width: 57
-        height: 59
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ce30df307a9124a10800000000000000
-      internalID: 1892102998566175724
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Rendered-jumping-4_1
       rect:
         serializedVersion: 2
-        x: 1217
+        x: 1115
         y: 587
-        width: 566
-        height: 781
+        width: 734
+        height: 820
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -168,77 +146,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-4_2
-      rect:
-        serializedVersion: 2
-        x: 1120
-        y: 1180
-        width: 75
-        height: 35
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: b517bf3c6d0827970800000000000000
-      internalID: 8751198685833687387
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-4_3
-      rect:
-        serializedVersion: 2
-        x: 1162
-        y: 594
-        width: 148
-        height: 75
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 01668ddbb2376a960800000000000000
-      internalID: 7612898851822265872
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-4_4
-      rect:
-        serializedVersion: 2
-        x: 1703
-        y: 594
-        width: 146
-        height: 66
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: a94d1c46f24dd2310800000000000000
-      internalID: 1381993960691586202
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 596c578dfaf27ef43a0a8b17d2f6794c
     internalID: 0
     vertices: []
     indices: 

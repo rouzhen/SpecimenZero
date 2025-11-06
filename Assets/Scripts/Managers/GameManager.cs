@@ -1,6 +1,6 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -24,5 +24,13 @@ public class GameManager : MonoBehaviour
         // Scene Reload
         var currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.buildIndex);
+    }
+
+    public string nextSceneName;
+
+    public void onChangeScene()
+    {
+        SceneManager.LoadScene(nextSceneName);
+        return;
     }
 }

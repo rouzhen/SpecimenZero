@@ -21,7 +21,7 @@ MonoBehaviour:
   PlayerGroundCheckDistance: 0.8
   flyAccel: 10
   flyMaxSpeed: 10
-  MaxCorruptionTime: 3
+  MaxCorruptionTime: 20
   groundLayer:
     serializedVersion: 2
     m_Bits: 8

@@ -1,6 +1,5 @@
 using System;
 using Unity.Mathematics;
-
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.Rendering;
@@ -34,8 +33,26 @@ public class PlayerMovement : MonoBehaviour
         // Player Position Storing
         playerStatus.position = transform.position;
 
-        // Visual control
         animator.SetBool("run", math.abs(rb.linearVelocityX) > 0.1);
+        // Jump Animation
+
+        if (!isGrounded)
+        {
+            if (rb.linearVelocityY > 0)
+            {
+                animator.SetBool("jump", true);
+            }
+            else
+            {
+                animator.SetBool("jump", false);
+            }
+        }
+        else
+        {
+            animator.SetBool("jump", false);
+        }
+
+        // Visual control
         // animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0));
         // animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0));
     }

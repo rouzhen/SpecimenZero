@@ -18,6 +18,8 @@ public class PlayerMovement : MonoBehaviour
     private bool isGrounded = false;
     private bool jumpPressed = false;
     private bool moving = false;
+    private Vector2 boxCenter;
+    private Vector2 groundBoxSize;
 
     void Start()
     {
@@ -75,8 +77,13 @@ public class PlayerMovement : MonoBehaviour
         Fall();
 
         // Ground check & jump
-        isGrounded = Physics2D.Raycast(
-            transform.position,
+        boxCenter = new Vector2(cd.bounds.center.x, cd.bounds.min.y);
+        groundBoxSize = new Vector2(cd.bounds.size.x * gameConstants.PlayerGroundCheckBoxWidth, gameConstants.PlayerGroundCheckBoxHeight);
+
+        isGrounded = Physics2D.BoxCast(
+            boxCenter,
+            groundBoxSize,
+            0f,
             Vector2.down,
             gameConstants.PlayerGroundCheckDistance,
             gameConstants.groundLayer
@@ -163,5 +170,11 @@ public class PlayerMovement : MonoBehaviour
             v.y -= gameConstants.PlayerFallingForce * Time.fixedDeltaTime;
         }
         rb.linearVelocity = v;
+    }
+
+    void OnDrawGizmos()
+    {
+        Gizmos.color = isGrounded ? Color.green : Color.red;
+        Gizmos.DrawWireCube(boxCenter, groundBoxSize);
     }
 }

@@ -13,10 +13,12 @@ public class PlayerStatus : ScriptableObject
     {
         get { return position.y; }
     }
-    
+
     [Header("Needs Reset When Restarts")]
     public bool voidMode = false;
     public bool holdingKey = false;
+    public bool disableInput = false;
+    public float Corruption = 0;
 
     [Header("Player Progression Tracking")]
     public string currentLevel = "";

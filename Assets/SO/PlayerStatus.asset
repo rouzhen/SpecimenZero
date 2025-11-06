@@ -12,7 +12,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73b350d083feceb4abb43d8d7352edd4, type: 3}
   m_Name: PlayerStatus
   m_EditorClassIdentifier: 
-  position: {x: 6.384129, y: -1.4677262, z: 0}
+  position: {x: 14.622157, y: -0.46554688, z: 0}
   voidMode: 0
-  holdingKey: 0
+  holdingKey: 1
+  disableInput: 0
+  Corruption: 0.43333298
   currentLevel: 

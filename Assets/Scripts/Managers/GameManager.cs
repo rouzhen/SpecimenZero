@@ -15,6 +15,8 @@ public class GameManager : MonoBehaviour
         // Reset player status
         playerStatus.voidMode = false;
         playerStatus.holdingKey = false;
+        playerStatus.Corruption = 0f;
+        playerStatus.disableInput = false;
 
         // Reset Timescale
         Time.timeScale = 1f;

@@ -28,11 +28,13 @@ public class CharacterSwap : MonoBehaviour
 
     public void Swap()
     {
+        if (playerStatus.disableInput) return;
         StartCoroutine(SwapCoroutine());
     }
 
     public void DropKey()
     {
+        if (playerStatus.disableInput) return;
         // Echo -> Void
         if (!playerStatus.holdingKey)
             return;

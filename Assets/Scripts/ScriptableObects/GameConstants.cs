@@ -12,6 +12,8 @@ public class GameConstants : ScriptableObject
     public float PlayerFallingForce = 5f;
     public float PlayerInitialFallingSpeed = 5f;
     public float PlayerGroundCheckDistance = 0.8f;
+    public float PlayerGroundCheckBoxWidth = 0.8f;
+    public float PlayerGroundCheckBoxHeight = 0.05f;
 
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
@@ -36,6 +38,9 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onGameRestart;
     public SimpleGameEvent onGamePause;
     public SimpleGameEvent onGameResume;
+    public SimpleGameEvent onSceneChange;
+    public SimpleGameEvent onKeyCollect;
+    public SimpleGameEvent onKeyDrop;
     public FloatGameEvent onCorrupt;
 
     [Header("Prefabs")]

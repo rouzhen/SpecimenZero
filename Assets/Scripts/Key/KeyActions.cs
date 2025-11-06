@@ -20,6 +20,7 @@ public class KeyActions : MonoBehaviour
     public void CollectKey()
     {
         playerStatus.holdingKey = true;
+        gameConstants.onKeyCollect.Raise();
         gameObject.SetActive(false);
     }
 

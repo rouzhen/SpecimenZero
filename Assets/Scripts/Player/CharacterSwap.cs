@@ -41,6 +41,8 @@ public class CharacterSwap : MonoBehaviour
 
         if (!playerStatus.voidMode)
         {
+            gameConstants.onKeyDrop.Raise();
+
             var keyPrefab = gameConstants.keyPrefab;
 
             var pos = playerStatus.position;

@@ -38,5 +38,8 @@ MonoBehaviour:
   onGameRestart: {fileID: 11400000, guid: 59cc5ae6ac381ec4ba675ca37f942be7, type: 2}
   onGamePause: {fileID: 11400000, guid: 0ecc51762526ea3408be00b1f88596f0, type: 2}
   onGameResume: {fileID: 11400000, guid: d84994bc180934f4890bfcb8ac833eaa, type: 2}
+  onSceneChange: {fileID: 11400000, guid: eec9967ea8ae5e442a6f11d824b9b2a0, type: 2}
+  onKeyCollect: {fileID: 11400000, guid: bc26d66a7c2cfb94fad194b6dd7e1f5b, type: 2}
+  onKeyDrop: {fileID: 11400000, guid: 566c7b573fa8d0044a139003f614a1e6, type: 2}
   onCorrupt: {fileID: 11400000, guid: 67687a56078d53240bfd0777a12da5e5, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}

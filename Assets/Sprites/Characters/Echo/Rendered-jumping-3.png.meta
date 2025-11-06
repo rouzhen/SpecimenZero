@@ -131,10 +131,10 @@ TextureImporter:
       name: Rendered-jumping-3_0
       rect:
         serializedVersion: 2
-        x: 1177
-        y: 1492
-        width: 53
-        height: 45
+        x: 1160
+        y: 798
+        width: 640
+        height: 860
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -149,121 +149,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-3_1
-      rect:
-        serializedVersion: 2
-        x: 1208
-        y: 797
-        width: 576
-        height: 814
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e9ae592de5c7fb120800000000000000
-      internalID: 2431799070505167518
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-3_2
-      rect:
-        serializedVersion: 2
-        x: 1157
-        y: 1437
-        width: 55
-        height: 34
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 276099ad288bf92e0800000000000000
-      internalID: -2116770427688122766
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-3_3
-      rect:
-        serializedVersion: 2
-        x: 1428
-        y: 577
-        width: 16
-        height: 203
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e30be37be45cf7e40800000000000000
-      internalID: 5656456598873092158
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-3_4
-      rect:
-        serializedVersion: 2
-        x: 1479
-        y: 632
-        width: 21
-        height: 136
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7a0c7c7bcce9590d0800000000000000
-      internalID: -3416650140196814681
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Rendered-jumping-3_5
-      rect:
-        serializedVersion: 2
-        x: 1534
-        y: 607
-        width: 26
-        height: 174
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4df5f37f36a842ae0800000000000000
-      internalID: -1574981807718309932
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 0c3eaa1e925719f499eeae6fbea5550d
     internalID: 0
     vertices: []
     indices: 
@@ -274,11 +164,6 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Rendered-jumping-3_0: 5333098613290504840
-      Rendered-jumping-3_1: 2431799070505167518
-      Rendered-jumping-3_2: -2116770427688122766
-      Rendered-jumping-3_3: 5656456598873092158
-      Rendered-jumping-3_4: -3416650140196814681
-      Rendered-jumping-3_5: -1574981807718309932
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

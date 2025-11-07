@@ -482,6 +482,16 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
+  - first: {x: -1, y: 2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 6
+      m_TileSpriteIndex: 6
+      m_TileMatrixIndex: 5
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
   - first: {x: -4, y: 3, z: 0}
     second:
       serializedVersion: 2
@@ -516,7 +526,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: f069531a174ead44584b68a33d31cee3, type: 2}
   - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 0194ee1d6b4fd514693208771a79b2d2, type: 2}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: 11400000, guid: 38652ab43c1bff0428632853c7732863, type: 2}
   - m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 602bfdf67ddea74438cb1d70ab3f08d5, type: 2}
@@ -577,7 +587,7 @@ Tilemap:
     m_Data: {fileID: -2464266514383608195, guid: a0f4ff733a6685144b1906da9320f80b, type: 3}
   - m_RefCount: 2
     m_Data: {fileID: -4977721373819348528, guid: a0f4ff733a6685144b1906da9320f80b, type: 3}
-  - m_RefCount: 1
+  - m_RefCount: 2
     m_Data: {fileID: 7953296568139915108, guid: a0f4ff733a6685144b1906da9320f80b, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 1958745200148787322, guid: a0f4ff733a6685144b1906da9320f80b, type: 3}
@@ -716,8 +726,26 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
+  - m_RefCount: 1
+    m_Data:
+      e00: -0.9978642
+      e01: 0.0065570865
+      e02: 0.06499508
+      e03: 0
+      e10: -0.00831396
+      e11: -0.9996071
+      e12: -0.026797526
+      e13: 0
+      e20: -0.06479368
+      e21: 0.02728064
+      e22: -0.9975271
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
   m_TileColorArray:
-  - m_RefCount: 46
+  - m_RefCount: 47
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -840,7 +868,7 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &7642265204651282086
+--- !u!114 &4937089830970760102
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

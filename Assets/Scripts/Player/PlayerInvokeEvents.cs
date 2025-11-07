@@ -3,9 +3,9 @@ using UnityEngine;
 public class PlayerInvokeEvents : MonoBehaviour
 {
     public GameConstants gameConstants;
-    public void InvokePlayerDie()
+    public void InvokeEnableDeadUI()
     {
-        gameConstants.onPlayerDie.Raise();
+        gameConstants.onEnableDeadUI.Raise();
     }
 
     public void InvokeRestartGame()

@@ -1,0 +1,18 @@
+using UnityEngine;
+
+public class Corruption : MonoBehaviour
+{
+    public GameConstants gameConstants;
+    public PlayerStatus playerStatus;
+
+    void FixedUpdate()
+    {
+        if (playerStatus.Corruption > 1)
+        {
+            gameConstants.onPlayerDie.Raise();
+            return;
+        }
+        playerStatus.Corruption += Time.fixedDeltaTime * (1f / gameConstants.MaxCorruptionTime);
+        gameConstants.onCorrupt.Raise(playerStatus.Corruption);
+    }
+}

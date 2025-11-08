@@ -5,7 +5,6 @@ public class VoidMovement : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
-    [NonSerialized] public bool disableMove;
 
     private Vector2 inputDir;
     private Rigidbody2D rb;
@@ -25,7 +24,7 @@ public class VoidMovement : MonoBehaviour
     }
     void FixedUpdate()
     {
-        if (disableMove)
+        if (playerStatus.disableInput)
             return;
         Fly();
     }

@@ -864,7 +864,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &272775475
 RectTransform:
   m_ObjectHideFlags: 0
@@ -88855,6 +88855,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
+  nextSceneName: 
 --- !u!4 &1697759801
 Transform:
   m_ObjectHideFlags: 0

@@ -1,6 +1,6 @@
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 public class UIController : MonoBehaviour
 {
@@ -17,6 +17,8 @@ public class UIController : MonoBehaviour
     public GameObject gameUI;
     public GameObject infoUI;
     public GameObject pauseUI;
+
+    public GameObject deadUI;
 
     [Header("Book UI - Left Page")]
     public TextMeshProUGUI txtInstructions;
@@ -43,9 +45,14 @@ public class UIController : MonoBehaviour
     void Awake()
     {
         // Hide all panels initially
-        if (gameUI) gameUI.SetActive(true);
-        if (infoUI) infoUI.SetActive(false);
-        if (pauseUI) pauseUI.SetActive(false);
+        if (gameUI)
+            gameUI.SetActive(true);
+        if (infoUI)
+            infoUI.SetActive(false);
+        if (pauseUI)
+            pauseUI.SetActive(false);
+        if (deadUI)
+            deadUI.SetActive(false);
 
         // Get the mute button's image component
         if (muteButton != null)
@@ -57,19 +64,54 @@ public class UIController : MonoBehaviour
 
     void SetupButtonListeners()
     {
-        if (pauseButton) pauseButton.onClick.AddListener(OnPauseButtonClicked);
-        if (muteButton) muteButton.onClick.AddListener(OnMuteButtonClicked);
-        if (bookButton) bookButton.onClick.AddListener(OnBookButtonClicked);
-        if (continueButton) continueButton.onClick.AddListener(OnContinueButtonClicked);
-        if (restartButton) restartButton.onClick.AddListener(OnRestartButtonClicked);
-        if (returnToMainButton) returnToMainButton.onClick.AddListener(OnReturnToMainButtonClicked);
+        if (pauseButton)
+            pauseButton.onClick.AddListener(OnPauseButtonClicked);
+        if (muteButton)
+            muteButton.onClick.AddListener(OnMuteButtonClicked);
+        if (bookButton)
+            bookButton.onClick.AddListener(OnBookButtonClicked);
+        if (continueButton)
+            continueButton.onClick.AddListener(OnContinueButtonClicked);
+        if (restartButton)
+            restartButton.onClick.AddListener(OnRestartButtonClicked);
+        if (returnToMainButton)
+            returnToMainButton.onClick.AddListener(OnReturnToMainButtonClicked);
     }
 
     public void OnEnableUI()
     {
-        if (gameUI) gameUI.SetActive(true);
-        if (infoUI) infoUI.SetActive(false);
-        if (pauseUI) pauseUI.SetActive(false);
+        if (gameUI)
+            gameUI.SetActive(true);
+        if (infoUI)
+            infoUI.SetActive(false);
+        if (pauseUI)
+            pauseUI.SetActive(false);
+        if (deadUI)
+            deadUI.SetActive(false);
+    }
+
+    public void OnDeadUI()
+    {
+        if (gameUI)
+            gameUI.SetActive(false);
+        if (infoUI)
+            infoUI.SetActive(false);
+        if (pauseUI)
+            pauseUI.SetActive(false);
+        if (deadUI)
+            deadUI.SetActive(true);
+    }
+
+    public void OnKeyCollected()
+    {
+        // set to one
+        txtKeyCounter.text = "1/1"; // Placeholder - implement actual logic to update key count
+    }
+
+    public void OnKeyDropped()
+    {
+        // set to zero
+        txtKeyCounter.text = "0/1"; // Placeholder - implement actual logic to update key count
     }
 
     // === BUTTON HANDLERS ===
@@ -119,14 +161,18 @@ public class UIController : MonoBehaviour
         if (isPaused)
         {
             Time.timeScale = 0f;
-            if (pauseUI) pauseUI.SetActive(true);
-            if (gameUI) gameUI.SetActive(false);
+            if (pauseUI)
+                pauseUI.SetActive(true);
+            if (gameUI)
+                gameUI.SetActive(false);
         }
         else
         {
             Time.timeScale = 1f;
-            if (pauseUI) pauseUI.SetActive(false);
-            if (gameUI) gameUI.SetActive(true);
+            if (pauseUI)
+                pauseUI.SetActive(false);
+            if (gameUI)
+                gameUI.SetActive(true);
         }
     }
 
@@ -165,28 +211,41 @@ public class UIController : MonoBehaviour
         }
     }
 
-    public void UpdateBookInfo(string levelName, int keysCollected, int totalKeys, int orbsCollected, int totalOrbs)
+    public void UpdateBookInfo(
+        string levelName,
+        int keysCollected,
+        int totalKeys,
+        int orbsCollected,
+        int totalOrbs
+    )
     {
-        if (txtLevelName) txtLevelName.text = levelName;
-        if (txtKeyCounter) txtKeyCounter.text = $"{keysCollected}/{totalKeys}";
-        if (txtMemoryOrbCounter) txtMemoryOrbCounter.text = $"{orbsCollected}/{totalOrbs}";
+        if (txtLevelName)
+            txtLevelName.text = levelName;
+        if (txtKeyCounter)
+            txtKeyCounter.text = $"{keysCollected}/{totalKeys}";
+        if (txtMemoryOrbCounter)
+            txtMemoryOrbCounter.text = $"{orbsCollected}/{totalOrbs}";
     }
 
     public void SetBookInstructions(string instructions, string keybinds)
     {
-        if (txtInstructions) txtInstructions.text = instructions;
-        if (txtKeybinds) txtKeybinds.text = keybinds;
+        if (txtInstructions)
+            txtInstructions.text = instructions;
+        if (txtKeybinds)
+            txtKeybinds.text = keybinds;
     }
 
     // === HUD COUNTER UPDATES ===
 
     public void UpdateKeyCounter(int collected, int total)
     {
-        if (keyCounterText) keyCounterText.text = $"{collected}/{total}";
+        if (keyCounterText)
+            keyCounterText.text = $"{collected}/{total}";
     }
 
     public void UpdateMemoryOrbCounter(int collected, int total)
     {
-        if (memoryOrbCounterText) memoryOrbCounterText.text = $"{collected}/{total}";
+        if (memoryOrbCounterText)
+            memoryOrbCounterText.text = $"{collected}/{total}";
     }
 }

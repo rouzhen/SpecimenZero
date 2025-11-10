@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Key
+  - Echo
+  - Void
   layers:
   - Default
   - TransparentFX
@@ -50,6 +52,9 @@ TagManager:
     locked: 0
   - name: Player_Obstacles
     uniqueID: 2472316399
+    locked: 0
+  - name: Fog
+    uniqueID: 1148010175
     locked: 0
   m_RenderingLayers:
   - Default

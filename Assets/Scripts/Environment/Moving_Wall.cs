@@ -28,6 +28,7 @@ public class Moving_Wall : MonoBehaviour
 
     }
     public void StartClosing()
+    // to be referenced later if we want a condition to be set b4 wall close? eg after picking up 1st memory orb
     {
         closing = true;
     }

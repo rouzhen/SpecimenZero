@@ -11,11 +11,9 @@ public class GreenTileButton : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (!other.CompareTag("Player")) return;
-
+        if (!other.CompareTag("Echo")) return;
+        
         openingWall.SetActive(false); //disables parent and children
 
-        // Optional: one-shot trigger
-        GetComponent<Collider2D>().enabled = false;
     }
 }

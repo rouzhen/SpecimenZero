@@ -55,6 +55,7 @@ public class PlayerMovement : MonoBehaviour
         }
 
         // Visual control
+        animator.SetBool("isGrounded", isGrounded);
         animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0.1));
         animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0.1));
 

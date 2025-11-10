@@ -5,7 +5,7 @@ public class Moving_Wall : MonoBehaviour
 {
     public Transform startPoint;        
     public Transform endPoint;          
-    public float speed = 2f;
+    public float speed = 0.2f;
     public bool autoStart = true;       // set true to begin moving immediately, false to wait
     bool closing;
     Rigidbody2D rb;

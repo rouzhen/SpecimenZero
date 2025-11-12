@@ -53,7 +53,6 @@ public class CrumbleBridgeTile : MonoBehaviour
 
             rb.gravityScale = 1f;          
 
-            Destroy(gameObject, 3f);
         }
     }
 }

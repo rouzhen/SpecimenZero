@@ -4,7 +4,7 @@ using System.Collections;
 public class CrumbleBridgeTile : MonoBehaviour
 {
     [SerializeField] private float crumbleDelay = 1.5f;  // Wait 1.5 seconds before falling
-    [SerializeField] private float fallSpeed = 5f;        // How fast it falls
+    [SerializeField] private float fallSpeed = 2f;        // How fast it falls
 
     private bool isPlayerOnTile = false;
     private bool hasFallen = false;

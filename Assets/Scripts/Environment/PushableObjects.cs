@@ -12,11 +12,6 @@ public class PushableObjects : MonoBehaviour
         {
             playerAnimator.SetBool("isPushing", true);
         }
-        // else if (collision.collider.CompareTag("Void"))
-        // {
-        //     playerAnimator.SetBool("isPushing", false);
-        //     Physics2D.IgnoreCollision(collision.collider, GetComponent<Collider2D>(), true);
-        // }
     }
 
     // Called every physics frame while collision persists:

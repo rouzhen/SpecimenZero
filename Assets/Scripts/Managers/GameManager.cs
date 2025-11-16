@@ -6,6 +6,9 @@ public class GameManager : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+    public string nextSceneName;
+    public int level; // 0 for Tutorial!
+
 
     void Start()
     {
@@ -29,7 +32,6 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene(currentScene.buildIndex);
     }
 
-    public string nextSceneName;
 
     public void onChangeScene()
     {

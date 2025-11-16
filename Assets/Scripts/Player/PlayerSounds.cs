@@ -12,30 +12,42 @@ public class PlayerSounds : MonoBehaviour
 
     public void PlayJumpSFX()
     {
-        audioSource.PlayOneShot(soundSources.jumping);
+        audioSource.PlayOneShot(soundSources.Jumping);
+    }
+    public void PlayDieSFX()
+    {
+        audioSource.PlayOneShot(soundSources.Dying);
+    }
+    public void PlayKeyDropSFX()
+    {
+        audioSource.PlayOneShot(soundSources.KeyDrop);
+    }
+    public void PlayKeyCollectSFX()
+    {
+        audioSource.PlayOneShot(soundSources.KeyCollect);
     }
 
     public void PlayRunSFX()
     {
-        if (soundSources.running.Length == 0) return;
-        AudioClip clip = soundSources.running[runningIndex];
+        if (soundSources.Running.Length == 0) return;
+        AudioClip clip = soundSources.Running[runningIndex];
         audioSource.PlayOneShot(clip);
-        runningIndex = (runningIndex + 1) % soundSources.running.Length;
+        runningIndex = (runningIndex + 1) % soundSources.Running.Length;
     }
 
     public void PlayFloatSFX()
     {
-        if (soundSources.floating.Length == 0) return;
-        AudioClip clip = soundSources.floating[floatingIndex];
+        if (soundSources.Floating.Length == 0) return;
+        AudioClip clip = soundSources.Floating[floatingIndex];
         audioSource.PlayOneShot(clip);
-        floatingIndex = (floatingIndex + 1) % soundSources.floating.Length;
+        floatingIndex = (floatingIndex + 1) % soundSources.Floating.Length;
     }
 
     public void PlayPushSFX()
     {
-        if (soundSources.pushing.Length == 0) return;
-        AudioClip clip = soundSources.pushing[pushingIndex];
+        if (soundSources.Pushing.Length == 0) return;
+        AudioClip clip = soundSources.Pushing[pushingIndex];
         audioSource.PlayOneShot(clip);
-        pushingIndex = (pushingIndex + 1) % soundSources.pushing.Length;
+        pushingIndex = (pushingIndex + 1) % soundSources.Pushing.Length;
     }
 }

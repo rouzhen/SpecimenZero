@@ -12,12 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00a08cc52c017f64a8b2e82b23fa8179, type: 3}
   m_Name: SoundSources
   m_EditorClassIdentifier: 
-  jumping: {fileID: 8300000, guid: da2eea48da1e8654a8a768ee5c0cac2d, type: 3}
-  floating: {fileID: 0}
-  swapping: {fileID: 0}
-  pushing: {fileID: 0}
-  running:
+  Jumping: {fileID: 8300000, guid: da2eea48da1e8654a8a768ee5c0cac2d, type: 3}
+  Swapping: {fileID: 8300000, guid: 5f869b4f48287f941b18652c86fb2dd1, type: 3}
+  Dying: {fileID: 8300000, guid: 6e1cb5db094cc8d45b798e8e016488b9, type: 3}
+  Floating:
+  - {fileID: 8300000, guid: b2997af18c38d9b40822c405fbb32c11, type: 3}
+  - {fileID: 8300000, guid: 20141a9ed72c9304086a34f36593b735, type: 3}
+  - {fileID: 8300000, guid: a755625cdb8a5b2459e9feddbe959dac, type: 3}
+  - {fileID: 8300000, guid: ae671c32ec355434bbd3f2babda1de67, type: 3}
+  Pushing:
+  - {fileID: 8300000, guid: 4bdc4a5fcc7ce46438c47c4344ab5082, type: 3}
+  Running:
   - {fileID: 8300000, guid: 7fdd272de3241ca499e92853ac518ebc, type: 3}
   - {fileID: 8300000, guid: 60bf6f35d6a5db84791edd2cb6151531, type: 3}
   - {fileID: 8300000, guid: dc6582ecaf58d254d9c2cf280ea22658, type: 3}
   - {fileID: 8300000, guid: c293d6afa4ab70c44809d1615049ad9b, type: 3}
+  KeyCollect: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
+  KeyDrop: {fileID: 8300000, guid: bd497ff0248482b408b099dc8c5fa086, type: 3}
+  DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
+  DoorClosing: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
+  UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
+  InGameBGM: {fileID: 8300000, guid: 04955b8e8c0869f47877538976ee4b5e, type: 3}
+  MainMenuBGM: {fileID: 0}

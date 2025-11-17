@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: SoundSources
   m_EditorClassIdentifier: 
   Jumping: {fileID: 8300000, guid: da2eea48da1e8654a8a768ee5c0cac2d, type: 3}
-  Swapping: {fileID: 8300000, guid: 5f869b4f48287f941b18652c86fb2dd1, type: 3}
+  Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
   Dying: {fileID: 8300000, guid: 6e1cb5db094cc8d45b798e8e016488b9, type: 3}
   Floating:
-  - {fileID: 8300000, guid: b2997af18c38d9b40822c405fbb32c11, type: 3}
+  - {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
   - {fileID: 8300000, guid: 20141a9ed72c9304086a34f36593b735, type: 3}
   - {fileID: 8300000, guid: a755625cdb8a5b2459e9feddbe959dac, type: 3}
   - {fileID: 8300000, guid: ae671c32ec355434bbd3f2babda1de67, type: 3}
@@ -32,5 +32,5 @@ MonoBehaviour:
   DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   DoorClosing: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
-  InGameBGM: {fileID: 8300000, guid: 04955b8e8c0869f47877538976ee4b5e, type: 3}
-  MainMenuBGM: {fileID: 0}
+  InGameBGM: {fileID: 8300000, guid: a4a2618878b05de4d832629c1b71b318, type: 3}
+  MainMenuBGM: {fileID: 8300000, guid: 04955b8e8c0869f47877538976ee4b5e, type: 3}

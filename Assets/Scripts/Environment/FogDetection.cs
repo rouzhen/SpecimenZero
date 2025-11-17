@@ -7,8 +7,6 @@ public class FogDetection : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (!other.CompareTag("Void") && !other.CompareTag("Player") && !other.CompareTag("Echo"))
-            return;
         fogCount++;
         if (fogCount == 1)
         {
@@ -19,8 +17,6 @@ public class FogDetection : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D other)
     {
-        if (!other.CompareTag("Void") && !other.CompareTag("Player") && !other.CompareTag("Echo"))
-            return;
         fogCount = Mathf.Max(0, fogCount - 1);
         if (fogCount == 0)
         {

@@ -9,19 +9,21 @@ public class PlayerSounds : MonoBehaviour
     private int floatingIndex = 0;
     private int pushingIndex = 0;
 
-
     public void PlayJumpSFX()
     {
         audioSource.PlayOneShot(soundSources.Jumping);
     }
+
     public void PlayDieSFX()
     {
         audioSource.PlayOneShot(soundSources.Dying);
     }
+
     public void PlayKeyDropSFX()
     {
         audioSource.PlayOneShot(soundSources.KeyDrop);
     }
+
     public void PlayKeyCollectSFX()
     {
         audioSource.PlayOneShot(soundSources.KeyCollect);
@@ -29,7 +31,8 @@ public class PlayerSounds : MonoBehaviour
 
     public void PlayRunSFX()
     {
-        if (soundSources.Running.Length == 0) return;
+        if (soundSources.Running.Length == 0)
+            return;
         AudioClip clip = soundSources.Running[runningIndex];
         audioSource.PlayOneShot(clip);
         runningIndex = (runningIndex + 1) % soundSources.Running.Length;
@@ -37,15 +40,18 @@ public class PlayerSounds : MonoBehaviour
 
     public void PlayFloatSFX()
     {
-        if (soundSources.Floating.Length == 0) return;
+        if (soundSources.Floating.Length == 0)
+            return;
         AudioClip clip = soundSources.Floating[floatingIndex];
         audioSource.PlayOneShot(clip);
+        // this will cycle through the floating sounds
         floatingIndex = (floatingIndex + 1) % soundSources.Floating.Length;
     }
 
     public void PlayPushSFX()
     {
-        if (soundSources.Pushing.Length == 0) return;
+        if (soundSources.Pushing.Length == 0)
+            return;
         AudioClip clip = soundSources.Pushing[pushingIndex];
         audioSource.PlayOneShot(clip);
         pushingIndex = (pushingIndex + 1) % soundSources.Pushing.Length;

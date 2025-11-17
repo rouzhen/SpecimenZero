@@ -45,3 +45,8 @@ MonoBehaviour:
   onKeyDrop: {fileID: 11400000, guid: 566c7b573fa8d0044a139003f614a1e6, type: 2}
   onCorrupt: {fileID: 11400000, guid: 67687a56078d53240bfd0777a12da5e5, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
+  isMuted: 0
+  BGMMixer: {fileID: 3644096737452886084, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
+  SFXMixer: {fileID: -5838380600755507281, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
+  MusicVolume: 1
+  SFXVolume: 1

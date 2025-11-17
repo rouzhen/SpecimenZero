@@ -14,11 +14,6 @@ public class UIController : MonoBehaviour
     public GameObject instructionsUI;
     public GameObject optionsUI;
 
-    [Header("Options UI")]
-    public Button optionsReturnButton;
-    public Slider musicSlider;
-    public Slider sfxSlider;
-
     [Header("In Game Panels")]
     public GameObject gameUI;
     public GameObject infoUI;
@@ -137,8 +132,15 @@ public class UIController : MonoBehaviour
     {
         if (infoUI)
         {
-            bool isActive = infoUI.activeSelf;
-            infoUI.SetActive(!isActive);
+            infoUI.SetActive(true);
+        }
+    }
+
+    public void HideBookUI()
+    {
+        if (infoUI)
+        {
+            infoUI.SetActive(false);
         }
     }
 

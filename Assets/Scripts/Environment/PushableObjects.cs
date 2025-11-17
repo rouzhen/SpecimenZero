@@ -4,11 +4,9 @@ using UnityEngine;
 
 public class PushableObjects : MonoBehaviour
 {
-    public Animator playerAnimator;
-
+    private Animator playerAnimator;
     void Awake()
     {
-        //find the animator component on the player
         playerAnimator = GameObject.FindGameObjectWithTag("Echo").GetComponent<Animator>();
     }
 

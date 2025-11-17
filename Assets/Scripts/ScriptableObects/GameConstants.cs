@@ -1,5 +1,6 @@
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.Audio;
 
 [CreateAssetMenu(fileName = "GameConstants", menuName = "Scriptable Objects/GameConstants")]
 public class GameConstants : ScriptableObject
@@ -44,6 +45,11 @@ public class GameConstants : ScriptableObject
     [Header("Prefabs")]
     public GameObject keyPrefab;
 
-    [Header("UI Events")]
+    [Header("UI")]
     public bool isMuted = false;
+    [Header("Sounds")]
+    public AudioMixerGroup BGMMixer;
+    public AudioMixerGroup SFXMixer;
+    public float MusicVolume = 1f;
+    public float SFXVolume = 1f;
 }

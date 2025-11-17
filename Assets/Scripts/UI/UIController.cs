@@ -9,7 +9,17 @@ public class UIController : MonoBehaviour
     public TextMeshProUGUI keyCounterText;
     public TextMeshProUGUI memoryOrbCounterText;
 
-    [Header("Panels")]
+    [Header("Main Menu Panels")]
+    public GameObject mainMenuUI;
+    public GameObject instructionsUI;
+    public GameObject optionsUI;
+
+    [Header("Options UI")]
+    public Button optionsReturnButton;
+    public Slider musicSlider;
+    public Slider sfxSlider;
+
+    [Header("In Game Panels")]
     public GameObject gameUI;
     public GameObject infoUI;
     public GameObject pauseUI;
@@ -33,7 +43,7 @@ public class UIController : MonoBehaviour
 
     void Awake()
     {
-        // Hide all panels initially
+        // Hide all panels initially except main menu
         if (gameUI)
             gameUI.SetActive(true);
         if (infoUI)
@@ -42,6 +52,12 @@ public class UIController : MonoBehaviour
             pauseUI.SetActive(false);
         if (deadUI)
             deadUI.SetActive(false);
+        if (mainMenuUI)
+            mainMenuUI.SetActive(true);
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(false);
 
         isMuted = false;
     }
@@ -162,5 +178,42 @@ public class UIController : MonoBehaviour
     {
         if (memoryOrbCounterText)
             memoryOrbCounterText.text = $"{collected}/{total}";
+    }
+
+    // === MAIN MENU ===
+
+    public void ShowMainMenuInstructions()
+    {
+        if (mainMenuUI)
+            mainMenuUI.SetActive(false);
+
+        if (optionsUI)
+            optionsUI.SetActive(false);
+        if (instructionsUI)
+            instructionsUI.SetActive(true);
+    }
+
+    public void ShowMainMenuOptions()
+    {
+        if (mainMenuUI)
+            mainMenuUI.SetActive(false);
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(true);
+    }
+
+    // I have this instead of just reusing GameManager's ReturnToMainMenu()
+    // because if we just load a new scene, the button press sound wont be heard
+    // THIS CHECKS FOR OnMainMenuReturn event
+    // DO NOT CONFUSE IT WITH OnReturnToMainMenu event
+    public void ShowMainMenu()
+    {
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(false);
+        if (mainMenuUI)
+            mainMenuUI.SetActive(true);
     }
 }

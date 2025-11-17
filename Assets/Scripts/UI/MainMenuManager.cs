@@ -1,7 +1,7 @@
-using UnityEngine;
-using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 using TMPro;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class MainMenuManager : MonoBehaviour
 {
@@ -30,81 +30,6 @@ public class MainMenuManager : MonoBehaviour
     private void Awake()
     {
         LoadSettings();
-        SetupButtonListeners();
-        ShowMainMenu();
-    }
-
-    void SetupButtonListeners()
-    {
-        // Main Menu Buttons
-        if (playButton) playButton.onClick.AddListener(OnPlayButtonClicked);
-        if (instructionsButton) instructionsButton.onClick.AddListener(OnInstructionsButtonClicked);
-        if (optionsButton) optionsButton.onClick.AddListener(OnOptionsButtonClicked);
-        if (quitButton) quitButton.onClick.AddListener(OnQuitButtonClicked);
-
-        // Instructions Return Button
-        if (instructionsReturnButton) instructionsReturnButton.onClick.AddListener(ShowMainMenu);
-
-        // Options UI
-        if (optionsReturnButton) optionsReturnButton.onClick.AddListener(ShowMainMenu);
-        if (musicSlider) musicSlider.onValueChanged.AddListener(OnMusicVolumeChanged);
-        if (sfxSlider) sfxSlider.onValueChanged.AddListener(OnSFXVolumeChanged);
-    }
-
-    // === NAVIGATION ===
-
-    void ShowMainMenu()
-    {
-        if (mainMenuUI) mainMenuUI.SetActive(true);
-        if (instructionsUI) instructionsUI.SetActive(false);
-        if (optionsUI) optionsUI.SetActive(false);
-    }
-
-    void ShowInstructions()
-    {
-        if (mainMenuUI) mainMenuUI.SetActive(false);
-        if (instructionsUI) instructionsUI.SetActive(true);
-        if (optionsUI) optionsUI.SetActive(false);
-    }
-
-    void ShowOptions()
-    {
-        if (mainMenuUI) mainMenuUI.SetActive(false);
-        if (instructionsUI) instructionsUI.SetActive(false);
-        if (optionsUI) optionsUI.SetActive(true);
-    }
-
-    // === BUTTON HANDLERS ===
-
-    void OnPlayButtonClicked()
-    {
-        if (!string.IsNullOrEmpty(gameSceneName))
-        {
-            SceneManager.LoadScene(gameSceneName);
-        }
-        else
-        {
-            Debug.LogWarning("Game scene name not set!");
-        }
-    }
-
-    void OnInstructionsButtonClicked()
-    {
-        ShowInstructions();
-    }
-
-    void OnOptionsButtonClicked()
-    {
-        ShowOptions();
-    }
-
-    void OnQuitButtonClicked()
-    {
-#if UNITY_EDITOR
-        UnityEditor.EditorApplication.isPlaying = false;
-#else
-        Application.Quit();
-#endif
     }
 
     // === OPTIONS HANDLERS ===
@@ -136,8 +61,10 @@ public class MainMenuManager : MonoBehaviour
         float sfxVolume = PlayerPrefs.GetFloat("SFXVolume", 0.5f);
 
         // Set slider values
-        if (musicSlider) musicSlider.value = musicVolume;
-        if (sfxSlider) sfxSlider.value = sfxVolume;
+        if (musicSlider)
+            musicSlider.value = musicVolume;
+        if (sfxSlider)
+            sfxSlider.value = sfxVolume;
 
         // Apply volumes to AudioManager
         AudioManager audioManager = AudioManager.Instance;

@@ -22,4 +22,7 @@ public class PlayerStatus : ScriptableObject
 
     [Header("Player Progression Tracking")]
     public string currentLevel = "";
+
+    [Header("Environment Interaction Tracking")]
+    public bool inFog = false;
 }

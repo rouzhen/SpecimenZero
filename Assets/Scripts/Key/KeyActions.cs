@@ -32,5 +32,4 @@ public class KeyActions : MonoBehaviour
         if (rb != null)
             rb.bodyType = RigidbodyType2D.Static;
     }
-
 }

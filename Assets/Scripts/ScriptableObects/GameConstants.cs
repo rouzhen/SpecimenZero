@@ -17,9 +17,9 @@ public class GameConstants : ScriptableObject
 
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
+
     [Header("Stage-specific Variables")]
     public float MaxCorruptionTime = 10f;
-
 
     [Header("Layers")]
     public LayerMask groundLayer;
@@ -27,12 +27,10 @@ public class GameConstants : ScriptableObject
     public LayerMask trapLayer;
 
     [Header("Camera")]
-
     public float cameraSmoothSpeed = 5f;
     public Vector3 cameraOffset = Vector3.zero;
 
     [Header("Game Events")]
-
     public SimpleGameEvent onPlayerDie;
     public SimpleGameEvent onEnableDeadUI;
     public SimpleGameEvent onGameRestart;
@@ -45,4 +43,7 @@ public class GameConstants : ScriptableObject
 
     [Header("Prefabs")]
     public GameObject keyPrefab;
+
+    [Header("UI Events")]
+    public bool isMuted = false;
 }

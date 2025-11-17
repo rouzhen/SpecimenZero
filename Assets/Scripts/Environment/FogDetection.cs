@@ -13,7 +13,7 @@ public class FogDetection : MonoBehaviour
         if (fogCount == 1)
         {
             playerStatus.inFog = true;
-            Debug.Log("inFog = true");
+            // Debug.Log("inFog = true");
         }
     }
 
@@ -25,7 +25,7 @@ public class FogDetection : MonoBehaviour
         if (fogCount == 0)
         {
             playerStatus.inFog = false;
-            Debug.Log("inFog = false");
+            // Debug.Log("inFog = false");
         }
     }
 }

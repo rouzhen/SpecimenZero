@@ -6,6 +6,12 @@ public class PushableObjects : MonoBehaviour
 {
     public Animator playerAnimator;
 
+    void Awake()
+    {
+        //find the animator component on the player
+        playerAnimator = GameObject.FindGameObjectWithTag("Echo").GetComponent<Animator>();
+    }
+
     void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.collider.CompareTag("Echo"))

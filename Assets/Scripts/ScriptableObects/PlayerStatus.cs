@@ -25,4 +25,7 @@ public class PlayerStatus : ScriptableObject
 
     [Header("Environment Interaction Tracking")]
     public bool inFog = false;
+
+    [Header("Cut Scene Event")]
+    public string eventName = "Test1";
 }

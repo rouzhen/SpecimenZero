@@ -23,6 +23,7 @@ public class SoundSources : ScriptableObject
 
     [Header("UI SFX")]
     public AudioClip UIInteraction;
+    public AudioClip DialogueInteraction;
 
     [Header("BG SFX")]
     public AudioClip InGameBGM;

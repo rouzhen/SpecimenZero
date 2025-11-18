@@ -179,7 +179,7 @@ MonoBehaviour:
   m_text: "W Jump / Float up\nA Move Left \nS Crouch / Float down\nD Move right\nE
     Swap Echo / Void"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9f1e0aa5f7d41b946b9533e50ec44025, type: 2}
   m_sharedMaterial: {fileID: 3136453653908063577, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -245,7 +245,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &24209441

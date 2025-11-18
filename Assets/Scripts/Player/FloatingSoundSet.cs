@@ -7,13 +7,8 @@ public class FloatingSoundSet : MonoBehaviour
     public SoundSources soundSources;
     void Awake()
     {
-        if (playerStatus.voidMode)
-        {
-            floatingAudioSource.clip = soundSources.Floating;
-            floatingAudioSource.loop = true;
-
-        }
-
+        floatingAudioSource.clip = soundSources.Floating;
+        floatingAudioSource.loop = true;
     }
 
     public void PlayFloatSFX()

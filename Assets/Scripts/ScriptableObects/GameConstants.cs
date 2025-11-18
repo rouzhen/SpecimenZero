@@ -42,6 +42,11 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onKeyDrop;
     public FloatGameEvent onCorrupt;
     public SimpleGameEvent onPlayerSwap;
+    public SimpleGameEvent onPlayerRun;
+    public SimpleGameEvent onPlayerStopRunning;
+    public SimpleGameEvent onPlayerJump;
+    public SimpleGameEvent onButtonPushed;
+    public SimpleGameEvent onFogOff;
 
     [Header("Prefabs")]
     public GameObject keyPrefab;

@@ -4,7 +4,11 @@ using UnityEngine;
 
 public class PushableObjects : MonoBehaviour
 {
-    public Animator playerAnimator;
+    private Animator playerAnimator;
+    void Awake()
+    {
+        playerAnimator = GameObject.FindGameObjectWithTag("Echo").GetComponent<Animator>();
+    }
 
     void OnCollisionEnter2D(Collision2D collision)
     {
@@ -12,11 +16,6 @@ public class PushableObjects : MonoBehaviour
         {
             playerAnimator.SetBool("isPushing", true);
         }
-        // else if (collision.collider.CompareTag("Void"))
-        // {
-        //     playerAnimator.SetBool("isPushing", false);
-        //     Physics2D.IgnoreCollision(collision.collider, GetComponent<Collider2D>(), true);
-        // }
     }
 
     // Called every physics frame while collision persists:

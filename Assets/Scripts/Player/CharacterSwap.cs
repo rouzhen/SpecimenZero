@@ -22,19 +22,27 @@ public class CharacterSwap : MonoBehaviour
 
         // Init Status
         playerStatus.voidMode = false;
+        playerStatus.inFog = false;
         echo.SetActive(!playerStatus.voidMode);
         vvoid.SetActive(playerStatus.voidMode);
     }
 
     public void Swap()
     {
-        if (playerStatus.disableInput) return;
+        // prevents players from swapping to echo when in dark fog
+        // if player is in void mode and in fog, do not allow swap
+        if (playerStatus.voidMode == true && playerStatus.inFog == true)
+            return;
+
+        if (playerStatus.disableInput)
+            return;
         StartCoroutine(SwapCoroutine());
     }
 
     public void DropKey()
     {
-        if (playerStatus.disableInput) return;
+        if (playerStatus.disableInput)
+            return;
         // Echo -> Void
         if (!playerStatus.holdingKey)
             return;

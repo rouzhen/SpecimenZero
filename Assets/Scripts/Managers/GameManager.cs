@@ -1,4 +1,7 @@
+using NUnit.Framework;
+using UnityEditor;
 using UnityEngine;
+using UnityEngine.Audio;
 using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
@@ -6,12 +9,35 @@ public class GameManager : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+    public string nextSceneName;
+    public int level; // 0 for Tutorial!
+    public bool isMuted = false;
 
     void Start()
     {
         // Soft Reset Player Status
         SoftResetPlayerStatus();
     }
+
+    float ToDecibel(float v)
+    {
+        if (v <= 0.0001f) return -80f;
+        return Mathf.Log10(v) * 20f;
+    }
+    void VolumeChange(AudioMixerGroup mixerGroup, string exposedParam, float volume01)
+    {
+        mixerGroup.audioMixer.SetFloat(exposedParam, ToDecibel(volume01));
+    }
+    public void OnSFXVolumeChange(float volume)
+    {
+        VolumeChange(gameConstants.SFXMixer, "SFXVolume", volume);
+    }
+
+    public void OnBGMVolumeChange(float volume)
+    {
+        VolumeChange(gameConstants.BGMMixer, "BGMVolume", volume);
+    }
+
 
     public void OnRestartGame()
     {
@@ -29,8 +55,6 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene(currentScene.buildIndex);
     }
 
-    public string nextSceneName;
-
     public void onChangeScene()
     {
         // Soft Reset Player Status
@@ -47,5 +71,50 @@ public class GameManager : MonoBehaviour
         playerStatus.holdingKey = false;
         playerStatus.Corruption = 0f;
         playerStatus.disableInput = false;
+    }
+
+    // Pause Game Logic
+    public void PauseGame()
+    {
+        Time.timeScale = 0f;
+    }
+
+    // Continue Game Logic
+    public void ResumeGame()
+    {
+        Time.timeScale = 1f;
+    }
+
+    // Mute Game Logic
+    public void MuteUnmuteGame()
+    {
+        // MUTE EVERYTHING
+        if (isMuted == false)
+        {
+            AudioListener.volume = 0f;
+            isMuted = true;
+        }
+        else
+        {
+            AudioListener.volume = 1f;
+            isMuted = false;
+        }
+    }
+
+    public void ReturnToMainMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    public void QuitGame()
+    {
+#if UNITY_EDITOR
+        // stops Play mode while in Editor
+        EditorApplication.isPlaying = false;
+#else
+        // quits standalone player
+        Application.Quit();
+#endif
     }
 }

@@ -66,6 +66,7 @@ public class CharacterSwap : MonoBehaviour
     private IEnumerator SwapCoroutine()
     {
         playerStatus.voidMode = !playerStatus.voidMode;
+        gameConstants.onPlayerSwap.Raise();
 
         var activePlayer = playerStatus.voidMode ? echo : vvoid;
         var nextPlayer = playerStatus.voidMode ? vvoid : echo;

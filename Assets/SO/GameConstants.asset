@@ -44,6 +44,7 @@ MonoBehaviour:
   onKeyCollect: {fileID: 11400000, guid: bc26d66a7c2cfb94fad194b6dd7e1f5b, type: 2}
   onKeyDrop: {fileID: 11400000, guid: 566c7b573fa8d0044a139003f614a1e6, type: 2}
   onCorrupt: {fileID: 11400000, guid: 67687a56078d53240bfd0777a12da5e5, type: 2}
+  onPlayerSwap: {fileID: 11400000, guid: 6bdfccccccc03184bac2d6e83c4d23ab, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
   isMuted: 0
   BGMMixer: {fileID: 3644096737452886084, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}

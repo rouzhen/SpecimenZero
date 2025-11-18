@@ -8,7 +8,7 @@ public class SoundSources : ScriptableObject
     public AudioClip Jumping;
     public AudioClip Swapping;
     public AudioClip Dying;
-    public AudioClip[] Floating;
+    public AudioClip Floating;
     public AudioClip[] Pushing;
     public AudioClip[] Running;
 

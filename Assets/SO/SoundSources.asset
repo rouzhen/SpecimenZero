@@ -15,11 +15,7 @@ MonoBehaviour:
   Jumping: {fileID: 8300000, guid: da2eea48da1e8654a8a768ee5c0cac2d, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
   Dying: {fileID: 8300000, guid: 6e1cb5db094cc8d45b798e8e016488b9, type: 3}
-  Floating:
-  - {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
-  - {fileID: 8300000, guid: 20141a9ed72c9304086a34f36593b735, type: 3}
-  - {fileID: 8300000, guid: a755625cdb8a5b2459e9feddbe959dac, type: 3}
-  - {fileID: 8300000, guid: ae671c32ec355434bbd3f2babda1de67, type: 3}
+  Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
   Pushing:
   - {fileID: 8300000, guid: 4bdc4a5fcc7ce46438c47c4344ab5082, type: 3}
   Running:

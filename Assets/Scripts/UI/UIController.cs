@@ -32,8 +32,12 @@ public class UIController : MonoBehaviour
     [Header("Mute Button Sprites")]
     public Sprite soundOnSprite;
     public Sprite soundOffSprite;
+    public Image muteButtonImage;
 
-    private Image muteButtonImage;
+    [Header("Pause Button Sprites")]
+    public Sprite pausedSprite;
+    public Sprite toPauseSprite;
+    public Image pauseButtonImage;
     private bool isMuted = false;
 
     void Awake()
@@ -98,6 +102,7 @@ public class UIController : MonoBehaviour
     public void ShowPauseUI()
     {
         pauseUI.SetActive(true);
+        pauseButtonImage.sprite = pausedSprite;
     }
 
     public void ClosePauseUI()
@@ -106,6 +111,7 @@ public class UIController : MonoBehaviour
             pauseUI.SetActive(false);
         if (gameUI)
             gameUI.SetActive(true);
+        pauseButtonImage.sprite = toPauseSprite;
     }
 
     // === MUTE FUNCTIONALITY ===

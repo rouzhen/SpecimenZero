@@ -1,5 +1,6 @@
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.Audio;
 
 [CreateAssetMenu(fileName = "GameConstants", menuName = "Scriptable Objects/GameConstants")]
 public class GameConstants : ScriptableObject
@@ -17,9 +18,9 @@ public class GameConstants : ScriptableObject
 
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
+
     [Header("Stage-specific Variables")]
     public float MaxCorruptionTime = 10f;
-
 
     [Header("Layers")]
     public LayerMask groundLayer;
@@ -27,12 +28,10 @@ public class GameConstants : ScriptableObject
     public LayerMask trapLayer;
 
     [Header("Camera")]
-
     public float cameraSmoothSpeed = 5f;
     public Vector3 cameraOffset = Vector3.zero;
 
     [Header("Game Events")]
-
     public SimpleGameEvent onPlayerDie;
     public SimpleGameEvent onEnableDeadUI;
     public SimpleGameEvent onGameRestart;
@@ -45,4 +44,12 @@ public class GameConstants : ScriptableObject
 
     [Header("Prefabs")]
     public GameObject keyPrefab;
+
+    [Header("UI")]
+    public bool isMuted = false;
+    [Header("Sounds")]
+    public AudioMixerGroup BGMMixer;
+    public AudioMixerGroup SFXMixer;
+    public float MusicVolume = 1f;
+    public float SFXVolume = 1f;
 }

@@ -58,7 +58,6 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isGrounded", isGrounded);
         animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0.1));
         animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0.1));
-
     }
 
     public void PlayerDie()
@@ -79,7 +78,10 @@ public class PlayerMovement : MonoBehaviour
 
         // Ground check & jump
         boxCenter = new Vector2(cd.bounds.center.x, cd.bounds.min.y);
-        groundBoxSize = new Vector2(cd.bounds.size.x * gameConstants.PlayerGroundCheckBoxWidth, gameConstants.PlayerGroundCheckBoxHeight);
+        groundBoxSize = new Vector2(
+            cd.bounds.size.x * gameConstants.PlayerGroundCheckBoxWidth,
+            gameConstants.PlayerGroundCheckBoxHeight
+        );
 
         isGrounded = Physics2D.BoxCast(
             boxCenter,

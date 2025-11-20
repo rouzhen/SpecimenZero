@@ -1,23 +1,23 @@
+using NUnit.Framework;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class UIController : MonoBehaviour
 {
-    [Header("HUD Buttons")]
-    public Button pauseButton;
-    public Button muteButton;
-    public Button bookButton;
-
     [Header("HUD Counters")]
     public TextMeshProUGUI keyCounterText;
     public TextMeshProUGUI memoryOrbCounterText;
 
-    [Header("Panels")]
+    [Header("Main Menu Panels")]
+    public GameObject mainMenuUI;
+    public GameObject instructionsUI;
+    public GameObject optionsUI;
+
+    [Header("In Game Panels")]
     public GameObject gameUI;
     public GameObject infoUI;
     public GameObject pauseUI;
-
     public GameObject deadUI;
 
     [Header("Book UI - Left Page")]
@@ -29,22 +29,16 @@ public class UIController : MonoBehaviour
     public TextMeshProUGUI txtKeyCounter;
     public TextMeshProUGUI txtMemoryOrbCounter;
 
-    [Header("Pause Menu Buttons")]
-    public Button continueButton;
-    public Button restartButton;
-    public Button returnToMainButton;
-
     [Header("Mute Button Sprites")]
     public Sprite soundOnSprite;
     public Sprite soundOffSprite;
 
     private Image muteButtonImage;
     private bool isMuted = false;
-    private bool isPaused = false;
 
     void Awake()
     {
-        // Hide all panels initially
+        // Hide all panels initially except main menu
         if (gameUI)
             gameUI.SetActive(true);
         if (infoUI)
@@ -53,29 +47,14 @@ public class UIController : MonoBehaviour
             pauseUI.SetActive(false);
         if (deadUI)
             deadUI.SetActive(false);
+        if (mainMenuUI)
+            mainMenuUI.SetActive(true);
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(false);
 
-        // Get the mute button's image component
-        if (muteButton != null)
-            muteButtonImage = muteButton.GetComponent<Image>();
-
-        // Setup button listeners
-        SetupButtonListeners();
-    }
-
-    void SetupButtonListeners()
-    {
-        if (pauseButton)
-            pauseButton.onClick.AddListener(OnPauseButtonClicked);
-        if (muteButton)
-            muteButton.onClick.AddListener(OnMuteButtonClicked);
-        if (bookButton)
-            bookButton.onClick.AddListener(OnBookButtonClicked);
-        if (continueButton)
-            continueButton.onClick.AddListener(OnContinueButtonClicked);
-        if (restartButton)
-            restartButton.onClick.AddListener(OnRestartButtonClicked);
-        if (returnToMainButton)
-            returnToMainButton.onClick.AddListener(OnReturnToMainButtonClicked);
+        isMuted = false;
     }
 
     public void OnEnableUI()
@@ -114,100 +93,54 @@ public class UIController : MonoBehaviour
         txtKeyCounter.text = "0/1"; // Placeholder - implement actual logic to update key count
     }
 
-    // === BUTTON HANDLERS ===
+    // === BUTTON UI FUNCTIONALITIES ===
 
-    void OnPauseButtonClicked()
+    public void ShowPauseUI()
     {
-        TogglePause();
+        pauseUI.SetActive(true);
     }
 
-    void OnMuteButtonClicked()
+    public void ClosePauseUI()
     {
-        ToggleMute();
-    }
-
-    void OnBookButtonClicked()
-    {
-        ShowBookUI();
-    }
-
-    void OnContinueButtonClicked()
-    {
-        TogglePause(); // Unpause the game
-    }
-
-    void OnRestartButtonClicked()
-    {
-        // Implement restart logic - you'll need to add this
-        Time.timeScale = 1f;
-        UnityEngine.SceneManagement.SceneManager.LoadScene(
-            UnityEngine.SceneManagement.SceneManager.GetActiveScene().name
-        );
-    }
-
-    void OnReturnToMainButtonClicked()
-    {
-        // Implement return to main menu - change "MainMenu" to your actual scene name
-        Time.timeScale = 1f;
-        UnityEngine.SceneManagement.SceneManager.LoadScene("MainMenu");
-    }
-
-    // === PAUSE FUNCTIONALITY ===
-
-    void TogglePause()
-    {
-        isPaused = !isPaused;
-
-        if (isPaused)
-        {
-            Time.timeScale = 0f;
-            if (pauseUI)
-                pauseUI.SetActive(true);
-            if (gameUI)
-                gameUI.SetActive(false);
-        }
-        else
-        {
-            Time.timeScale = 1f;
-            if (pauseUI)
-                pauseUI.SetActive(false);
-            if (gameUI)
-                gameUI.SetActive(true);
-        }
+        if (pauseUI)
+            pauseUI.SetActive(false);
+        if (gameUI)
+            gameUI.SetActive(true);
     }
 
     // === MUTE FUNCTIONALITY ===
 
-    void ToggleMute()
+    public void ChangeMuteIcon()
     {
-        isMuted = !isMuted;
-        AudioListener.volume = isMuted ? 0f : 1f;
-
-        // Swap sprite
         if (muteButtonImage != null)
         {
-            muteButtonImage.sprite = isMuted ? soundOffSprite : soundOnSprite;
+            isMuted = !isMuted;
+            if (isMuted)
+            {
+                muteButtonImage.sprite = soundOffSprite;
+            }
+            else
+            {
+                muteButtonImage.sprite = soundOnSprite;
+            }
         }
     }
 
     // === BOOK UI ===
 
-    void ShowBookUI()
+    public void ShowBookUI()
     {
         if (infoUI)
         {
-            bool isActive = infoUI.activeSelf;
-            infoUI.SetActive(!isActive);
+            infoUI.SetActive(true);
+        }
+    }
 
-            // Optionally pause when book is open
-            if (!isActive)
-            {
-                Time.timeScale = 0f;
-            }
-            else
-            {
-                Time.timeScale = 1f;
-            }
+    public void HideBookUI()
+    {
+        if (infoUI)
+        {
+            infoUI.SetActive(false);
         }
     }
 
@@ -247,5 +180,42 @@ public class UIController : MonoBehaviour
     {
         if (memoryOrbCounterText)
             memoryOrbCounterText.text = $"{collected}/{total}";
+    }
+
+    // === MAIN MENU ===
+
+    public void ShowMainMenuInstructions()
+    {
+        if (mainMenuUI)
+            mainMenuUI.SetActive(false);
+
+        if (optionsUI)
+            optionsUI.SetActive(false);
+        if (instructionsUI)
+            instructionsUI.SetActive(true);
+    }
+
+    public void ShowMainMenuOptions()
+    {
+        if (mainMenuUI)
+            mainMenuUI.SetActive(false);
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(true);
+    }
+
+    // I have this instead of just reusing GameManager's ReturnToMainMenu()
+    // because if we just load a new scene, the button press sound wont be heard
+    // THIS CHECKS FOR OnMainMenuReturn event
+    // DO NOT CONFUSE IT WITH OnReturnToMainMenu event
+    public void ShowMainMenu()
+    {
+        if (instructionsUI)
+            instructionsUI.SetActive(false);
+        if (optionsUI)
+            optionsUI.SetActive(false);
+        if (mainMenuUI)
+            mainMenuUI.SetActive(true);
     }
 }

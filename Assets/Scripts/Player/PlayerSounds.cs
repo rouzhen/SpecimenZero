@@ -29,25 +29,6 @@ public class PlayerSounds : MonoBehaviour
         audioSource.PlayOneShot(soundSources.KeyCollect);
     }
 
-    public void PlayRunSFX()
-    {
-        if (soundSources.Running.Length == 0)
-            return;
-        AudioClip clip = soundSources.Running[runningIndex];
-        audioSource.PlayOneShot(clip);
-        runningIndex = (runningIndex + 1) % soundSources.Running.Length;
-    }
-
-    public void PlayFloatSFX()
-    {
-        if (soundSources.Floating.Length == 0)
-            return;
-        AudioClip clip = soundSources.Floating[floatingIndex];
-        audioSource.PlayOneShot(clip);
-        // this will cycle through the floating sounds
-        floatingIndex = (floatingIndex + 1) % soundSources.Floating.Length;
-    }
-
     public void PlayPushSFX()
     {
         if (soundSources.Pushing.Length == 0)

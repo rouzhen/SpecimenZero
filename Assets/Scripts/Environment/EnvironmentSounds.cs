@@ -1,0 +1,18 @@
+using UnityEngine;
+
+public class EnvironmentSounds : MonoBehaviour
+{
+    public AudioSource audioSource;
+    public GameConstants gameConstants;
+    public SoundSources soundSources;
+
+    public void PlayButtonPushedSFX()
+    {
+        audioSource.PlayOneShot(soundSources.ButtonPushed);
+    }
+
+    public void PlayFogVanishingSFX()
+    {
+        audioSource.PlayOneShot(soundSources.FogVanishing);
+    }
+}

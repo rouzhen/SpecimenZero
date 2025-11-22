@@ -1,4 +1,5 @@
 using System;
+using NUnit.Framework;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -16,10 +17,11 @@ public class PlayerMovement : MonoBehaviour
     private Animator animator;
     private int dir;
     private bool isGrounded = false;
+    private bool running = false;
     private bool jumpPressed = false;
-    private bool moving = false;
     private Vector2 boxCenter;
     private Vector2 groundBoxSize;
+
 
     void Start()
     {
@@ -28,6 +30,10 @@ public class PlayerMovement : MonoBehaviour
         cd = gameObject.GetComponent<Collider2D>();
         sr = gameObject.GetComponent<SpriteRenderer>();
         animator = gameObject.GetComponent<Animator>();
+    }
+    void OnEnable()
+    {
+        running = false;
     }
 
     void Update()
@@ -58,6 +64,7 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isGrounded", isGrounded);
         animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0.1));
         animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0.1));
+
     }
 
     public void PlayerDie()
@@ -72,6 +79,9 @@ public class PlayerMovement : MonoBehaviour
 
         // Movement (x axis)
         Move(dir);
+
+        // Running Check (for SFX)
+        RunningCheck();
 
         // Fall
         Fall();
@@ -94,9 +104,19 @@ public class PlayerMovement : MonoBehaviour
 
         if (jumpPressed && isGrounded)
         {
+            gameConstants.onPlayerJump.Raise();
             rb.AddForce(Vector2.up * gameConstants.PlayerJumpForce, ForceMode2D.Impulse);
             jumpPressed = false;
         }
+    }
+
+    void RunningCheck()
+    {
+        // Running?
+        var tempRunning = isGrounded && (math.abs(rb.linearVelocityX) > 0.1);
+        if ((!running) && tempRunning) { gameConstants.onPlayerRun.Raise(); Debug.Log("Run"); }
+        if (running && (!tempRunning)) { gameConstants.onPlayerStopRunning.Raise(); Debug.Log("Stop"); }
+        running = tempRunning;
     }
 
     void OnJump(InputAction.CallbackContext context)
@@ -156,7 +176,6 @@ public class PlayerMovement : MonoBehaviour
             return;
         dir = value;
         Facing(dir);
-        moving = dir != 0;
     }
 
     public void Jump(bool b)

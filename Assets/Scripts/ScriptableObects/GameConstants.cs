@@ -41,6 +41,15 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onKeyCollect;
     public SimpleGameEvent onKeyDrop;
     public FloatGameEvent onCorrupt;
+    public SimpleGameEvent onPlayerSwap;
+    public SimpleGameEvent onPlayerRun;
+    public SimpleGameEvent onPlayerStopRunning;
+    public SimpleGameEvent onPlayerJump;
+    public SimpleGameEvent onButtonPushed;
+    public SimpleGameEvent onFogOff;
+    [Header("Cut Scene - Game Events")]
+    public SimpleGameEvent OnEnableDialogue;
+    public SimpleGameEvent OnDisableDialogue;
 
     [Header("Prefabs")]
     public GameObject keyPrefab;
@@ -52,4 +61,6 @@ public class GameConstants : ScriptableObject
     public AudioMixerGroup SFXMixer;
     public float MusicVolume = 1f;
     public float SFXVolume = 1f;
+    [Header("Cut Scene")]
+    public float CPS = 60f;
 }

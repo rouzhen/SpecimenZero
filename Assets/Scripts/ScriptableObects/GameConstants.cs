@@ -46,6 +46,7 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onPlayerStopRunning;
     public SimpleGameEvent onPlayerJump;
     public SimpleGameEvent onButtonPushed;
+    public SimpleGameEvent onMemoryTouched;
     public SimpleGameEvent onFogOff;
     [Header("Cut Scene - Game Events")]
     public SimpleGameEvent OnEnableDialogue;

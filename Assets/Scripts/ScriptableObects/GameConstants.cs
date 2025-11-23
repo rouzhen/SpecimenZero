@@ -5,7 +5,9 @@ using UnityEngine.Audio;
 [CreateAssetMenu(fileName = "GameConstants", menuName = "Scriptable Objects/GameConstants")]
 public class GameConstants : ScriptableObject
 {
-    [Header("Player-related Variables")]
+    [Header("Env-related Values")]
+    public float InitialSaturation = -80f;
+    [Header("Player-related Values")]
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;
     public float PlayerDeccelX = 10f;
@@ -21,6 +23,7 @@ public class GameConstants : ScriptableObject
 
     [Header("Stage-specific Variables")]
     public float MaxCorruptionTime = 10f;
+    public int NumberOfMemoryShards = 1;
 
     [Header("Layers")]
     public LayerMask groundLayer;

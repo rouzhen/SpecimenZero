@@ -5,9 +5,9 @@ public class MemoryShard : MonoBehaviour
     public GameObject darkFog;
     public PlayerStatus playerStatus;
     public GameConstants gameConstants;
-    void OnCollisionEnter2D(Collision2D other)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.collider.CompareTag("Void"))
+        if (other.CompareTag("Void"))
         {
             // Corutine Start
             gameConstants.onMemoryTouched.Raise(); // -> EnvironmentSounds.PlayMemoryTouchedSFX()

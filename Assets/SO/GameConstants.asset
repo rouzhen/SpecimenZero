@@ -49,11 +49,12 @@ MonoBehaviour:
   onPlayerStopRunning: {fileID: 11400000, guid: 4de607a2b22bf444e84bedfe2481c894, type: 2}
   onPlayerJump: {fileID: 11400000, guid: 66fd45556d1051442b703385f61131cb, type: 2}
   onButtonPushed: {fileID: 11400000, guid: b6344fcc2a0f67b43aa348f6ed4503cb, type: 2}
+  onMemoryTouched: {fileID: 11400000, guid: 268ff696e21dcc44287e39d77f025a4d, type: 2}
   onFogOff: {fileID: 11400000, guid: 2e6bcbbdeed8bf34ea09a7468c5fbf47, type: 2}
   OnEnableDialogue: {fileID: 11400000, guid: bd25af252242cd8468753301b051e911, type: 2}
   OnDisableDialogue: {fileID: 11400000, guid: 1a3018ad4f3670746849816cf78a46c5, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
-  isMuted: 1
+  isMuted: 0
   BGMMixer: {fileID: 3644096737452886084, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
   SFXMixer: {fileID: -5838380600755507281, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
   MusicVolume: 1

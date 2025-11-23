@@ -20,6 +20,7 @@ public class SoundSources : ScriptableObject
     public AudioClip DoorClosing;
     public AudioClip ButtonPushed;
     public AudioClip FogVanishing;
+    public AudioClip MemoryTouched;
 
     [Header("UI SFX")]
     public AudioClip UIInteraction;

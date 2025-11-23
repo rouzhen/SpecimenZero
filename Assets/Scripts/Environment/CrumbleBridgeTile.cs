@@ -51,7 +51,8 @@ public class CrumbleBridgeTile : MonoBehaviour
             hasFallen = true;
             tileCollider.enabled = false;
 
-            rb.gravityScale = 1f;          
+            rb.gravityScale = 0.3f;
+            rb.linearDamping = 10f;
 
         }
     }

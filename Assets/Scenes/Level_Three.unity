@@ -1056,7 +1056,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 1.69
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -13715,6 +13715,8 @@ MonoBehaviour:
   gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
   nextSceneName: Level_One
+  level: 0
+  isMuted: 0
 --- !u!4 &601474567
 Transform:
   m_ObjectHideFlags: 0
@@ -14958,8 +14960,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Key: '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
-  m_sharedMaterial: {fileID: 3136453653908063577, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9f1e0aa5f7d41b946b9533e50ec44025, type: 2}
+  m_sharedMaterial: {fileID: 6424784849076843116, guid: 9f1e0aa5f7d41b946b9533e50ec44025, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -15102,8 +15104,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Memory Orb: 0/3'
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
-  m_sharedMaterial: {fileID: 3136453653908063577, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 9f1e0aa5f7d41b946b9533e50ec44025, type: 2}
+  m_sharedMaterial: {fileID: 6424784849076843116, guid: 9f1e0aa5f7d41b946b9533e50ec44025, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17003,11 +17005,6 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!95 &1276848793 stripped
-Animator:
-  m_CorrespondingSourceObject: {fileID: 2126631634391731169, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-  m_PrefabInstance: {fileID: 101399585}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1280122927
 GameObject:
   m_ObjectHideFlags: 0
@@ -17127,11 +17124,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 654f4455275c43445a460ddeade00d84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pauseButton: {fileID: 1415140842}
-  muteButton: {fileID: 1885535099}
-  bookButton: {fileID: 93842762}
   keyCounterText: {fileID: 1416900232}
   memoryOrbCounterText: {fileID: 906040343}
+  mainMenuUI: {fileID: 0}
+  instructionsUI: {fileID: 0}
+  optionsUI: {fileID: 0}
   gameUI: {fileID: 87128747}
   infoUI: {fileID: 1876022485}
   pauseUI: {fileID: 633924586}
@@ -17141,9 +17138,6 @@ MonoBehaviour:
   txtLevelName: {fileID: 1250953345}
   txtKeyCounter: {fileID: 1416900232}
   txtMemoryOrbCounter: {fileID: 379410877}
-  continueButton: {fileID: 939049096}
-  restartButton: {fileID: 1218942784}
-  returnToMainButton: {fileID: 276641258}
   soundOnSprite: {fileID: 4251259114304595778, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
   soundOffSprite: {fileID: 1470377440269779462, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
 --- !u!114 &1280122932
@@ -17727,7 +17721,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d133a96a9688eb743b9778ab7dff103c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerAnimator: {fileID: 1276848793}
 --- !u!212 &1374473690
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -18381,8 +18374,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 0/1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
-  m_sharedMaterial: {fileID: 3136453653908063577, guid: 8ca772c4ff3fc1f459dc304e33fc1d43, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -99731,7 +99724,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d133a96a9688eb743b9778ab7dff103c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerAnimator: {fileID: 1276848793}
 --- !u!1001 &1829031346
 PrefabInstance:
   m_ObjectHideFlags: 0

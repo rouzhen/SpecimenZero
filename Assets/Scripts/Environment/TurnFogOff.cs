@@ -9,7 +9,7 @@ public class TurnFogOff : MonoBehaviour
 
     void OnCollisionEnter2D(Collision2D other)
     {
-        if (other.collider.CompareTag("Echo"))
+        if (other.collider.CompareTag("Void"))
         {
             gameConstants.onButtonPushed.Raise();
             gameConstants.onFogOff.Raise();

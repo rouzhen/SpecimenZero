@@ -58,7 +58,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0.4415095, g: 0, b: 0, a: 0.45882353}
+  m_Color: {r: 0.2830189, g: 0.255785, b: 0.255785, a: 0.9019608}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1191,7 +1191,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -4322859802079317291, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
+  m_Resource: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1

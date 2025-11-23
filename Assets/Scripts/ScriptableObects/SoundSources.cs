@@ -8,18 +8,22 @@ public class SoundSources : ScriptableObject
     public AudioClip Jumping;
     public AudioClip Swapping;
     public AudioClip Dying;
-    public AudioClip[] Floating;
+    public AudioClip Floating;
+    public AudioClip Running;
     public AudioClip[] Pushing;
-    public AudioClip[] Running;
 
-    [Header("In-Game SFX")]
+
+    [Header("Env SFX")]
     public AudioClip KeyCollect;
     public AudioClip KeyDrop;
     public AudioClip DoorOpening;
     public AudioClip DoorClosing;
+    public AudioClip ButtonPushed;
+    public AudioClip FogVanishing;
 
     [Header("UI SFX")]
     public AudioClip UIInteraction;
+    public AudioClip DialogueInteraction;
 
     [Header("BG SFX")]
     public AudioClip InGameBGM;

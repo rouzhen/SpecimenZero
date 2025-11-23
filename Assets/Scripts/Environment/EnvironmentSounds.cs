@@ -15,4 +15,9 @@ public class EnvironmentSounds : MonoBehaviour
     {
         audioSource.PlayOneShot(soundSources.FogVanishing);
     }
+
+    public void PlayMemoryTouchedSFX()
+    {
+        audioSource.PlayOneShot(soundSources.MemoryTouched);
+    }
 }

@@ -7,21 +7,29 @@ public class FogDetection : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        fogCount++;
-        if (fogCount == 1)
+        if (other.CompareTag("Void") || other.CompareTag("Echo"))
         {
-            playerStatus.inFog = true;
-            // Debug.Log("inFog = true");
+            fogCount++;
+            if (fogCount == 1)
+            {
+                playerStatus.inFog = true;
+                // Debug.Log("inFog = true");
+            }
         }
+        else return;
     }
 
     void OnTriggerExit2D(Collider2D other)
     {
-        fogCount = Mathf.Max(0, fogCount - 1);
-        if (fogCount == 0)
+        if (other.CompareTag("Void") || other.CompareTag("Echo"))
         {
-            playerStatus.inFog = false;
-            // Debug.Log("inFog = false");
+            fogCount = Mathf.Max(0, fogCount - 1);
+            if (fogCount == 0)
+            {
+                playerStatus.inFog = false;
+                // Debug.Log("inFog = false");
+            }
         }
+        else return;
     }
 }

@@ -10,18 +10,18 @@ public class PushableObjects : MonoBehaviour
         playerAnimator = GameObject.FindGameObjectWithTag("Echo").GetComponent<Animator>();
     }
 
-    void OnCollisionEnter2D(Collision2D collision)
+    void OnTriggerEnter2D(Collider2D other)
     {
-        if (collision.collider.CompareTag("Echo"))
+        if (other.CompareTag("Echo"))
         {
             playerAnimator.SetBool("isPushing", true);
         }
     }
 
     // Called every physics frame while collision persists:
-    void OnCollisionStay2D(Collision2D collision)
+    void OnTriggerStay2D(Collider2D other)
     {
-        if (collision.collider.CompareTag("Echo"))
+        if (other.CompareTag("Echo"))
         {
             playerAnimator.SetBool("isPushing", true);
         }
@@ -32,10 +32,9 @@ public class PushableObjects : MonoBehaviour
         // }
     }
 
-    // Called when the collision stops:
-    void OnCollisionExit2D(Collision2D collision)
+    void OnTriggerExit2D(Collider2D other)
     {
-        if (collision.collider.CompareTag("Echo"))
+        if (other.CompareTag("Echo"))
         {
             playerAnimator.SetBool("isPushing", false);
         }

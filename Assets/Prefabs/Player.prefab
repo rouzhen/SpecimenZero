@@ -20,7 +20,8 @@ GameObject:
   - component: {fileID: 6220250975321551831}
   - component: {fileID: 6312378000408868383}
   - component: {fileID: 2072456590253387499}
-  m_Layer: 7
+  - component: {fileID: 7195898756420915679}
+  m_Layer: 9
   m_Name: Void
   m_TagString: Void
   m_Icon: {fileID: 0}
@@ -109,7 +110,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 0.0001
   m_LinearDamping: 0.05
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -204,6 +205,9 @@ MonoBehaviour:
           m_BoolArgument: 0
         m_CallState: 2
   swap:
+    m_PersistentCalls:
+      m_Calls: []
+  interact:
     m_PersistentCalls:
       m_Calls: []
 --- !u!114 &7853992913364348146
@@ -325,6 +329,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   audioSource: {fileID: 6729059022783017577}
   soundSources: {fileID: 11400000, guid: 4b1e82252b703db4da11305d7add6f4e, type: 2}
+--- !u!114 &7195898756420915679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1900616979248140604}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe8934ebf1833b8489904cd19ddc8f75, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
+  playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
 --- !u!1 &3262310187282945659
 GameObject:
   m_ObjectHideFlags: 0
@@ -576,6 +594,7 @@ GameObject:
   - component: {fileID: 2126631634391731169}
   - component: {fileID: 3100412620445334444}
   - component: {fileID: 2508098020227608354}
+  - component: {fileID: 1969405575575367245}
   m_Layer: 7
   m_Name: Echo
   m_TagString: Echo
@@ -773,19 +792,10 @@ MonoBehaviour:
       m_Calls: []
   swap:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 8820511501439036789}
-        m_TargetAssemblyTypeName: PlayerMovement, Assembly-CSharp
-        m_MethodName: Swap
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  interact:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!114 &8820511501439036789
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -891,6 +901,20 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &1969405575575367245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3908085015472332551}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe8934ebf1833b8489904cd19ddc8f75, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
+  playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
 --- !u!1 &4777391585797347642
 GameObject:
   m_ObjectHideFlags: 0
@@ -1439,6 +1463,22 @@ MonoBehaviour:
         m_CallState: 2
     m_ActionId: 330d82b0-9d01-4fda-be0c-b2f3787e074b
     m_ActionName: 'Void/Move[/Keyboard/w,/Keyboard/s,/Keyboard/a,/Keyboard/d]'
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3552173505795012788}
+        m_TargetAssemblyTypeName: ActionManager, Assembly-CSharp
+        m_MethodName: OnInteract
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 57d6946c-c65b-4066-b63d-6775db4692d4
+    m_ActionName: 'Echo/Interact[/Keyboard/e]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: Keyboard&Mouse
   m_DefaultActionMap: Echo
@@ -1483,6 +1523,33 @@ MonoBehaviour:
       - m_Target: {fileID: 8722822773370263450}
         m_TargetAssemblyTypeName: CharacterSwap, Assembly-CSharp
         m_MethodName: Swap
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  interact:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1969405575575367245}
+        m_TargetAssemblyTypeName: PlayerInteraction, Assembly-CSharp
+        m_MethodName: Interact
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 7195898756420915679}
+        m_TargetAssemblyTypeName: PlayerInteraction, Assembly-CSharp
+        m_MethodName: Interact
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

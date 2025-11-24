@@ -14,13 +14,13 @@ public class RunningSoundSet : MonoBehaviour
     public void PlayRunSFX()
     {
         runningAudioSource.Play();
-        Debug.Log("playRun");
+        // Debug.Log("playRun");
     }
 
     public void PauseRunSFX()
     {
         runningAudioSource.Pause();
-        Debug.Log("pauseRun");
+        // Debug.Log("pauseRun");
     }
 
     void Update()

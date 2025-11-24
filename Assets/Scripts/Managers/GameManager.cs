@@ -1,5 +1,6 @@
 using NUnit.Framework;
 using UnityEditor;
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.InputSystem;
@@ -10,13 +11,19 @@ public class GameManager : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
     public string nextSceneName;
+    public int numberOfMemoryShards = 1; // number of memory shards existing in this stage
+    public float maxCorruptionTime = 20f; // limitation of void mode usage
     public int level; // 0 for Tutorial!
     public bool isMuted = false;
 
-    void Start()
+    void Awake()
     {
         // Soft Reset Player Status
         SoftResetPlayerStatus();
+
+        // Set Stage-Specific values to GC
+        gameConstants.MaxCorruptionTime = maxCorruptionTime;
+        gameConstants.NumberOfMemoryShards = numberOfMemoryShards;
     }
 
     float ToDecibel(float v)
@@ -37,7 +44,6 @@ public class GameManager : MonoBehaviour
     {
         VolumeChange(gameConstants.BGMMixer, "BGMVolume", volume);
     }
-
 
     public void OnRestartGame()
     {
@@ -71,6 +77,7 @@ public class GameManager : MonoBehaviour
         playerStatus.holdingKey = false;
         playerStatus.Corruption = 0f;
         playerStatus.disableInput = false;
+        playerStatus.MemoryCollection = 0;
     }
 
     // Pause Game Logic

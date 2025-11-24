@@ -25,11 +25,10 @@ public class MemoryShard : MonoBehaviour
     {
         if (other.CompareTag("Void"))
         {
-            // Corutine Start
-            StartCoroutine(SaturationFade());
             cd.enabled = false;
             am.SetTrigger("Disappear");
-            playerStatus.MemoryCollection++;       // -> Also, add 1 to playerStatus.MemoryCollection
+            playerStatus.MemoryCollection++;       // Add 1 to playerStatus.MemoryCollection
+            StartCoroutine(SaturationFade());      // Corutine Start
             gameConstants.onMemoryTouched.Raise(); // -> EnvironmentSounds.PlayMemoryTouchedSFX()
             gameConstants.onFogOff.Raise();
             if (darkFog.activeSelf) darkFog.GetComponent<DarkFog>().VanishFog();
@@ -47,8 +46,20 @@ public class MemoryShard : MonoBehaviour
         if (!volume.profile.TryGet<ColorAdjustments>(out var colorAdjust))
             yield break;
 
+        // 현재 채도 값에서 시작
         float start = colorAdjust.saturation.value;
-        float end = 0f;
+
+        // 지금까지 먹은 메모리 샤드 비율 (0.0 ~ 1.0)
+        float fraction = Mathf.Clamp01(
+            playerStatus.MemoryCollection / (float)gameConstants.NumberOfMemoryShards
+        );
+
+        Debug.Log($"Target Saturation: {playerStatus.MemoryCollection} / {gameConstants.NumberOfMemoryShards} = {fraction}");
+
+        // InitialSaturation(예: -100) → 0 사이를 샤드 개수에 맞춰 쪼개서
+        // 이번에 도달해야 할 목표 채도값 계산
+        float end = Mathf.Lerp(gameConstants.InitialSaturation, 0f, fraction);
+
         float duration = 1.5f;
         float t = 0f;
 
@@ -56,10 +67,13 @@ public class MemoryShard : MonoBehaviour
         {
             t += Time.deltaTime;
             float lerp = Mathf.Lerp(start, end, t / duration);
-            colorAdjust.saturation.Override(lerp);
+            colorAdjust.saturation.overrideState = true;
+            colorAdjust.saturation.value = lerp;
             yield return null;
         }
 
-        colorAdjust.saturation.Override(end);
+        colorAdjust.saturation.overrideState = true;
+        colorAdjust.saturation.value = end;
     }
+
 }

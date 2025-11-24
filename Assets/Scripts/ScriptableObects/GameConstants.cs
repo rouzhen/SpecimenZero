@@ -27,6 +27,7 @@ public class GameConstants : ScriptableObject
 
     [Header("Layers")]
     public LayerMask groundLayer;
+    public LayerMask oneWayGroundLayer;
     public LayerMask playerLayer;
     public LayerMask trapLayer;
 

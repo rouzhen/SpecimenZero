@@ -40,7 +40,7 @@ public class GameConstants : ScriptableObject
     public float cameraSmoothSpeed = 5f;
     public Vector3 cameraOffset = Vector3.zero;
 
-    [Header("Game Events")]
+    [Header("In Game - Game Events")]
     public SimpleGameEvent onPlayerDie;
     public SimpleGameEvent onEnableDeadUI;
     public SimpleGameEvent onGameRestart;
@@ -57,6 +57,9 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onButtonPushed;
     public SimpleGameEvent onMemoryTouched;
     public SimpleGameEvent onFogOff;
+    [Header("UI - Game Events")]
+    public ImageGameEvent onEnableIngameCG;
+    public SimpleGameEvent onDisableIngameCG;
     [Header("Cut Scene - Game Events")]
     public SimpleGameEvent OnEnableDialogue;
     public SimpleGameEvent OnDisableDialogue;

@@ -22,10 +22,12 @@ MonoBehaviour:
   PlayerGroundCheckDistance: 0.8
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
+  InteractBoxOffset: 1
+  InteractBoxSize: {x: 1, y: 1}
   flyAccel: 10
   flyMaxSpeed: 10
-  MaxCorruptionTime: 50
-  NumberOfMemoryShards: 1
+  MaxCorruptionTime: 10
+  NumberOfMemoryShards: 2
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -38,6 +40,12 @@ MonoBehaviour:
   trapLayer:
     serializedVersion: 2
     m_Bits: 64
+  physicalLayer:
+    serializedVersion: 2
+    m_Bits: 1024
+  abstractLayer:
+    serializedVersion: 2
+    m_Bits: 2048
   cameraSmoothSpeed: 5
   cameraOffset: {x: 0, y: 0, z: 0}
   onPlayerDie: {fileID: 11400000, guid: e34a91ff4cb14aa4e927f900567f2dd5, type: 2}

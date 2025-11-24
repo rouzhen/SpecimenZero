@@ -17,6 +17,8 @@ public class GameConstants : ScriptableObject
     public float PlayerGroundCheckDistance = 0.8f;
     public float PlayerGroundCheckBoxWidth = 0.8f;
     public float PlayerGroundCheckBoxHeight = 0.05f;
+    public float InteractBoxOffset = 1f;
+    public Vector2 InteractBoxSize = new Vector2(1f, 1f);
 
     public float flyAccel = 10f;
     public float flyMaxSpeed = 10f;
@@ -30,6 +32,9 @@ public class GameConstants : ScriptableObject
     public LayerMask oneWayGroundLayer;
     public LayerMask playerLayer;
     public LayerMask trapLayer;
+    public LayerMask physicalLayer;
+    public LayerMask abstractLayer;
+
 
     [Header("Camera")]
     public float cameraSmoothSpeed = 5f;

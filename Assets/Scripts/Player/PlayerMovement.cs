@@ -93,13 +93,15 @@ public class PlayerMovement : MonoBehaviour
             gameConstants.PlayerGroundCheckBoxHeight
         );
 
+        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer;
+
         isGrounded = Physics2D.BoxCast(
             boxCenter,
             groundBoxSize,
             0f,
             Vector2.down,
             gameConstants.PlayerGroundCheckDistance,
-            gameConstants.groundLayer
+            mask
         );
 
         if (jumpPressed && isGrounded)
@@ -114,8 +116,8 @@ public class PlayerMovement : MonoBehaviour
     {
         // Running?
         var tempRunning = isGrounded && (math.abs(rb.linearVelocityX) > 0.1);
-        if ((!running) && tempRunning) { gameConstants.onPlayerRun.Raise(); Debug.Log("Run"); }
-        if (running && (!tempRunning)) { gameConstants.onPlayerStopRunning.Raise(); Debug.Log("Stop"); }
+        if ((!running) && tempRunning) { gameConstants.onPlayerRun.Raise(); }
+        if (running && (!tempRunning)) { gameConstants.onPlayerStopRunning.Raise(); }
         running = tempRunning;
     }
 

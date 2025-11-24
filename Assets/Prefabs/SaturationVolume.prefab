@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5231962224044720846}
   - component: {fileID: 1483900818814372890}
+  - component: {fileID: 4046418230841143712}
   m_Layer: 0
   m_Name: SaturationVolume
   m_TagString: Untagged
@@ -49,3 +50,16 @@ MonoBehaviour:
   blendDistance: 0
   weight: 1
   sharedProfile: {fileID: 11400000, guid: 52348d9373e6ee748ac7a71fc850f510, type: 2}
+--- !u!114 &4046418230841143712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3531640377597646512}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b6ae80bc2508a041bb93b4723571ecd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}

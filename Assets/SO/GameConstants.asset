@@ -19,7 +19,7 @@ MonoBehaviour:
   PlayerJumpForce: 7
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
-  PlayerGroundCheckDistance: 0.8
+  PlayerGroundCheckDistance: 0.01
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
@@ -37,6 +37,9 @@ MonoBehaviour:
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
+  voidLayer:
+    serializedVersion: 2
+    m_Bits: 512
   trapLayer:
     serializedVersion: 2
     m_Bits: 64

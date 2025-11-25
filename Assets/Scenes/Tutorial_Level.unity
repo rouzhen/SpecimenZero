@@ -112969,6 +112969,37 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+<<<<<<< Updated upstream
+=======
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.a
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.b
+      value: 0.23231757
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.23231757
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2528302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: -4322859802079317291, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
+>>>>>>> Stashed changes
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -19,15 +19,15 @@ MonoBehaviour:
   PlayerJumpForce: 7
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
-  PlayerGroundCheckDistance: 0.8
+  PlayerGroundCheckDistance: 0.01
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
   InteractBoxSize: {x: 1, y: 1}
   flyAccel: 10
   flyMaxSpeed: 10
-  MaxCorruptionTime: 10
-  NumberOfMemoryShards: 2
+  MaxCorruptionTime: 20
+  NumberOfMemoryShards: 1
   groundLayer:
     serializedVersion: 2
     m_Bits: 8

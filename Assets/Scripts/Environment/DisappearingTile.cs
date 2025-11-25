@@ -18,7 +18,6 @@ public class CrumbleBridgeTile : MonoBehaviour
     private SpriteRenderer sr;
     private Collider2D tileCollider;
 
-    // 🔥 THIS IS THE VARIABLE YOU WERE MISSING
     private Vector3 originalPos;
 
     private void Start()
@@ -63,7 +62,7 @@ public class CrumbleBridgeTile : MonoBehaviour
 
         hasFallen = true;
 
-        // -------------------- 1) SHAKE --------------------
+        // shake
         float shakeTimer = 0f;
 
         while (shakeTimer < shakeDuration)
@@ -83,7 +82,7 @@ public class CrumbleBridgeTile : MonoBehaviour
 
         transform.localPosition = originalPos;
 
-        // -------------------- 2) BLINK --------------------
+        // blink
         float blinkTimer = 0f;
 
         while (blinkTimer < blinkDuration)
@@ -95,7 +94,7 @@ public class CrumbleBridgeTile : MonoBehaviour
 
         sr.enabled = true;
 
-        // -------------------- 3) DISAPPEAR --------------------
+        // disappear
         sr.enabled = false;
         tileCollider.enabled = false;
 

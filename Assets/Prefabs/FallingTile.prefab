@@ -80,7 +80,7 @@ SpriteRenderer:
   m_SortingLayer: 3
   m_SortingOrder: 0
   m_Sprite: {fileID: -407472143, guid: 28ce3d4033a96004a9a3e58de8ff086a, type: 3}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.59607846, g: 0.53333336, b: 0.53333336, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcd8bdb41fa2dd34a8df23c547b090b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crumbleDelay: 0.8
+  crumbleDelay: 0.5
   shakeDuration: 0.3
   blinkDuration: 0.3
   shakeIntensity: 0.05

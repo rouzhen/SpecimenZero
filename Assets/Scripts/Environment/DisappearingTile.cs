@@ -1,7 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
-public class CrumbleBridgeTile : MonoBehaviour
+public class DisappearingTile : MonoBehaviour
 {
     [Header("Timing")]
     [SerializeField] private float crumbleDelay = 0.8f;

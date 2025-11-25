@@ -71,10 +71,34 @@ public class CharacterSwap : MonoBehaviour
         var activePlayer = playerStatus.voidMode ? echo : vvoid;
         var nextPlayer = playerStatus.voidMode ? vvoid : echo;
 
-        // Swap
-        activePlayer.SetActive(false);
-        yield return null;
-        nextPlayer.transform.position = playerStatus.position;
-        nextPlayer.SetActive(true);
+        // Normal Swap
+        if (!playerStatus.twoBody)
+        {
+            activePlayer.SetActive(false);
+            yield return null;
+            nextPlayer.transform.position = playerStatus.position;
+            nextPlayer.SetActive(true);
+        }
+        else
+        {
+            // Two-Bodies Swap
+            if (!playerStatus.voidMode)
+            {
+                activePlayer.SetActive(false);
+                yield return null;
+                var playerMovement = echo.GetComponent<PlayerMovement>();
+                playerMovement.setVelZero = true;
+                playerMovement.outOfBody = false;
+            }
+            else
+            {
+                var playerMovement = echo.GetComponent<PlayerMovement>();
+                playerMovement.setVelZero = true;
+                playerMovement.outOfBody = true;
+                yield return null;
+                nextPlayer.transform.position = playerStatus.position;
+                nextPlayer.SetActive(true);
+            }
+        }
     }
 }

@@ -64,6 +64,7 @@ MonoBehaviour:
   onButtonPushed: {fileID: 11400000, guid: b6344fcc2a0f67b43aa348f6ed4503cb, type: 2}
   onMemoryTouched: {fileID: 11400000, guid: 268ff696e21dcc44287e39d77f025a4d, type: 2}
   onFogOff: {fileID: 11400000, guid: 2e6bcbbdeed8bf34ea09a7468c5fbf47, type: 2}
+  onForceSwap: {fileID: 11400000, guid: 8a3392a4644f17e45b2e74c11232590f, type: 2}
   onEnableIngameCG: {fileID: 11400000, guid: 00719cd72f0dd0f4f89c6f73a05b61cb, type: 2}
   onDisableIngameCG: {fileID: 11400000, guid: 884e55d82ad93cc428448e40b18f2bc7, type: 2}
   OnEnableDialogue: {fileID: 11400000, guid: bd25af252242cd8468753301b051e911, type: 2}

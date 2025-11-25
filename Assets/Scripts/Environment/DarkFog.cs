@@ -4,6 +4,7 @@ using UnityEngine;
 public class DarkFog : MonoBehaviour
 {
     public PlayerStatus playerStatus;
+    public GameConstants gameConstants;
 
     // allow Void to enter but not Echo
 
@@ -14,6 +15,10 @@ public class DarkFog : MonoBehaviour
         {
             Physics2D.IgnoreCollision(other.collider, GetComponent<Collider2D>(), true);
             // dont allow player to swtich back to Echo
+        }
+        if (other.collider.CompareTag("Echo"))
+        {
+            gameConstants.onForceSwap.Raise();
         }
     }
 

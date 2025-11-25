@@ -21,6 +21,8 @@ public class PlayerMovement : MonoBehaviour
     private bool jumpPressed = false;
     private Vector2 boxCenter;
     private Vector2 groundBoxSize;
+    [NonSerialized] public bool outOfBody = false;
+    [NonSerialized] public bool setVelZero = false;
 
 
     void Start()
@@ -38,6 +40,9 @@ public class PlayerMovement : MonoBehaviour
 
     void Update()
     {
+        // Animation set for outOfBody
+        animator.SetBool("outOfBody", outOfBody);
+
         // Player Position Storing
         playerStatus.position = transform.position;
 
@@ -74,8 +79,13 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (playerStatus.disableInput)
-            return;
+        if (setVelZero)
+        {
+            rb.linearVelocity = Vector2.zero;
+            setVelZero = false;
+        }
+        if (outOfBody) return;
+        if (playerStatus.disableInput) return;
 
         // Movement (x axis)
         Move(dir);

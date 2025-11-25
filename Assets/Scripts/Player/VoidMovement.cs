@@ -20,13 +20,14 @@ public class VoidMovement : MonoBehaviour
     void Update()
     {
         // Player Position Storing
-        playerStatus.position = transform.position;
+        if (!playerStatus.twoBody) { playerStatus.position = transform.position; }
     }
     void FixedUpdate()
     {
         if (playerStatus.disableInput)
             return;
         Fly();
+        rb.linearVelocity = new Vector2(rb.linearVelocityX, 5);
     }
 
     public void OnFly(Vector2 dir)

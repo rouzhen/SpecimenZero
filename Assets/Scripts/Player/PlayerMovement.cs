@@ -41,7 +41,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         // Animation set for outOfBody
-        animator.SetBool("outOfBody", outOfBody);
+        if (playerStatus.twoBody) { animator.SetBool("outOfBody", outOfBody); }
 
         // Player Position Storing
         playerStatus.position = transform.position;

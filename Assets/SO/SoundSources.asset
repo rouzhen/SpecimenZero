@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Jumping: {fileID: 8300000, guid: b252b19372c8388489ea4430f277f810, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
-  Dying: {fileID: 8300000, guid: 6e1cb5db094cc8d45b798e8e016488b9, type: 3}
+  Dying: {fileID: 8300000, guid: 61eb23f6f223f894e9780501961962cc, type: 3}
   Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
   Running: {fileID: 8300000, guid: 3224665d279a477459e377fcbb902723, type: 3}
   Pushing:
@@ -25,8 +25,8 @@ MonoBehaviour:
   DoorClosing: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   ButtonPushed: {fileID: 8300000, guid: 3e296b482284c66429ca8f00f298940d, type: 3}
   FogVanishing: {fileID: 8300000, guid: 2c66b07f2e3386d40be8c291d34667bb, type: 3}
-  MemoryTouched: {fileID: 8300000, guid: 9865fe1536716aa44b3548b134407e73, type: 3}
+  MemoryTouched: {fileID: 8300000, guid: 79465cc31ea591c43b3cab8c034fcb62, type: 3}
   UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
   DialogueInteraction: {fileID: 8300000, guid: 9865fe1536716aa44b3548b134407e73, type: 3}
-  InGameBGM: {fileID: 8300000, guid: a4a2618878b05de4d832629c1b71b318, type: 3}
+  InGameBGM: {fileID: 8300000, guid: dbf6c9f80c7aa074d9a40b7caeb5ac61, type: 3}
   MainMenuBGM: {fileID: 8300000, guid: 04955b8e8c0869f47877538976ee4b5e, type: 3}

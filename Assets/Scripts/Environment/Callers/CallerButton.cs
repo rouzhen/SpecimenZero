@@ -1,13 +1,18 @@
 using System;
 using UnityEngine;
 
-public class CallableButton : Caller
+public class CallerButton : Caller
 // One-time usage button
 // Press -> Deactivated
 {
     public string stateOnPressed = "Activate";
 
     private bool pressed = false;
+
+    protected override void Awake()
+    {
+        base.Awake();
+    }
     public void OnButtonPressed(string state)
     {
         pressed = true;

@@ -16,7 +16,7 @@ public class PlayerMovement : MonoBehaviour
     private SpriteRenderer sr;
     private Animator animator;
     private int dir;
-    private bool isGrounded = false;
+    [NonSerialized] public bool isGrounded = false;
     private bool running = false;
     private bool jumpPressed = false;
     private Vector2 boxCenter;

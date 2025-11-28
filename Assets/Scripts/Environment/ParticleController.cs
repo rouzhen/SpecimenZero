@@ -19,28 +19,32 @@ public class ParticleController : MonoBehaviour
     private void Update()
     {
         counter += Time.deltaTime;
-        if (Mathf.Abs(playerRb.linearVelocity.x) > occurAfterVelocity)
+        if (isOnGround && Mathf.Abs(playerRb.linearVelocity.x) > occurAfterVelocity)
         {
             if (counter >= dustFormationPeriod)
             {
-                movementParticle.Emit(1);
+                movementParticle.Play();
                 counter = 0;
             }
         }
     }
 
 
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
+    if ((gameConstants.groundLayer & (1 << collision.gameObject.layer)) != 0)
         {
-            fallParticle.Emit(1);
+            fallParticle.Play();
+            isOnGround = true;
             Debug.Log("Hit Ground (layer mask)");
         }
     }
 
-    private void OnCollisionExit2D(Collision2D collision)
+    private void OnTriggerExit2D(Collider2D collision)
     {
+    if ((gameConstants.groundLayer & (1 << collision.gameObject.layer)) != 0)
         {
+            isOnGround = false;
             Debug.Log("Hit Ground (layer mask)");
         }
     }

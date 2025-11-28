@@ -34,6 +34,7 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
     private void Deactivate()
     {
+        Debug.Log("TLqkf");
         if (crt != null)
         {
             StopCoroutine(crt);

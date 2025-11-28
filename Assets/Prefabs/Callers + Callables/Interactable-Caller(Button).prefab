@@ -10,7 +10,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8034105184622883960}
   - component: {fileID: 5078492686953205935}
-  - component: {fileID: 10561456665018398}
   - component: {fileID: 6181953359902851437}
   - component: {fileID: 9164798508171631844}
   - component: {fileID: 2125073030906998210}
@@ -91,33 +90,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!114 &10561456665018398
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4252963016761393424}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 498c3c8d07a583f4eac23922e9dcd0e1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  onInteract:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 9164798508171631844}
-        m_TargetAssemblyTypeName: CallableButton, Assembly-CSharp
-        m_MethodName: OnButtonPressed
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: Activate
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!61 &6181953359902851437
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -177,6 +149,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   callableObjects: []
+  stateOnPressed: Activate
 --- !u!95 &2125073030906998210
 Animator:
   serializedVersion: 7

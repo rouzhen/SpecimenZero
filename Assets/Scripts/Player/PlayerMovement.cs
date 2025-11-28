@@ -103,7 +103,7 @@ public class PlayerMovement : MonoBehaviour
             gameConstants.PlayerGroundCheckBoxHeight
         );
 
-        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer;
+        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer | gameConstants.physicalLayer;
 
         isGrounded = Physics2D.BoxCast(
             boxCenter,

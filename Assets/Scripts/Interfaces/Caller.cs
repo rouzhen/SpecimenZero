@@ -5,7 +5,7 @@ public class Caller : MonoBehaviour
     [SerializeField] private GameObject[] callableObjects;
     private ICallable[] callables;
 
-    private void Awake()
+    protected virtual void Awake()
     {
         if (callableObjects == null || callableObjects.Length == 0)
         {

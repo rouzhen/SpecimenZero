@@ -4,6 +4,7 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 {
     public Vector2 initialPos;
     public Vector2 targetPos;
+    public bool startWithMoving = true;
     public float speed = 5f;
 
     private bool isMoving = false;
@@ -12,6 +13,7 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
     private void Start()
     {
+        if (startWithMoving) { crt = StartCoroutine(RoundTrip()); }
         transform.position = initialPos;
     }
 

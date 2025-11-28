@@ -26,6 +26,9 @@ public class GameConstants : ScriptableObject
     [Header("Stage-specific Variables")]
     public float MaxCorruptionTime = 10f;
     public int NumberOfMemoryShards = 1;
+    [Header("Heat / Frozen")]
+    public float frozenAccelMultiplier = 0.5f;
+    public float frozenDeccelMultiplier = 0.03f;
 
     [Header("Layers")]
     public LayerMask groundLayer;

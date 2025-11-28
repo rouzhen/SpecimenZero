@@ -12,6 +12,7 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
     [Header("Movement")]
     public float speed = 2f;
     public bool startAtTarget = false;
+    public bool startWithMoving = false;
 
     private Rigidbody2D rb;
 
@@ -27,6 +28,7 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
+        isMoving = startWithMoving;
     }
 
     private void Start()
@@ -100,6 +102,14 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
         {
             lastPosition = rb.position;
         }
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawSphere(initialPos, 0.08f);
+        Gizmos.DrawSphere(targetPos, 0.08f);
+        Gizmos.DrawLine(initialPos, targetPos);
     }
 
     // ----- Rider Handling -----

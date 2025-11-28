@@ -29,6 +29,9 @@ public class GameConstants : ScriptableObject
     [Header("Heat / Frozen")]
     public float frozenAccelMultiplier = 0.5f;
     public float frozenDeccelMultiplier = 0.03f;
+    public float heatDeltaTemperaturePerSec = 0.25f;
+    public float frozenDeltaTemperaturePerSec = 0.25f;
+    public float restoreDeltaTemperaturePerSec = 1f;
 
     [Header("Layers")]
     public LayerMask groundLayer;

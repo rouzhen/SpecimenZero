@@ -1,9 +1,11 @@
+using System;
 using UnityEngine;
 
 public class Corruption : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+    [NonSerialized] public float heatCorruptionAccel = 1;
 
     void FixedUpdate()
     {
@@ -12,7 +14,7 @@ public class Corruption : MonoBehaviour
             gameConstants.onPlayerDie.Raise();
             return;
         }
-        playerStatus.Corruption += Time.fixedDeltaTime * (1f / gameConstants.MaxCorruptionTime);
+        playerStatus.Corruption += heatCorruptionAccel * Time.fixedDeltaTime * (1f / gameConstants.MaxCorruptionTime);
         gameConstants.onCorrupt.Raise(playerStatus.Corruption);
     }
 }

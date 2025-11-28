@@ -89,4 +89,12 @@ public class CallablePeriodicShootingTrap : MonoBehaviour, ICallable
         isMoving = false;
         crt = null;
     }
+
+    private void OnDrawGizmos()
+    {
+        Gizmos.color = Color.blue;
+        Gizmos.DrawSphere(initialPos, 0.08f);
+        Gizmos.DrawSphere(targetPos, 0.08f);
+        Gizmos.DrawLine(initialPos, targetPos);
+    }
 }

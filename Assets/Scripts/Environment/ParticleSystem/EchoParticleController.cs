@@ -1,7 +1,8 @@
 using UnityEngine;
-public class ParticleController : MonoBehaviour
+public class EchoParticleController : MonoBehaviour
 {
     public GameConstants gameConstants;
+    
     [SerializeField] private ParticleSystem movementParticle;
 
     [Range(0,10)]

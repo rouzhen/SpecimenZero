@@ -1089,6 +1089,10 @@ MonoBehaviour:
   txtMemoryOrbCounter: {fileID: 7675970811242876925}
   soundOnSprite: {fileID: 4251259114304595778, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
   soundOffSprite: {fileID: 1470377440269779462, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
+  muteButtonImage: {fileID: 5670286542144223038}
+  pausedSprite: {fileID: -6450694563391254481, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
+  toPauseSprite: {fileID: 7555638414402351157, guid: 91c7993bcf359434b8dc64514260f758, type: 3}
+  pauseButtonImage: {fileID: 748927078476271573}
 --- !u!114 &4521495389059071169
 MonoBehaviour:
   m_ObjectHideFlags: 0

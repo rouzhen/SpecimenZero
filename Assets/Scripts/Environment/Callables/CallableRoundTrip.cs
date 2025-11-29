@@ -34,6 +34,7 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
     private void Deactivate()
     {
+        Debug.Log("TLqkf");
         if (crt != null)
         {
             StopCoroutine(crt);
@@ -72,5 +73,13 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
         crt = null;
         isMoving = false;
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawSphere(initialPos, 0.08f);
+        Gizmos.DrawSphere(targetPos, 0.08f);
+        Gizmos.DrawLine(initialPos, targetPos);
     }
 }

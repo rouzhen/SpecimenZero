@@ -12,22 +12,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03608c35221c15844adc1c059727fb5a, type: 3}
   m_Name: GameConstants
   m_EditorClassIdentifier: 
-  InitialSaturation: -80
+  InitialSaturation: 0
   PlayerAccelX: 100
   PlayerMaxSpeedX: 4.5
   PlayerDeccelX: 100
   PlayerJumpForce: 7
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
-  PlayerGroundCheckDistance: 0.8
+  PlayerGroundCheckDistance: 0.01
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
   InteractBoxSize: {x: 1, y: 1}
   flyAccel: 10
   flyMaxSpeed: 10
-  MaxCorruptionTime: 10
-  NumberOfMemoryShards: 2
+  MaxCorruptionTime: 20
+  NumberOfMemoryShards: 1
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -37,6 +37,9 @@ MonoBehaviour:
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
+  voidLayer:
+    serializedVersion: 2
+    m_Bits: 512
   trapLayer:
     serializedVersion: 2
     m_Bits: 64

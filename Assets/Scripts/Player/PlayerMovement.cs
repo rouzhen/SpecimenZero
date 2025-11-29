@@ -7,6 +7,8 @@ using UnityEngine.Rendering;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Frozen Platform")]
+    public bool isFrozen = false;
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
@@ -16,7 +18,7 @@ public class PlayerMovement : MonoBehaviour
     private SpriteRenderer sr;
     private Animator animator;
     private int dir;
-    private bool isGrounded = false;
+    [NonSerialized] public bool isGrounded = false;
     private bool running = false;
     private bool jumpPressed = false;
     private Vector2 boxCenter;
@@ -41,7 +43,7 @@ public class PlayerMovement : MonoBehaviour
     void Update()
     {
         // Animation set for outOfBody
-        animator.SetBool("outOfBody", outOfBody);
+        if (playerStatus.twoBody) { animator.SetBool("outOfBody", outOfBody); }
 
         // Player Position Storing
         playerStatus.position = transform.position;
@@ -103,9 +105,9 @@ public class PlayerMovement : MonoBehaviour
             gameConstants.PlayerGroundCheckBoxHeight
         );
 
-        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer;
+        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer | gameConstants.physicalLayer;
 
-        isGrounded = Physics2D.BoxCast(
+        var hit = Physics2D.BoxCast(
             boxCenter,
             groundBoxSize,
             0f,
@@ -113,12 +115,30 @@ public class PlayerMovement : MonoBehaviour
             gameConstants.PlayerGroundCheckDistance,
             mask
         );
+        isGrounded = hit.collider != null;
+        if (hit.collider != null)
+        {
+            if (hit.collider.CompareTag("Frozen"))
+            {
+                isFrozen = true;  // 예시
+            }
+            else
+            {
+                isFrozen = false;
+            }
+        }
 
         if (jumpPressed && isGrounded)
         {
             gameConstants.onPlayerJump.Raise();
             rb.AddForce(Vector2.up * gameConstants.PlayerJumpForce, ForceMode2D.Impulse);
             jumpPressed = false;
+        }
+
+        // velocity clamp
+        if (rb.linearVelocityY > 7)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocityX, math.max(7, rb.linearVelocityY));
         }
     }
 
@@ -152,11 +172,17 @@ public class PlayerMovement : MonoBehaviour
     {
         // Debug.Log($"Dir value {dir}");
         var v = rb.linearVelocity;
+        float targetVX = dir * gameConstants.PlayerMaxSpeedX;
+        float accel = gameConstants.PlayerAccelX;
+        float deccel = gameConstants.PlayerDeccelX;
+
+        if (isFrozen)
+        {
+            accel *= gameConstants.frozenAccelMultiplier;
+            deccel *= gameConstants.frozenDeccelMultiplier;
+        }
         if (dir != 0)
         {
-            float targetVX = dir * gameConstants.PlayerMaxSpeedX;
-            float accel = gameConstants.PlayerAccelX;
-
             v.x = Mathf.MoveTowards(v.x, targetVX, accel * Time.fixedDeltaTime);
 
             if (Mathf.Abs(v.x) > gameConstants.PlayerMaxSpeedX)
@@ -164,7 +190,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            v.x = Mathf.MoveTowards(v.x, 0f, gameConstants.PlayerDeccelX * Time.fixedDeltaTime);
+            if (!isFrozen) v.x = Mathf.MoveTowards(v.x, 0f, deccel * Time.fixedDeltaTime);
         }
 
         rb.linearVelocity = v;

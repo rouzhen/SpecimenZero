@@ -134,6 +134,12 @@ public class PlayerMovement : MonoBehaviour
             rb.AddForce(Vector2.up * gameConstants.PlayerJumpForce, ForceMode2D.Impulse);
             jumpPressed = false;
         }
+
+        // velocity clamp
+        if (rb.linearVelocityY > 7)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocityX, math.max(7, rb.linearVelocityY));
+        }
     }
 
     void RunningCheck()

@@ -27,8 +27,12 @@ public class ParticleController : MonoBehaviour
                 counter = 0;
             }
         }
+        else
+        {
+            // STOP creating new dust immediately!
+            movementParticle.Stop();
+        }
     }
-
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
@@ -36,7 +40,7 @@ public class ParticleController : MonoBehaviour
         {
             fallParticle.Play();
             isOnGround = true;
-            Debug.Log("Hit Ground (layer mask)");
+            Debug.Log("Fall Particle Play");
         }
     }
 
@@ -45,7 +49,7 @@ public class ParticleController : MonoBehaviour
     if ((gameConstants.groundLayer & (1 << collision.gameObject.layer)) != 0)
         {
             isOnGround = false;
-            Debug.Log("Hit Ground (layer mask)");
+            fallParticle.Stop();
         }
     }
 }

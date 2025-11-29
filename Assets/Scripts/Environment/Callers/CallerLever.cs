@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class CallerLever : Caller
 {
-    public string downState = "Activate";
-    public string upState = "Deactivate";
+    public string leftState = "Activate";
+    public string rightState = "Deactivate";
 
-    private bool isDown = false;
+    private bool isLeft = false;
     private Animator am;
 
     protected override void Awake()
@@ -24,17 +24,17 @@ public class CallerLever : Caller
 
     private void ToggleLever()
     {
-        if (!isDown)
+        if (!isLeft)
         {
-            isDown = true;
-            am.SetTrigger("down");
-            Call(downState);
+            isLeft = true;
+            am.SetTrigger("left");
+            Call(leftState);
         }
         else
         {
-            isDown = false;
-            am.SetTrigger("up");
-            Call(upState);
+            isLeft = false;
+            am.SetTrigger("right");
+            Call(rightState);
         }
     }
 }

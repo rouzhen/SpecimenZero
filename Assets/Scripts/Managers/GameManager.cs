@@ -162,10 +162,8 @@ public class GameManager : MonoBehaviour
 #endif
     }
 
+<<<<<<< HEAD
 
-    // All scene change
-    public void LoadLevel1()
-    {
-        SceneManager.LoadScene("Level_One (1)- rz");
-    }
+=======
+>>>>>>> aa84bc096d7fcf3421fb5d45730551eed7924d9e
 }

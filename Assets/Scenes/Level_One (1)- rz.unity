@@ -127,6 +127,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3308839782616190716, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
+      propertyPath: nextSceneName
+      value: Level_One (2)- rz
+      objectReference: {fileID: 0}
     - target: {fileID: 5921433391480408193, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
       propertyPath: m_Name
       value: GameManager
@@ -31905,7 +31909,7 @@ MonoBehaviour:
   initialPos: {x: 25.5, y: -10}
   targetPos: {x: 25.5, y: -12}
   startWithMoving: 1
-  resetPosWhenDeactivated: 1
+  resetPosWhenDeactivated: 0
   speed: 5
 --- !u!1 &1374333305
 GameObject:
@@ -204264,7 +204268,7 @@ MonoBehaviour:
   initialPos: {x: 29.5, y: -10}
   targetPos: {x: 29.5, y: -12}
   startWithMoving: 1
-  resetPosWhenDeactivated: 1
+  resetPosWhenDeactivated: 0
   speed: 5
 --- !u!1 &1799311801
 GameObject:

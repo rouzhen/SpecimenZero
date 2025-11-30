@@ -3,6 +3,7 @@ using UnityEngine;
 public class TurnFogOff : MonoBehaviour
 {
     public GameObject darkFog;
+    public GameConstants gameConstants;
 
     // allow Void to enter but not Echo
 
@@ -10,7 +11,9 @@ public class TurnFogOff : MonoBehaviour
     {
         if (other.collider.CompareTag("Echo"))
         {
-            darkFog.SetActive(false);
+            gameConstants.onButtonPushed.Raise();
+            gameConstants.onFogOff.Raise();
+            if (darkFog.activeSelf) darkFog.GetComponent<DarkFog>().VanishFog();
         }
     }
 }

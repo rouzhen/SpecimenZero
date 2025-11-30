@@ -13,8 +13,8 @@ public class KeyActions : MonoBehaviour
                 CollectKey();
         }
 
-        if (((1 << other.gameObject.layer) & gameConstants.groundLayer) != 0)
-            BounceOff();
+        // if (((1 << other.gameObject.layer) & gameConstants.groundLayer) != 0)
+        // BounceOff();
     }
 
     public void CollectKey()

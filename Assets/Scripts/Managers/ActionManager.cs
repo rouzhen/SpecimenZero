@@ -10,6 +10,7 @@ public class ActionManager : MonoBehaviour
     public UnityEvent<int> move;
     public UnityEvent<Vector2> fly;
     public UnityEvent swap;
+    public UnityEvent interact;
 
 
     public void OnJumpAction(InputAction.CallbackContext context)
@@ -53,4 +54,12 @@ public class ActionManager : MonoBehaviour
             swap.Invoke();
         }
     }
+    public void OnInteract(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            interact.Invoke();
+        }
+    }
+
 }

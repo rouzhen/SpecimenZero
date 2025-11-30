@@ -1,0 +1,827 @@
+fileFormatVersion: 2
+guid: 6868fa30b524a0b4b97779c24f396a86
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3456634472872534739
+    second: hud2_0
+  - first:
+      213: 5464961714324258731
+    second: hud2_1
+  - first:
+      213: -3131051059632500210
+    second: hud2_2
+  - first:
+      213: -5893856674877609882
+    second: hud2_3
+  - first:
+      213: 1708895056832343175
+    second: hud2_4
+  - first:
+      213: 4494518367687253679
+    second: hud2_5
+  - first:
+      213: -2536786986784557592
+    second: hud2_6
+  - first:
+      213: 1157260948930416924
+    second: hud2_7
+  - first:
+      213: -8967564472053207357
+    second: hud2_8
+  - first:
+      213: 4087338904965815537
+    second: hud2_9
+  - first:
+      213: 4294147768144243688
+    second: hud2_10
+  - first:
+      213: 7741063367088543566
+    second: hud2_11
+  - first:
+      213: -2816986045895441513
+    second: hud2_12
+  - first:
+      213: -7403243307333891560
+    second: hud2_13
+  - first:
+      213: 3831946059962080083
+    second: hud2_14
+  - first:
+      213: 6923985166701559902
+    second: hud2_15
+  - first:
+      213: 5303047041106137283
+    second: hud2_16
+  - first:
+      213: -2076038362480616246
+    second: hud2_17
+  - first:
+      213: -1318608602738429347
+    second: hud2_18
+  - first:
+      213: -2364373097102997225
+    second: hud2_19
+  - first:
+      213: 3821003661128641160
+    second: hud2_20
+  - first:
+      213: -1150437604195323826
+    second: hud2_21
+  - first:
+      213: -1952270700816100519
+    second: hud2_22
+  - first:
+      213: 3371926752441718846
+    second: hud2_23
+  - first:
+      213: -261122985063012572
+    second: hud2_24
+  - first:
+      213: 1890635360362861886
+    second: hud2_25
+  - first:
+      213: -5527817759802408151
+    second: hud2_26
+  - first:
+      213: -5621941335342038408
+    second: hud2_27
+  - first:
+      213: -5932975883624642914
+    second: hud2_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hud2_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 3432
+        width: 994
+        height: 333
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d101ec2419700d0800000000000000
+      internalID: -3456634472872534739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_1
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 3132
+        width: 337
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf386d79b177db40800000000000000
+      internalID: 5464961714324258731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_2
+      rect:
+        serializedVersion: 2
+        x: 1913
+        y: 3107
+        width: 449
+        height: 528
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e029ef876a54c84d0800000000000000
+      internalID: -3131051059632500210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_4
+      rect:
+        serializedVersion: 2
+        x: 2562
+        y: 3132
+        width: 337
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ca9e4000737b710800000000000000
+      internalID: 1708895056832343175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_5
+      rect:
+        serializedVersion: 2
+        x: 3105
+        y: 3108
+        width: 452
+        height: 528
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae977674acbf5e30800000000000000
+      internalID: 4494518367687253679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_7
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 3001
+        width: 948
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11dd6d93ba6f0010800000000000000
+      internalID: 1157260948930416924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_8
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 2565
+        width: 439
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ceead6ff9fcc8380800000000000000
+      internalID: -8967564472053207357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_9
+      rect:
+        serializedVersion: 2
+        x: 2511
+        y: 2536
+        width: 439
+        height: 472
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc1f13141529b830800000000000000
+      internalID: 4087338904965815537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2521
+        width: 993
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb264dc4a0e79b30800000000000000
+      internalID: 4294147768144243688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_11
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 2518
+        width: 463
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e471a135e18cd6b60800000000000000
+      internalID: 7741063367088543566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_12
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 2499
+        width: 464
+        height: 477
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7938b25cd1e08e8d0800000000000000
+      internalID: -2816986045895441513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2014
+        width: 946
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a4390af65624990800000000000000
+      internalID: -7403243307333891560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_14
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 2121
+        width: 2192
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b5f7693aecd2530800000000000000
+      internalID: 3831946059962080083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_15
+      rect:
+        serializedVersion: 2
+        x: 1394
+        y: 1907
+        width: 2193
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e50025303dfe61060800000000000000
+      internalID: 6923985166701559902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_16
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 1560
+        width: 994
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c05158ef25389940800000000000000
+      internalID: 5303047041106137283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_17
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1694
+        width: 2192
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc5240db1e6033e0800000000000000
+      internalID: -2076038362480616246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_18
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1476
+        width: 2192
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d52700c467c53bde0800000000000000
+      internalID: -1318608602738429347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1075
+        width: 948
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7198fa6f13f003fd0800000000000000
+      internalID: -2364373097102997225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_20
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 1235
+        width: 2192
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a2a03d59ee60530800000000000000
+      internalID: 3821003661128641160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 516
+        width: 994
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40bfa12813d800f0800000000000000
+      internalID: -1150437604195323826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_22
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 621
+        width: 549
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9531474242428e4e0800000000000000
+      internalID: -1952270700816100519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_23
+      rect:
+        serializedVersion: 2
+        x: 2134
+        y: 599
+        width: 549
+        height: 503
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38dcef148d7bce20800000000000000
+      internalID: 3371926752441718846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_24
+      rect:
+        serializedVersion: 2
+        x: 2913
+        y: 585
+        width: 549
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42721a0570e406cf0800000000000000
+      internalID: -261122985063012572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_25
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 73
+        width: 948
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35983ed7d2ec3a10800000000000000
+      internalID: 1890635360362861886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_26
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 0
+        width: 502
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 923c1ebf80f3943b0800000000000000
+      internalID: -5527817759802408151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_27
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 9
+        width: 502
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8724ade442adaf1b0800000000000000
+      internalID: -5621941335342038408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hud2_28
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 10
+        width: 502
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96089b3ed5d9ada0800000000000000
+      internalID: -5932975883624642914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a074c034990cd3946afc666f1565bb73
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hud2_0: -3456634472872534739
+      hud2_1: 5464961714324258731
+      hud2_10: 4294147768144243688
+      hud2_11: 7741063367088543566
+      hud2_12: -2816986045895441513
+      hud2_13: -7403243307333891560
+      hud2_14: 3831946059962080083
+      hud2_15: 6923985166701559902
+      hud2_16: 5303047041106137283
+      hud2_17: -2076038362480616246
+      hud2_18: -1318608602738429347
+      hud2_19: -2364373097102997225
+      hud2_2: -3131051059632500210
+      hud2_20: 3821003661128641160
+      hud2_21: -1150437604195323826
+      hud2_22: -1952270700816100519
+      hud2_23: 3371926752441718846
+      hud2_24: -261122985063012572
+      hud2_25: 1890635360362861886
+      hud2_26: -5527817759802408151
+      hud2_27: -5621941335342038408
+      hud2_28: -5932975883624642914
+      hud2_3: -5893856674877609882
+      hud2_4: 1708895056832343175
+      hud2_5: 4494518367687253679
+      hud2_6: -2536786986784557592
+      hud2_7: 1157260948930416924
+      hud2_8: -8967564472053207357
+      hud2_9: 4087338904965815537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,5 +1,8 @@
+using System;
+using System.IO;
 using NUnit.Framework;
 using UnityEditor;
+using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.InputSystem;
@@ -10,13 +13,19 @@ public class GameManager : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
     public string nextSceneName;
+    public int numberOfMemoryShards = 1; // number of memory shards existing in this stage
+    public float maxCorruptionTime = 20f; // limitation of void mode usage
     public int level; // 0 for Tutorial!
     public bool isMuted = false;
 
-    void Start()
+    void Awake()
     {
         // Soft Reset Player Status
         SoftResetPlayerStatus();
+
+        // Set Stage-Specific values to GC
+        gameConstants.MaxCorruptionTime = maxCorruptionTime;
+        gameConstants.NumberOfMemoryShards = numberOfMemoryShards;
     }
 
     float ToDecibel(float v)
@@ -37,7 +46,6 @@ public class GameManager : MonoBehaviour
     {
         VolumeChange(gameConstants.BGMMixer, "BGMVolume", volume);
     }
-
 
     public void OnRestartGame()
     {
@@ -71,6 +79,7 @@ public class GameManager : MonoBehaviour
         playerStatus.holdingKey = false;
         playerStatus.Corruption = 0f;
         playerStatus.disableInput = false;
+        playerStatus.MemoryCollection = 0;
     }
 
     // Pause Game Logic
@@ -107,6 +116,41 @@ public class GameManager : MonoBehaviour
         SceneManager.LoadScene("MainMenu");
     }
 
+    public void ReturnToLevelSelect()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("LevelSelect");
+    }
+
+    public void UpdateLevelCleared()
+    {
+        var path = Path.Combine(Application.persistentDataPath, "LevelProgression.jsonl");
+        var progresses = LevelManager.LoadAll(path);
+
+        var currentScene = SceneManager.GetActiveScene().name;
+        var updated = false;
+
+        for (int i = 0; i < progresses.Count; i++)
+        {
+            var p = progresses[i];
+            if (string.Equals(p.sceneName, currentScene, StringComparison.Ordinal))
+            {
+                if (!p.cleared)
+                {
+                    p.cleared = true;
+                    LevelManager.SaveAll(path, progresses);
+                }
+                updated = true;
+                break;
+            }
+        }
+
+        if (!updated)
+        {
+            Debug.LogWarning($"[UpdateLevelCleared] Scene '{currentScene}' not found in {path}.");
+        }
+    }
+
     public void QuitGame()
     {
 #if UNITY_EDITOR
@@ -116,5 +160,12 @@ public class GameManager : MonoBehaviour
         // quits standalone player
         Application.Quit();
 #endif
+    }
+
+
+    // All scene change
+    public void LoadLevel1()
+    {
+        SceneManager.LoadScene("Level_One (1)- rz");
     }
 }

@@ -7,6 +7,10 @@ TagManager:
   - Key
   - Echo
   - Void
+  - MemoryShard
+  - Interactable
+  - Frozen
+  - Heated
   layers:
   - Default
   - TransparentFX
@@ -17,10 +21,10 @@ TagManager:
   - Trap
   - Player
   - Background
-  - 
-  - 
-  - 
-  - 
+  - Void
+  - PhysicalObject
+  - AbstractObject
+  - OneWayGround
   - 
   - 
   - 
@@ -47,14 +51,14 @@ TagManager:
   - name: Background
     uniqueID: 314764283
     locked: 0
+  - name: Fog
+    uniqueID: 1148010175
+    locked: 0
   - name: World
     uniqueID: 335442569
     locked: 0
   - name: Player_Obstacles
     uniqueID: 2472316399
-    locked: 0
-  - name: Fog
-    uniqueID: 1148010175
     locked: 0
   m_RenderingLayers:
   - Default

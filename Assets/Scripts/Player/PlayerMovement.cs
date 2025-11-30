@@ -1,4 +1,5 @@
 using System;
+using NUnit.Framework;
 using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -6,6 +7,8 @@ using UnityEngine.Rendering;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Frozen Platform")]
+    public bool isFrozen = false;
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
@@ -15,11 +18,14 @@ public class PlayerMovement : MonoBehaviour
     private SpriteRenderer sr;
     private Animator animator;
     private int dir;
-    private bool isGrounded = false;
+    [NonSerialized] public bool isGrounded = false;
+    private bool running = false;
     private bool jumpPressed = false;
-    private bool moving = false;
     private Vector2 boxCenter;
     private Vector2 groundBoxSize;
+    [NonSerialized] public bool outOfBody = false;
+    [NonSerialized] public bool setVelZero = false;
+
 
     void Start()
     {
@@ -29,9 +35,16 @@ public class PlayerMovement : MonoBehaviour
         sr = gameObject.GetComponent<SpriteRenderer>();
         animator = gameObject.GetComponent<Animator>();
     }
+    void OnEnable()
+    {
+        running = false;
+    }
 
     void Update()
     {
+        // Animation set for outOfBody
+        if (playerStatus.twoBody) { animator.SetBool("outOfBody", outOfBody); }
+
         // Player Position Storing
         playerStatus.position = transform.position;
 
@@ -58,6 +71,7 @@ public class PlayerMovement : MonoBehaviour
         animator.SetBool("isGrounded", isGrounded);
         animator.SetBool("fall", !isGrounded && (rb.linearVelocityY <= 0.1));
         animator.SetBool("jump", !isGrounded && (rb.linearVelocityY > 0.1));
+
     }
 
     public void PlayerDie()
@@ -67,11 +81,19 @@ public class PlayerMovement : MonoBehaviour
 
     void FixedUpdate()
     {
-        if (playerStatus.disableInput)
-            return;
+        if (setVelZero)
+        {
+            rb.linearVelocity = Vector2.zero;
+            setVelZero = false;
+        }
+        if (outOfBody) return;
+        if (playerStatus.disableInput) return;
 
         // Movement (x axis)
         Move(dir);
+
+        // Running Check (for SFX)
+        RunningCheck();
 
         // Fall
         Fall();
@@ -83,20 +105,50 @@ public class PlayerMovement : MonoBehaviour
             gameConstants.PlayerGroundCheckBoxHeight
         );
 
-        isGrounded = Physics2D.BoxCast(
+        int mask = gameConstants.groundLayer | gameConstants.oneWayGroundLayer | gameConstants.physicalLayer;
+
+        var hit = Physics2D.BoxCast(
             boxCenter,
             groundBoxSize,
             0f,
             Vector2.down,
             gameConstants.PlayerGroundCheckDistance,
-            gameConstants.groundLayer
+            mask
         );
+        isGrounded = hit.collider != null;
+        if (hit.collider != null)
+        {
+            if (hit.collider.CompareTag("Frozen"))
+            {
+                isFrozen = true;  // 예시
+            }
+            else
+            {
+                isFrozen = false;
+            }
+        }
 
         if (jumpPressed && isGrounded)
         {
+            gameConstants.onPlayerJump.Raise();
             rb.AddForce(Vector2.up * gameConstants.PlayerJumpForce, ForceMode2D.Impulse);
             jumpPressed = false;
         }
+
+        // velocity clamp
+        if (rb.linearVelocityY > 7)
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocityX, math.max(7, rb.linearVelocityY));
+        }
+    }
+
+    void RunningCheck()
+    {
+        // Running?
+        var tempRunning = isGrounded && (math.abs(rb.linearVelocityX) > 0.1);
+        if ((!running) && tempRunning) { gameConstants.onPlayerRun.Raise(); }
+        if (running && (!tempRunning)) { gameConstants.onPlayerStopRunning.Raise(); }
+        running = tempRunning;
     }
 
     void OnJump(InputAction.CallbackContext context)
@@ -120,11 +172,17 @@ public class PlayerMovement : MonoBehaviour
     {
         // Debug.Log($"Dir value {dir}");
         var v = rb.linearVelocity;
+        float targetVX = dir * gameConstants.PlayerMaxSpeedX;
+        float accel = gameConstants.PlayerAccelX;
+        float deccel = gameConstants.PlayerDeccelX;
+
+        if (isFrozen)
+        {
+            accel *= gameConstants.frozenAccelMultiplier;
+            deccel *= gameConstants.frozenDeccelMultiplier;
+        }
         if (dir != 0)
         {
-            float targetVX = dir * gameConstants.PlayerMaxSpeedX;
-            float accel = gameConstants.PlayerAccelX;
-
             v.x = Mathf.MoveTowards(v.x, targetVX, accel * Time.fixedDeltaTime);
 
             if (Mathf.Abs(v.x) > gameConstants.PlayerMaxSpeedX)
@@ -132,7 +190,7 @@ public class PlayerMovement : MonoBehaviour
         }
         else
         {
-            v.x = Mathf.MoveTowards(v.x, 0f, gameConstants.PlayerDeccelX * Time.fixedDeltaTime);
+            if (!isFrozen) v.x = Mathf.MoveTowards(v.x, 0f, deccel * Time.fixedDeltaTime);
         }
 
         rb.linearVelocity = v;
@@ -156,7 +214,6 @@ public class PlayerMovement : MonoBehaviour
             return;
         dir = value;
         Facing(dir);
-        moving = dir != 0;
     }
 
     public void Jump(bool b)

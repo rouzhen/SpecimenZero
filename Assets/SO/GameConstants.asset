@@ -12,27 +12,48 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03608c35221c15844adc1c059727fb5a, type: 3}
   m_Name: GameConstants
   m_EditorClassIdentifier: 
+  InitialSaturation: 0
   PlayerAccelX: 100
   PlayerMaxSpeedX: 4.5
   PlayerDeccelX: 100
   PlayerJumpForce: 7
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
-  PlayerGroundCheckDistance: 0.8
+  PlayerGroundCheckDistance: 0.01
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
+  InteractBoxOffset: 1
+  InteractBoxSize: {x: 1, y: 1}
   flyAccel: 10
   flyMaxSpeed: 10
-  MaxCorruptionTime: 50
+  MaxCorruptionTime: 20
+  NumberOfMemoryShards: 1
+  frozenAccelMultiplier: 0.5
+  frozenDeccelMultiplier: 0.03
+  heatDeltaTemperaturePerSec: 0.25
+  frozenDeltaTemperaturePerSec: 0.25
+  restoreDeltaTemperaturePerSec: 1
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
+  oneWayGroundLayer:
+    serializedVersion: 2
+    m_Bits: 4096
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
+  voidLayer:
+    serializedVersion: 2
+    m_Bits: 512
   trapLayer:
     serializedVersion: 2
     m_Bits: 64
+  physicalLayer:
+    serializedVersion: 2
+    m_Bits: 1024
+  abstractLayer:
+    serializedVersion: 2
+    m_Bits: 2048
   cameraSmoothSpeed: 5
   cameraOffset: {x: 0, y: 0, z: 0}
   onPlayerDie: {fileID: 11400000, guid: e34a91ff4cb14aa4e927f900567f2dd5, type: 2}
@@ -44,9 +65,23 @@ MonoBehaviour:
   onKeyCollect: {fileID: 11400000, guid: bc26d66a7c2cfb94fad194b6dd7e1f5b, type: 2}
   onKeyDrop: {fileID: 11400000, guid: 566c7b573fa8d0044a139003f614a1e6, type: 2}
   onCorrupt: {fileID: 11400000, guid: 67687a56078d53240bfd0777a12da5e5, type: 2}
+  onPlayerSwap: {fileID: 11400000, guid: 6bdfccccccc03184bac2d6e83c4d23ab, type: 2}
+  onPlayerRun: {fileID: 11400000, guid: cfedc7ec3f8c0a94394764688e5f46aa, type: 2}
+  onPlayerStopRunning: {fileID: 11400000, guid: 4de607a2b22bf444e84bedfe2481c894, type: 2}
+  onPlayerJump: {fileID: 11400000, guid: 66fd45556d1051442b703385f61131cb, type: 2}
+  onButtonPushed: {fileID: 11400000, guid: b6344fcc2a0f67b43aa348f6ed4503cb, type: 2}
+  onMemoryTouched: {fileID: 11400000, guid: 268ff696e21dcc44287e39d77f025a4d, type: 2}
+  onFogOff: {fileID: 11400000, guid: 2e6bcbbdeed8bf34ea09a7468c5fbf47, type: 2}
+  onForceSwap: {fileID: 11400000, guid: 8a3392a4644f17e45b2e74c11232590f, type: 2}
+  onLevelClear: {fileID: 11400000, guid: 34e416465346d2247b58e836e910bcf4, type: 2}
+  onEnableIngameCG: {fileID: 11400000, guid: 00719cd72f0dd0f4f89c6f73a05b61cb, type: 2}
+  onDisableIngameCG: {fileID: 11400000, guid: 884e55d82ad93cc428448e40b18f2bc7, type: 2}
+  OnEnableDialogue: {fileID: 11400000, guid: bd25af252242cd8468753301b051e911, type: 2}
+  OnDisableDialogue: {fileID: 11400000, guid: 1a3018ad4f3670746849816cf78a46c5, type: 2}
   keyPrefab: {fileID: 7860157368598496237, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
   isMuted: 0
   BGMMixer: {fileID: 3644096737452886084, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
   SFXMixer: {fileID: -5838380600755507281, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
   MusicVolume: 1
   SFXVolume: 1
+  CPS: 60

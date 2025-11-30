@@ -5,6 +5,8 @@ using UnityEngine.UI;
 
 public class UIController : MonoBehaviour
 {
+    [Header("Player Status")]
+    public PlayerStatus playerStatus;
     [Header("HUD Counters")]
     public TextMeshProUGUI keyCounterText;
     public TextMeshProUGUI memoryOrbCounterText;
@@ -101,12 +103,14 @@ public class UIController : MonoBehaviour
 
     public void ShowPauseUI()
     {
+        playerStatus.disableInput = true;
         pauseUI.SetActive(true);
         pauseButtonImage.sprite = pausedSprite;
     }
 
     public void ClosePauseUI()
     {
+        playerStatus.disableInput = false;
         if (pauseUI)
             pauseUI.SetActive(false);
         if (gameUI)
@@ -138,6 +142,7 @@ public class UIController : MonoBehaviour
     {
         if (infoUI)
         {
+            playerStatus.disableInput = true;
             infoUI.SetActive(true);
         }
     }
@@ -146,6 +151,7 @@ public class UIController : MonoBehaviour
     {
         if (infoUI)
         {
+            playerStatus.disableInput = false;
             infoUI.SetActive(false);
         }
     }

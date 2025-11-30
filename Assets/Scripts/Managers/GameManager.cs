@@ -30,13 +30,16 @@ public class GameManager : MonoBehaviour
 
     float ToDecibel(float v)
     {
-        if (v <= 0.0001f) return -80f;
+        if (v <= 0.0001f)
+            return -80f;
         return Mathf.Log10(v) * 20f;
     }
+
     void VolumeChange(AudioMixerGroup mixerGroup, string exposedParam, float volume01)
     {
         mixerGroup.audioMixer.SetFloat(exposedParam, ToDecibel(volume01));
     }
+
     public void OnSFXVolumeChange(float volume)
     {
         VolumeChange(gameConstants.SFXMixer, "SFXVolume", volume);
@@ -161,5 +164,4 @@ public class GameManager : MonoBehaviour
         Application.Quit();
 #endif
     }
-
 }

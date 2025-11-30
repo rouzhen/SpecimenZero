@@ -1,3 +1,5 @@
+using System;
+using System.IO;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.ShaderGraph.Internal;
@@ -112,6 +114,41 @@ public class GameManager : MonoBehaviour
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene("MainMenu");
+    }
+
+    public void ReturnToLevelSelect()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("LevelSelect");
+    }
+
+    public void UpdateLevelCleared()
+    {
+        var path = Path.Combine(Application.persistentDataPath, "LevelProgression.jsonl");
+        var progresses = LevelManager.LoadAll(path);
+
+        var currentScene = SceneManager.GetActiveScene().name;
+        var updated = false;
+
+        for (int i = 0; i < progresses.Count; i++)
+        {
+            var p = progresses[i];
+            if (string.Equals(p.sceneName, currentScene, StringComparison.Ordinal))
+            {
+                if (!p.cleared)
+                {
+                    p.cleared = true;
+                    LevelManager.SaveAll(path, progresses);
+                }
+                updated = true;
+                break;
+            }
+        }
+
+        if (!updated)
+        {
+            Debug.LogWarning($"[UpdateLevelCleared] Scene '{currentScene}' not found in {path}.");
+        }
     }
 
     public void QuitGame()

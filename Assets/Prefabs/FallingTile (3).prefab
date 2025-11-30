@@ -128,7 +128,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 2.2733333, y: 0.2822222}
+    oldSize: {x: 1.9980469, y: 0.24804688}
     newSize: {x: 1.55, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -175,7 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dcd8bdb41fa2dd34a8df23c547b090b4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  crumbleDelay: 0.5
+  crumbleDelay: 0.8
   shakeDuration: 0.3
   blinkDuration: 0.3
   shakeIntensity: 0.05

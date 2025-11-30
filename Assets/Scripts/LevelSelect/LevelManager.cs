@@ -7,8 +7,11 @@ using UnityEngine.UI;
 
 public class LevelManager : MonoBehaviour
 {
-    [SerializeField] Transform gridParent;
-    [SerializeField] string jsonlFileName = "LevelProgression.jsonl";
+    [SerializeField]
+    Transform gridParent;
+
+    [SerializeField]
+    string jsonlFileName = "LevelProgression.jsonl";
 
     List<LevelProgress> levelProgresses;
 
@@ -46,6 +49,7 @@ public class LevelManager : MonoBehaviour
         for (int i = n; i < buttons.Length; i++)
             buttons[i].interactable = false;
     }
+
     void Start()
     {
         Debug.Log("Save path: " + Application.persistentDataPath);
@@ -65,21 +69,28 @@ public class LevelManager : MonoBehaviour
 
     static void EnsureDefaultIfMissing(string path)
     {
-        if (File.Exists(path)) return;
+        if (File.Exists(path))
+            return;
         var items = new List<LevelProgress>
         {
             new LevelProgress
             {
                 idx = 0,
-                sceneName = "Tutorial_Level",
-                cleared = false
+                sceneName = "1-1",
+                cleared = false,
             },
             new LevelProgress
             {
                 idx = 1,
-                sceneName = "Level_One",
-                cleared = false
-            }
+                sceneName = "1-2",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 2,
+                sceneName = "1-3",
+                cleared = false,
+            },
         };
         SaveAll(path, items);
     }
@@ -87,16 +98,19 @@ public class LevelManager : MonoBehaviour
     public static List<LevelProgress> LoadAll(string path)
     {
         var list = new List<LevelProgress>();
-        if (!File.Exists(path)) return list;
+        if (!File.Exists(path))
+            return list;
 
         using (var sr = new StreamReader(path))
         {
             string line;
             while ((line = sr.ReadLine()) != null)
             {
-                if (string.IsNullOrWhiteSpace(line)) continue;
+                if (string.IsNullOrWhiteSpace(line))
+                    continue;
                 var obj = JsonUtility.FromJson<LevelProgress>(line);
-                if (obj != null) list.Add(obj);
+                if (obj != null)
+                    list.Add(obj);
             }
         }
         return list;
@@ -119,3 +133,6 @@ public class LevelProgress
     public string sceneName;
     public bool cleared;
 }
+
+// for jae, LevelProgression.jsonl file is located at
+// c:\Users\Admin\AppData\LocalLow\DefaultCompany\EchoesOfLight

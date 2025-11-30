@@ -17732,6 +17732,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MemoryShard
       objectReference: {fileID: 0}
+    - target: {fileID: 4474527035561522773, guid: acd5e8ac39a3fb44fa773204b3b31482, type: 3}
+      propertyPath: m_Controller
+      value: 
+      objectReference: {fileID: 9100000, guid: 680e432638bd83f499ef1c505e8486c6, type: 2}
     - target: {fileID: 5208430559793347372, guid: acd5e8ac39a3fb44fa773204b3b31482, type: 3}
       propertyPath: m_LocalPosition.x
       value: 18.019135

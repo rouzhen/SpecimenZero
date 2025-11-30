@@ -85,6 +85,12 @@ public class LevelManager : MonoBehaviour
                 sceneName = "1-2",
                 cleared = false,
             },
+            new LevelProgress
+            {
+                idx = 2,
+                sceneName = "1-3",
+                cleared = false,
+            },
         };
         SaveAll(path, items);
     }

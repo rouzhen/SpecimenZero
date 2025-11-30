@@ -162,5 +162,8 @@ public class GameManager : MonoBehaviour
 #endif
     }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> aa84bc096d7fcf3421fb5d45730551eed7924d9e
 }

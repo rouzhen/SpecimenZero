@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 9164798508171631844}
   - component: {fileID: 2125073030906998210}
   m_Layer: 10
-  m_Name: Interactable-Caller(Button)
+  m_Name: Caller(Button)
   m_TagString: Interactable
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -79,7 +79,7 @@ SpriteRenderer:
   m_SortingLayerID: -1822650897
   m_SortingLayer: 4
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7171969970850373840, guid: e09db930856d5394ab1b72bdb928fcf3, type: 3}
+  m_Sprite: {fileID: -7130295507156193745, guid: e8b1e5732028b144093fc05850b45cb4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -124,17 +124,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.002016306, y: 0.21250069}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 0.62630206}
+    pivot: {x: 0.5, y: 0}
+    oldSize: {x: 0.5, y: 0.42578125}
     newSize: {x: 4.26, y: 3.84}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.12, y: 0.73}
+  m_Size: {x: 0.5110717, y: 0.44702864}
   m_EdgeRadius: 0
 --- !u!114 &9164798508171631844
 MonoBehaviour:

@@ -5,6 +5,7 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
     public Vector2 initialPos;
     public Vector2 targetPos;
     public bool startWithMoving = true;
+    public bool resetPosWhenDeactivated = true;
     public float speed = 5f;
 
     private bool isMoving = false;
@@ -13,8 +14,8 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
     private void Start()
     {
+        transform.position = initialPos; // 먼저 위치 세팅
         if (startWithMoving) { crt = StartCoroutine(RoundTrip()); }
-        transform.position = initialPos;
     }
 
     public void OnCalled(string state)
@@ -34,7 +35,6 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
 
     private void Deactivate()
     {
-        Debug.Log("TLqkf");
         if (crt != null)
         {
             StopCoroutine(crt);
@@ -42,6 +42,12 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
         }
 
         isMoving = false;
+
+        if (resetPosWhenDeactivated)
+        {
+            transform.position = initialPos;
+            direction = true; // 다음에 다시 시작하면 initial -> target
+        }
     }
 
     private System.Collections.IEnumerator RoundTrip()
@@ -58,12 +64,10 @@ public class CallableRoundTrip : MonoBehaviour, ICallable
                     to,
                     speed * Time.deltaTime
                 );
-
                 yield return null;
             }
 
-            if (!isMoving)
-                break;
+            if (!isMoving) break;
 
             transform.position = to;
             direction = !direction;

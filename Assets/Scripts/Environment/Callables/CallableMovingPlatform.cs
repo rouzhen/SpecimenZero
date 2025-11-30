@@ -5,26 +5,37 @@ using UnityEngine;
 [RequireComponent(typeof(BoxCollider2D))]
 public class CallableRoundTripPlatform : MonoBehaviour, ICallable
 {
-    [Header("Endpoints (world space X/Y)")]
-    public Vector2 initialPos = Vector2.zero;
-    public Vector2 targetPos = new Vector2(2f, 0f);
+    [Header("Endpoints (editable X/Y)")]
+    public Vector2 pointA = Vector2.zero;
+    public Vector2 pointB = new Vector2(2f, 0f);
 
     [Header("Movement")]
     public float speed = 2f;
-    public bool startAtTarget = false;
+    public bool pingPong = true;
+    public bool startAtB = false;
     public bool startWithMoving = false;
+    public float waitAtEndpoints = 0.5f;
+
+    [Header("Smoothing / Anti-boost")]
+    public bool cosineEase = true;
+    public float endpointDeadzone = 0.05f;
+    public bool hardZeroAtFlip = true;
 
     private Rigidbody2D rb;
 
     private bool isMoving = false;
-    private bool goingToTarget = true;
-
     private Vector2 lastPosition;
     private Vector2 delta;
 
     private readonly List<Rigidbody2D> riders = new List<Rigidbody2D>();
 
-    // ----- Unity Lifecycle -----
+    // easing-based motion state
+    private Vector2 a, b;
+    private float t01 = 0f;   // 0..1 progress A->B
+    private int dir = 1;      // +1 forward, -1 backward
+    private bool waiting = false;
+    private float waitTimer = 0f;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -33,15 +44,20 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
 
     private void Start()
     {
-        if (startAtTarget)
+        a = pointA;
+        b = pointB;
+
+        if (startAtB)
         {
-            rb.position = targetPos;
-            goingToTarget = false;
+            rb.position = b;
+            t01 = 1f;
+            dir = -1;
         }
         else
         {
-            rb.position = initialPos;
-            goingToTarget = true;
+            rb.position = a;
+            t01 = 0f;
+            dir = 1;
         }
 
         lastPosition = rb.position;
@@ -49,31 +65,79 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
 
     private void FixedUpdate()
     {
+        Vector2 beforePos = rb.position;
+
         if (isMoving)
         {
-            Vector2 currentPos = rb.position;
-            Vector2 target = goingToTarget ? targetPos : initialPos;
-
-            float step = speed * Time.fixedDeltaTime;
-            Vector2 newPos = Vector2.MoveTowards(currentPos, target, step);
-
-            rb.MovePosition(newPos);
-
-            if (Vector2.SqrMagnitude(newPos - target) < 0.0001f)
+            if (waiting)
             {
-                goingToTarget = !goingToTarget;
+                waitTimer -= Time.fixedDeltaTime;
+                if (waitTimer <= 0f) waiting = false;
+            }
+            else
+            {
+                float dist = Vector2.Distance(a, b);
+                if (dist > 0.0001f)
+                {
+                    float stepLinear = (speed / dist) * Time.fixedDeltaTime * dir;
+                    float tNext = Mathf.Clamp01(t01 + stepLinear);
+
+                    float Ease(float t) => cosineEase ? 0.5f - 0.5f * Mathf.Cos(Mathf.PI * t) : t;
+
+                    Vector2 nextPos = Vector2.Lerp(a, b, Ease(tNext));
+                    rb.MovePosition(nextPos);
+
+                    bool hitEnd = (tNext <= 0f) || (tNext >= 1f);
+                    if (hitEnd)
+                    {
+                        if (pingPong)
+                        {
+                            rb.MovePosition((tNext <= 0f) ? a : b);
+
+                            if (waitAtEndpoints > 0f)
+                            {
+                                waiting = true;
+                                waitTimer = waitAtEndpoints;
+                            }
+
+                            dir *= -1;
+
+                            if (hardZeroAtFlip)
+                            {
+                                delta = Vector2.zero;
+                                lastPosition = rb.position;
+                            }
+                        }
+                        else
+                        {
+                            // stop at B in one-way mode
+                            if (tNext >= 1f) isMoving = false;
+                        }
+                    }
+
+                    t01 = tNext;
+                }
             }
         }
 
         delta = rb.position - lastPosition;
 
-        if (riders.Count > 0 && delta != Vector2.zero)
+        // apply carry to riders (keep rider system)
+        Vector2 carry = delta;
+
+        // endpoint deadzone: suppress carry near endpoints
+        bool nearEnd =
+            (Vector2.Distance(rb.position, a) <= endpointDeadzone) ||
+            (Vector2.Distance(rb.position, b) <= endpointDeadzone);
+        if (nearEnd) carry = Vector2.zero;
+
+        if (riders.Count > 0 && carry != Vector2.zero)
         {
             for (int i = riders.Count - 1; i >= 0; i--)
             {
                 var r = riders[i];
                 if (r == null) { riders.RemoveAt(i); continue; }
-                r.position += delta;
+                r.position += carry; // keep original rider move logic
             }
         }
 
@@ -107,9 +171,9 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.cyan;
-        Gizmos.DrawSphere(initialPos, 0.08f);
-        Gizmos.DrawSphere(targetPos, 0.08f);
-        Gizmos.DrawLine(initialPos, targetPos);
+        Gizmos.DrawSphere(pointA, 0.08f);
+        Gizmos.DrawSphere(pointB, 0.08f);
+        Gizmos.DrawLine(pointA, pointB);
     }
 
     // ----- Rider Handling -----

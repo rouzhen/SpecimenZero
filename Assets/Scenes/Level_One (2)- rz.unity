@@ -6643,6 +6643,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: crumbleDelay
+      value: 1.3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6652,7 +6656,7 @@ PrefabInstance:
       addedObject: {fileID: 467852216}
     - targetCorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 467852215}
+      addedObject: {fileID: 467852219}
   m_SourcePrefab: {fileID: 100100000, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
 --- !u!4 &467852213 stripped
 Transform:
@@ -6664,28 +6668,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
   m_PrefabInstance: {fileID: 467852212}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &467852215
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 467852214}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: adea8a759ca5a5741b7ea19f2dedeb86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pointA: {x: 19, y: 13}
-  pointB: {x: 19, y: 13}
-  speed: 4
-  pingPong: 1
-  startAtB: 0
-  startWithMoving: 1
-  waitAtEndpoints: 0.5
-  cosineEase: 1
-  endpointDeadzone: 0.05
-  hardZeroAtFlip: 1
 --- !u!50 &467852216
 Rigidbody2D:
   serializedVersion: 5
@@ -6713,6 +6695,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &467852219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 467852214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8813f18d0f9e33446810dd8c477eb92f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pointA: {x: 19, y: 12}
+  pointB: {x: 19, y: 14}
+  speed: 4
+  pingPong: 1
+  startAtB: 0
+  startWithMoving: 1
+  waitAtEndpoints: 0.5
+  cosineEase: 1
+  endpointDeadzone: 0.05
+  hardZeroAtFlip: 1
 --- !u!1001 &469945136
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -36933,7 +36937,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 29.21
+      value: 15.42
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -37100,13 +37104,37 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1405964281}
     m_Modifications:
+    - target: {fileID: 1267455648558499546, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.b
+      value: 0.38431373
+      objectReference: {fileID: 0}
+    - target: {fileID: 1267455648558499546, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.g
+      value: 0.38431373
+      objectReference: {fileID: 0}
+    - target: {fileID: 1267455648558499546, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.r
+      value: 0.91764706
+      objectReference: {fileID: 0}
     - target: {fileID: 2052192028825468857, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Name
-      value: DarkFog (1)
+      value: 'HeatDarkFog '
       objectReference: {fileID: 0}
     - target: {fileID: 2052192028825468857, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_IsActive
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3530629219600825479, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.b
+      value: 0.38431373
+      objectReference: {fileID: 0}
+    - target: {fileID: 3530629219600825479, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.g
+      value: 0.38431373
+      objectReference: {fileID: 0}
+    - target: {fileID: 3530629219600825479, guid: dd12745da5603c44c95b59432ec93812, type: 3}
+      propertyPath: m_Color.r
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 5222656319842094742, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Enabled
@@ -37118,15 +37146,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6126499255776126451, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Color.b
-      value: 1
+      value: 0.38431373
       objectReference: {fileID: 0}
     - target: {fileID: 6126499255776126451, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Color.g
-      value: 1
+      value: 0.38431373
       objectReference: {fileID: 0}
     - target: {fileID: 6126499255776126451, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Color.r
-      value: 1
+      value: 0.91764706
       objectReference: {fileID: 0}
     - target: {fileID: 6126499255776126451, guid: dd12745da5603c44c95b59432ec93812, type: 3}
       propertyPath: m_Enabled
@@ -143462,6 +143490,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: crumbleDelay
+      value: 1.3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -143471,7 +143503,7 @@ PrefabInstance:
       addedObject: {fileID: 1695851369}
     - targetCorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1695851368}
+      addedObject: {fileID: 1695851372}
   m_SourcePrefab: {fileID: 100100000, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
 --- !u!4 &1695851366 stripped
 Transform:
@@ -143483,28 +143515,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
   m_PrefabInstance: {fileID: 1695851365}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1695851368
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1695851367}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: adea8a759ca5a5741b7ea19f2dedeb86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pointA: {x: 11.7, y: 12}
-  pointB: {x: 11.7, y: 15}
-  speed: 4
-  pingPong: 1
-  startAtB: 1
-  startWithMoving: 1
-  waitAtEndpoints: 0.5
-  cosineEase: 1
-  endpointDeadzone: 0.05
-  hardZeroAtFlip: 1
 --- !u!50 &1695851369
 Rigidbody2D:
   serializedVersion: 5
@@ -143532,6 +143542,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1695851372
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1695851367}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8813f18d0f9e33446810dd8c477eb92f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pointA: {x: 11.7, y: 12}
+  pointB: {x: 11.7, y: 15}
+  speed: 4
+  pingPong: 1
+  startAtB: 1
+  startWithMoving: 1
+  waitAtEndpoints: 0.5
+  cosineEase: 1
+  endpointDeadzone: 0.05
+  hardZeroAtFlip: 1
 --- !u!1001 &1717115954
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -143909,6 +143941,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: crumbleDelay
+      value: 1.3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -143918,7 +143954,7 @@ PrefabInstance:
       addedObject: {fileID: 1830681664}
     - targetCorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1830681663}
+      addedObject: {fileID: 1830681667}
   m_SourcePrefab: {fileID: 100100000, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
 --- !u!4 &1830681661 stripped
 Transform:
@@ -143930,28 +143966,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
   m_PrefabInstance: {fileID: 1830681660}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1830681663
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1830681662}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: adea8a759ca5a5741b7ea19f2dedeb86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pointA: {x: 8, y: 12.5}
-  pointB: {x: 8, y: 14.5}
-  speed: 4
-  pingPong: 1
-  startAtB: 0
-  startWithMoving: 1
-  waitAtEndpoints: 0.5
-  cosineEase: 1
-  endpointDeadzone: 0.05
-  hardZeroAtFlip: 1
 --- !u!50 &1830681664
 Rigidbody2D:
   serializedVersion: 5
@@ -143979,6 +143993,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1830681667
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1830681662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8813f18d0f9e33446810dd8c477eb92f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pointA: {x: 8, y: 12.5}
+  pointB: {x: 8, y: 14.5}
+  speed: 4
+  pingPong: 1
+  startAtB: 0
+  startWithMoving: 1
+  waitAtEndpoints: 0.5
+  cosineEase: 1
+  endpointDeadzone: 0.05
+  hardZeroAtFlip: 1
 --- !u!1001 &1880650990
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -144039,6 +144075,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: crumbleDelay
+      value: 1.3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -144048,7 +144088,7 @@ PrefabInstance:
       addedObject: {fileID: 1880650994}
     - targetCorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 1880650993}
+      addedObject: {fileID: 1880650997}
   m_SourcePrefab: {fileID: 100100000, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
 --- !u!4 &1880650991 stripped
 Transform:
@@ -144060,28 +144100,6 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
   m_PrefabInstance: {fileID: 1880650990}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1880650993
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1880650992}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: adea8a759ca5a5741b7ea19f2dedeb86, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  pointA: {x: 15.3, y: 14.5}
-  pointB: {x: 15.3, y: 11.5}
-  speed: 4
-  pingPong: 1
-  startAtB: 0
-  startWithMoving: 1
-  waitAtEndpoints: 0.5
-  cosineEase: 1
-  endpointDeadzone: 0.05
-  hardZeroAtFlip: 1
 --- !u!50 &1880650994
 Rigidbody2D:
   serializedVersion: 5
@@ -144109,6 +144127,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &1880650997
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1880650992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8813f18d0f9e33446810dd8c477eb92f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pointA: {x: 15.3, y: 14.5}
+  pointB: {x: 15.3, y: 11.5}
+  speed: 4
+  pingPong: 1
+  startAtB: 0
+  startWithMoving: 1
+  waitAtEndpoints: 0.5
+  cosineEase: 1
+  endpointDeadzone: 0.05
+  hardZeroAtFlip: 1
 --- !u!1001 &1895108622
 PrefabInstance:
   m_ObjectHideFlags: 0

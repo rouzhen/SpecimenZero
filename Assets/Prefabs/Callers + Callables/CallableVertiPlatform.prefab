@@ -76,8 +76,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1822650897
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: -73321245445829564, guid: 552ee88e29e646e439beaa385f4f892a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -134,7 +134,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 2, y: 0.25390625}
+  m_Size: {x: 2, y: 0.25}
   m_EdgeRadius: 0
 --- !u!50 &7236494258320904448
 Rigidbody2D:
@@ -175,8 +175,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8813f18d0f9e33446810dd8c477eb92f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pointA: {x: -5, y: 0}
-  pointB: {x: -5, y: 4}
+  pointA: {x: 0, y: -3.125}
+  pointB: {x: 0, y: 2.875}
   speed: 2
   pingPong: 1
   startAtB: 0

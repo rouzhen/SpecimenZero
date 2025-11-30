@@ -65,6 +65,7 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onMemoryTouched;
     public SimpleGameEvent onFogOff;
     public SimpleGameEvent onForceSwap;
+    public SimpleGameEvent onLevelClear;
     [Header("UI - Game Events")]
     public ImageGameEvent onEnableIngameCG;
     public SimpleGameEvent onDisableIngameCG;

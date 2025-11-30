@@ -1,0 +1,788 @@
+fileFormatVersion: 2
+guid: d8baec5e0da5ff540a1d2e60deb02f74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3149669510414782136
+    second: UI Sci-Fi Parts_0
+  - first:
+      213: -9006786445282301228
+    second: UI Sci-Fi Parts_1
+  - first:
+      213: 4690183225906515846
+    second: UI Sci-Fi Parts_2
+  - first:
+      213: 5335865700418860708
+    second: UI Sci-Fi Parts_3
+  - first:
+      213: -2430367218873202470
+    second: UI Sci-Fi Parts_4
+  - first:
+      213: -727642005202265159
+    second: UI Sci-Fi Parts_5
+  - first:
+      213: 7098346964379482701
+    second: UI Sci-Fi Parts_6
+  - first:
+      213: 6782083925890017792
+    second: UI Sci-Fi Parts_7
+  - first:
+      213: -1986560244551339186
+    second: UI Sci-Fi Parts_8
+  - first:
+      213: 1325456477428943896
+    second: UI Sci-Fi Parts_9
+  - first:
+      213: 7958021961912690677
+    second: UI Sci-Fi Parts_10
+  - first:
+      213: -6293551163174207206
+    second: UI Sci-Fi Parts_11
+  - first:
+      213: 1886905306473112252
+    second: UI Sci-Fi Parts_12
+  - first:
+      213: -6744559987128051046
+    second: UI Sci-Fi Parts_13
+  - first:
+      213: 3853567662488487938
+    second: UI Sci-Fi Parts_14
+  - first:
+      213: -2593602500528831676
+    second: UI Sci-Fi Parts_15
+  - first:
+      213: -6276346338088376560
+    second: UI Sci-Fi Parts_16
+  - first:
+      213: -8501254186586241125
+    second: UI Sci-Fi Parts_17
+  - first:
+      213: 4578320112183024548
+    second: UI Sci-Fi Parts_18
+  - first:
+      213: 8723157603992216379
+    second: UI Sci-Fi Parts_19
+  - first:
+      213: -2710285376028859944
+    second: UI Sci-Fi Parts_20
+  - first:
+      213: -4627280124595004412
+    second: UI Sci-Fi Parts_21
+  - first:
+      213: 6258700995060020711
+    second: UI Sci-Fi Parts_22
+  - first:
+      213: -263154102594775297
+    second: UI Sci-Fi Parts_23
+  - first:
+      213: 1752511040105682578
+    second: UI Sci-Fi Parts_24
+  - first:
+      213: -6644880879073801962
+    second: UI Sci-Fi Parts_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UI-Border-1
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 224
+        width: 355
+        height: 483
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 36, y: 33, z: 35, w: 36}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84139d794402a44d0800000000000000
+      internalID: -3149669510414782136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_1
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 579
+        width: 500
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da2521b277710380800000000000000
+      internalID: -9006786445282301228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_2
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 428
+        width: 500
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 5, y: 5, z: 5, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f47a75bc0e61140800000000000000
+      internalID: 4690183225906515846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_3
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 277
+        width: 500
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a638aa759dcc0a40800000000000000
+      internalID: 5335865700418860708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 48
+        width: 151
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad80f4d14e9954ed0800000000000000
+      internalID: -2430367218873202470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_5
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 48
+        width: 152
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 4, y: 4, z: 4, w: 4}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb14449375e6e5f0800000000000000
+      internalID: -727642005202265159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: play
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 152
+        width: 44
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4abf4894f4628260800000000000000
+      internalID: 7098346964379482701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: save
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 149
+        width: 49
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00aaf87c56dce1e50800000000000000
+      internalID: 6782083925890017792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: settings
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 145
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c8466c4a7f46210800000000000000
+      internalID: 1325456477428943896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: quit
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 141
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7209a9fc2907e60800000000000000
+      internalID: 7958021961912690677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_12
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 136
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb221250162af2a10800000000000000
+      internalID: 1886905306473112252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_13
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 151
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a5be80d628662a0800000000000000
+      internalID: -6744559987128051046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_14
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 127
+        width: 500
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2080f883f5f9a7530800000000000000
+      internalID: 3853567662488487938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_15
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 63
+        width: 8
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4430a6b644ca10cd0800000000000000
+      internalID: -2593602500528831676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_16
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 62
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0172bee4240f5e8a0800000000000000
+      internalID: -6276346338088376560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_17
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 63
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b97893fdb5a750a80800000000000000
+      internalID: -8501254186586241125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_18
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 63
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab12b292e5798f30800000000000000
+      internalID: 4578320112183024548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_19
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 63
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3324b1af91ee0970800000000000000
+      internalID: 8723157603992216379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_20
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 63
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d12dd96fc1236ad0800000000000000
+      internalID: -2710285376028859944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_21
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 63
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c1a493e3998cfb0800000000000000
+      internalID: -4627280124595004412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_22
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 63
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5bfed156f5bd650800000000000000
+      internalID: 6258700995060020711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_23
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 63
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6d6a9ecb6195cf0800000000000000
+      internalID: -263154102594775297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Handle-Glow
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 26
+        width: 580
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 40, y: 41, z: 40, w: 41}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 296137a718b225810800000000000000
+      internalID: 1752511040105682578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UI Sci-Fi Parts_25
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 67
+        width: 500
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 619450ceb04a8c3a0800000000000000
+      internalID: -6644880879073801962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4121b0504159ea249b53c0a287fecc2e
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Handle-Glow: 1752511040105682578
+      UI Sci-Fi Parts_1: -9006786445282301228
+      UI Sci-Fi Parts_11: -6293551163174207206
+      UI Sci-Fi Parts_12: 1886905306473112252
+      UI Sci-Fi Parts_13: -6744559987128051046
+      UI Sci-Fi Parts_14: 3853567662488487938
+      UI Sci-Fi Parts_15: -2593602500528831676
+      UI Sci-Fi Parts_16: -6276346338088376560
+      UI Sci-Fi Parts_17: -8501254186586241125
+      UI Sci-Fi Parts_18: 4578320112183024548
+      UI Sci-Fi Parts_19: 8723157603992216379
+      UI Sci-Fi Parts_2: 4690183225906515846
+      UI Sci-Fi Parts_20: -2710285376028859944
+      UI Sci-Fi Parts_21: -4627280124595004412
+      UI Sci-Fi Parts_22: 6258700995060020711
+      UI Sci-Fi Parts_23: -263154102594775297
+      UI Sci-Fi Parts_25: -6644880879073801962
+      UI Sci-Fi Parts_3: 5335865700418860708
+      UI Sci-Fi Parts_4: -2430367218873202470
+      UI Sci-Fi Parts_5: -727642005202265159
+      UI Sci-Fi Parts_8: -1986560244551339186
+      UI-Border-1: -3149669510414782136
+      play: 7098346964379482701
+      quit: 7958021961912690677
+      save: 6782083925890017792
+      settings: 1325456477428943896
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

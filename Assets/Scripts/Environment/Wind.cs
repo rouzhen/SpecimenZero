@@ -15,15 +15,15 @@ public class Wind : MonoBehaviour
     {
         int otherMask = 1 << other.gameObject.layer;
 
-        bool isEcho =
-            (gameConstants.playerLayer.value & otherMask) != 0;
-        bool isVoid =
-            (gameConstants.voidLayer.value & otherMask) != 0;
+        bool isEcho = (gameConstants.playerLayer.value & otherMask) != 0;
+        bool isVoid = (gameConstants.voidLayer.value & otherMask) != 0;
 
-        if (!isEcho && !isVoid) return;
+        if (!isEcho && !isVoid)
+            return;
 
         Rigidbody2D rb = other.attachedRigidbody;
-        if (rb == null) return;
+        if (rb == null)
+            return;
 
         // 방향은 정규화해서 쓰고, Echo/Void에 따라 세기만 다르게
         Vector2 dir = windDirection.normalized;

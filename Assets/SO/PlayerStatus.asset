@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73b350d083feceb4abb43d8d7352edd4, type: 3}
   m_Name: PlayerStatus
   m_EditorClassIdentifier: 
-  position: {x: -9.33, y: 1.5915384, z: 0}
+  position: {x: -5.6873145, y: 12.518328, z: 0}
   voidMode: 0
-  holdingKey: 0
+  holdingKey: 1
   disableInput: 0
   Corruption: 0
+  MemoryCollection: 0
   currentLevel: 
+  twoBody: 0
   inFog: 0
+  eventName: Test1

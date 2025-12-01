@@ -12,14 +12,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00a08cc52c017f64a8b2e82b23fa8179, type: 3}
   m_Name: SoundSources
   m_EditorClassIdentifier: 
-  Jumping: {fileID: 8300000, guid: d45c70599f30e6c41bc27e3a183515ad, type: 3}
+  Jumping: {fileID: 8300000, guid: 06396dd1f945b9a488c13f51689947e1, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
   Dying: {fileID: 8300000, guid: b69dfe1f224eeab45b2a9c02020ff846, type: 3}
   Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
-  Running: {fileID: 8300000, guid: 3224665d279a477459e377fcbb902723, type: 3}
+  Running: {fileID: 8300000, guid: f73f202435647f54fa30a9e03d74b964, type: 3}
   Pushing:
   - {fileID: 8300000, guid: 4bdc4a5fcc7ce46438c47c4344ab5082, type: 3}
-  KeyCollect: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
+  KeyCollect: {fileID: 8300000, guid: 5a34378cd70f000479e422752ee03e62, type: 3}
   KeyDrop: {fileID: 8300000, guid: bd497ff0248482b408b099dc8c5fa086, type: 3}
   DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   DoorClosing: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}

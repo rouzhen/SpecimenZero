@@ -33,7 +33,7 @@ public class VoidMovement : MonoBehaviour
         if (playerStatus.disableInput)
             return;
         Fly();
-        Debug.Log(rb.linearVelocity);
+        // Debug.Log(rb.linearVelocity);
 
         var targetVY = 5f;
         if (temperature < 0)

@@ -4,6 +4,7 @@ public class CallerLever : Caller
 {
     public string leftState = "Activate";
     public string rightState = "Deactivate";
+    public bool startWithLeft = false;
 
     private bool isLeft = false;
     private Animator am;
@@ -12,6 +13,11 @@ public class CallerLever : Caller
     {
         base.Awake();
         am = GetComponent<Animator>();
+        if (startWithLeft)
+        {
+            isLeft = true;
+            am.SetTrigger("left");
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D other)

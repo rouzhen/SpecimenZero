@@ -11,6 +11,10 @@ public class GameConstants : ScriptableObject
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;
     public float PlayerDeccelX = 10f;
+    public float InitJumpSpeed = 4f;
+    public float FallGravityScale = 2f;
+    public float RiseGravityScale = 1.5f;
+
     public float PlayerJumpForce = 8f;
     public float PlayerFallingForce = 5f;
     public float PlayerInitialFallingSpeed = 5f;

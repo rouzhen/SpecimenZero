@@ -43161,7 +43161,7 @@ MonoBehaviour:
   initialPos: {x: 41.8, y: -2}
   targetPos: {x: 39, y: -2}
   speed: 5
-  cycle: 1
+  cycle: 2
   startWithMoving: 1
 --- !u!1001 &1325637046
 PrefabInstance:
@@ -43315,7 +43315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 697fd4266a782d4418170eabc32fb3ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  initialPos: {x: 25.5, y: -10}
+  initialPos: {x: 25.5, y: -9.5}
   targetPos: {x: 25.5, y: -12}
   startWithMoving: 1
   resetPosWhenDeactivated: 0
@@ -43409,7 +43409,7 @@ MonoBehaviour:
   initialPos: {x: 41.8, y: -11.3}
   targetPos: {x: 39, y: -11.3}
   speed: 5
-  cycle: 1
+  cycle: 2
   startWithMoving: 1
 --- !u!1 &1374333305
 GameObject:
@@ -61255,11 +61255,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5519505490558087157, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.23
+      value: -7.86
       objectReference: {fileID: 0}
     - target: {fileID: 5519505490558087157, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.2
+      value: -8.89
       objectReference: {fileID: 0}
     - target: {fileID: 5519505490558087157, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
       propertyPath: m_LocalPosition.z
@@ -215167,7 +215167,7 @@ MonoBehaviour:
   initialPos: {x: 38.5, y: -5.5}
   targetPos: {x: 41, y: -5.5}
   speed: 5
-  cycle: 1
+  cycle: 2
   startWithMoving: 1
 --- !u!1001 &1666374817
 PrefabInstance:
@@ -215630,7 +215630,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 697fd4266a782d4418170eabc32fb3ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  initialPos: {x: 29.5, y: -10}
+  initialPos: {x: 29.5, y: -9.5}
   targetPos: {x: 29.5, y: -12}
   startWithMoving: 1
   resetPosWhenDeactivated: 0
@@ -216207,7 +216207,7 @@ MonoBehaviour:
   initialPos: {x: 38.5, y: 1.2}
   targetPos: {x: 41, y: 1.2}
   speed: 5
-  cycle: 1
+  cycle: 2
   startWithMoving: 1
 --- !u!1 &1851301035
 GameObject:

@@ -9,8 +9,9 @@ public class DialogueNode : MonoBehaviour
     public Sprite background;
     public DialogueNode next;
     public UnityEvent ExitFunction;
-    [TextArea] public string label = "PLS make a memo about what this dialogue node does";
+
+    [TextArea]
+    public string label = "PLS make a memo about what this dialogue node does";
 
     public virtual DialogueNode GetNext(PlayerStatus ps) => next;
 }
-

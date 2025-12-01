@@ -29,5 +29,5 @@ public class PlayerStatus : ScriptableObject
     public bool inFog = false;
 
     [Header("Cut Scene Event")]
-    public string eventName = "Test1";
+    public string eventName = "Intro_Cutscene";
 }

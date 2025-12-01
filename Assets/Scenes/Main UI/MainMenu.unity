@@ -545,50 +545,6 @@ RectTransform:
   m_AnchoredPosition: {x: -53, y: -55}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &224771309 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5921433391480408193, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
-  m_PrefabInstance: {fileID: 1698862337}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &224771317 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3308839782616190716, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
-  m_PrefabInstance: {fileID: 1698862337}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 224771309}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9468b7cbccd1532449758d6b8322daca, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!114 &224771319
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 224771309}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ff61d5f48bb85044a8888b0ec08c1edf, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Event: {fileID: 11400000, guid: 767e0a88e9cc5ed42a7c3c805fe0206c, type: 2}
-  Response:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 224771317}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: QuitGame
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1 &250369844
 GameObject:
   m_ObjectHideFlags: 0
@@ -4467,8 +4423,8 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 3308839782616190716, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
-      propertyPath: nextSceneName
-      value: LevelSelect
+      propertyPath: fadeDuration
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5921433391480408193, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
       propertyPath: m_Name
@@ -4517,10 +4473,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5921433391480408193, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 224771319}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
 --- !u!1 &1759221567
 GameObject:
@@ -5206,7 +5159,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2061514826
 RectTransform:
   m_ObjectHideFlags: 0

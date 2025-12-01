@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Collections;
 using System.IO;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -23,6 +24,10 @@ public class LevelManager : MonoBehaviour
     List<LevelProgress> levelProgresses;
     List<List<Button>> buttonsList;
     int pageIndex = 0;
+    [Header("Scene Transition Settings")]
+    public CanvasGroup fadeCanvas;
+    public bool useFade = true;
+    [Range(0.1f, 5f)] public float fadeDuration = 1.0f;
 
     void Awake()
     {
@@ -59,7 +64,7 @@ public class LevelManager : MonoBehaviour
 
                     int capturedIndex = globalIndex;
                     btn.onClick.RemoveAllListeners(); // ensure no bug
-                    btn.onClick.AddListener(() => LoadLevel(levelProgresses[capturedIndex]));
+                    btn.onClick.AddListener(() => FadeLevel(levelProgresses[capturedIndex]));
 
                     prevCleared = progress.cleared;
                 }
@@ -78,9 +83,63 @@ public class LevelManager : MonoBehaviour
 
     void Start()
     {
+        if (useFade && fadeCanvas != null)
+        {
+            fadeCanvas.alpha = 1f;
+            fadeCanvas.gameObject.SetActive(true);
+            StartCoroutine(FadeRoutine(0f));
+        }
+
         Debug.Log("Save path: " + Application.persistentDataPath);
         var path = System.IO.Path.Combine(Application.persistentDataPath, "LevelProgression.jsonl");
         Debug.Log("File path: " + path);
+    }
+
+    public void FadeLevel(LevelProgress progress)
+    {
+        if (progress == null || string.IsNullOrEmpty(progress.sceneName))
+        {
+            Debug.LogError("[LevelManager] 잘못된 LevelProgress");
+            return;
+        }
+
+        string sceneToLoad = progress.sceneName;
+
+        if (progress.sceneName == "1-1")
+            sceneToLoad = "GameStartCutScene";
+
+        if (useFade)
+        {
+            StopAllCoroutines();
+            StartCoroutine(FadeRoutine(1f, () => SceneManager.LoadScene(sceneToLoad)));
+        }
+        else
+        {
+            SceneManager.LoadScene(sceneToLoad, LoadSceneMode.Single);
+        }
+    }
+
+    IEnumerator FadeRoutine(float targetAlpha, Action onComplete = null)
+    {
+        fadeCanvas.gameObject.SetActive(true);
+        fadeCanvas.blocksRaycasts = true;
+
+        float startAlpha = fadeCanvas.alpha;
+        float time = 0;
+
+        while (time < 1)
+        {
+            time += Time.unscaledDeltaTime / fadeDuration;
+            fadeCanvas.alpha = Mathf.Lerp(startAlpha, targetAlpha, Mathf.SmoothStep(0, 1, time));
+            yield return null;
+        }
+
+        fadeCanvas.alpha = targetAlpha;
+        bool isVisible = targetAlpha > 0.01f;
+        fadeCanvas.blocksRaycasts = isVisible;
+        fadeCanvas.gameObject.SetActive(isVisible);
+
+        onComplete?.Invoke();
     }
 
     void Page(int idx)

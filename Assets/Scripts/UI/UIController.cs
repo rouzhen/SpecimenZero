@@ -7,6 +7,7 @@ public class UIController : MonoBehaviour
 {
     [Header("Player Status")]
     public PlayerStatus playerStatus;
+
     [Header("HUD Counters")]
     public TextMeshProUGUI keyCounterText;
     public TextMeshProUGUI memoryOrbCounterText;
@@ -21,6 +22,7 @@ public class UIController : MonoBehaviour
     public GameObject infoUI;
     public GameObject pauseUI;
     public GameObject deadUI;
+    public GameObject inGameOptionsUI;
 
     [Header("Book UI - Left Page")]
     public TextMeshProUGUI txtInstructions;
@@ -59,6 +61,8 @@ public class UIController : MonoBehaviour
             instructionsUI.SetActive(false);
         if (optionsUI)
             optionsUI.SetActive(false);
+        if (inGameOptionsUI)
+            inGameOptionsUI.SetActive(false);
 
         isMuted = false;
     }
@@ -111,6 +115,9 @@ public class UIController : MonoBehaviour
     public void ClosePauseUI()
     {
         playerStatus.disableInput = false;
+        if (inGameOptionsUI)
+            inGameOptionsUI.SetActive(false);
+
         if (pauseUI)
             pauseUI.SetActive(false);
         if (gameUI)
@@ -229,5 +236,18 @@ public class UIController : MonoBehaviour
             optionsUI.SetActive(false);
         if (mainMenuUI)
             mainMenuUI.SetActive(true);
+    }
+
+    public void ShowInGameOption()
+    {
+        inGameOptionsUI.SetActive(true);
+        pauseUI.SetActive(false);
+    }
+
+    public void ShowLevelSelect()
+    {
+        Time.timeScale = 1f;
+        playerStatus.disableInput = false;
+        UnityEngine.SceneManagement.SceneManager.LoadScene("LevelSelect");
     }
 }

@@ -10,6 +10,7 @@ public class DialogueUIRunner : MonoBehaviour
     public PlayerStatus playerStatus;
     public Image backgroundImage;
     public TMP_Text bodyText;
+    public GameObject standingCG;
     private AudioSource audioSource;
 
     private DialogueNode current;
@@ -31,9 +32,11 @@ public class DialogueUIRunner : MonoBehaviour
         {
             // gameObject.SetActive(false);
             gameConstants.OnDisableDialogue.Raise();
+            if (standingCG) standingCG.SetActive(false);
             return;
         }
         if (backgroundImage) backgroundImage.sprite = current.background;
+        if (standingCG) standingCG.SetActive(current.showStandingCG);
         StopAllCoroutines();
         StartCoroutine(TypeAll());
     }

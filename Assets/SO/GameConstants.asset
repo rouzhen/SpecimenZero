@@ -16,7 +16,10 @@ MonoBehaviour:
   PlayerAccelX: 100
   PlayerMaxSpeedX: 4.5
   PlayerDeccelX: 100
-  PlayerJumpForce: 7
+  InitJumpSpeed: 7.5
+  FallGravityScale: 3
+  RiseGravityScale: 2
+  PlayerJumpForce: 2.3
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
   PlayerGroundCheckDistance: 0.01
@@ -24,8 +27,8 @@ MonoBehaviour:
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
   InteractBoxSize: {x: 1, y: 1}
-  flyAccel: 10
-  flyMaxSpeed: 10
+  flyAccel: 20
+  flyMaxSpeed: 7
   MaxCorruptionTime: 20
   NumberOfMemoryShards: 1
   frozenAccelMultiplier: 0.5

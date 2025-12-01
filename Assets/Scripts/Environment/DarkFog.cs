@@ -16,10 +16,6 @@ public class DarkFog : MonoBehaviour
             Physics2D.IgnoreCollision(other, GetComponent<Collider2D>(), true);
             // dont allow player to swtich back to Echo
         }
-        if (other.CompareTag("Echo"))
-        {
-            gameConstants.onForceSwap.Raise();
-        }
     }
 
     public void VanishFog()

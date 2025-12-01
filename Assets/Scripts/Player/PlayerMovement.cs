@@ -96,7 +96,8 @@ public class PlayerMovement : MonoBehaviour
         RunningCheck();
 
         // Fall
-        Fall();
+        // Fall();
+        ApplyBetterGravity();
 
         // Ground check & jump
         boxCenter = new Vector2(cd.bounds.center.x, cd.bounds.min.y);
@@ -131,6 +132,7 @@ public class PlayerMovement : MonoBehaviour
         if (jumpPressed && isGrounded)
         {
             gameConstants.onPlayerJump.Raise();
+            rb.linearVelocity = new Vector2(rb.linearVelocityX, gameConstants.InitJumpSpeed);
             rb.AddForce(Vector2.up * gameConstants.PlayerJumpForce, ForceMode2D.Impulse);
             jumpPressed = false;
         }
@@ -140,6 +142,30 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, math.max(7, rb.linearVelocityY));
         }
+    }
+
+    public void ApplyBetterGravity()
+    {
+        if (rb.linearVelocity.y < 0f)
+        {
+            // 떨어지는 중
+            rb.gravityScale = gameConstants.FallGravityScale;
+        }
+        else
+        {
+            // 올라가는 중 또는 거의 정점 근처
+            rb.gravityScale = gameConstants.RiseGravityScale;
+        }
+    }
+    public void Fall()
+    {
+        // Additional Gravity when falling (for smooth control)
+        var v = rb.linearVelocity;
+        if (v.y < 0)
+        {
+            v.y -= gameConstants.PlayerFallingForce * Time.fixedDeltaTime;
+        }
+        rb.linearVelocity = v;
     }
 
     void RunningCheck()
@@ -219,17 +245,6 @@ public class PlayerMovement : MonoBehaviour
     public void Jump(bool b)
     {
         jumpPressed = b;
-    }
-
-    public void Fall()
-    {
-        // Additional Gravity when falling (for smooth control)
-        var v = rb.linearVelocity;
-        if (v.y < 0)
-        {
-            v.y -= gameConstants.PlayerFallingForce * Time.fixedDeltaTime;
-        }
-        rb.linearVelocity = v;
     }
 
     void OnDrawGizmos()

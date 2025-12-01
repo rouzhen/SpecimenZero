@@ -1,9 +1,12 @@
 using UnityEngine;
+
 public class DialogueStarter : MonoBehaviour
 {
-    [SerializeField] private DialogueUIRunner dialogueRunner;
-    [SerializeField] private DialogueNode startNode;
+    [SerializeField]
+    private DialogueUIRunner dialogueRunner;
 
+    [SerializeField]
+    private DialogueNode startNode;
 
     public void StartDialogue()
     {

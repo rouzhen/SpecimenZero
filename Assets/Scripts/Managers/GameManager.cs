@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using System.IO;
 using NUnit.Framework;
 using UnityEditor;
@@ -10,22 +11,46 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+    [Header("Game References")]
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+
+    [Header("Scene Transition Settings")]
+    public CanvasGroup fadeCanvas;
+    public bool useFade = true;
+    [UnityEngine.Range(0.1f, 5f)] public float fadeDuration = 1.0f;
     public string nextSceneName;
-    public int numberOfMemoryShards = 1; // number of memory shards existing in this stage
-    public float maxCorruptionTime = 20f; // limitation of void mode usage
-    public int level; // 0 for Tutorial!
+
+    [Header("Level Settings")]
+    public int numberOfMemoryShards = 1;
+    public float maxCorruptionTime = 20f;
+    public int level;
     public bool isMuted = false;
 
     void Awake()
     {
+        // Ensure Canvas exists and blocks rays so clicks don't go through during fade
+        if (fadeCanvas != null)
+        {
+            fadeCanvas.blocksRaycasts = true;
+        }
+
         // Soft Reset Player Status
         SoftResetPlayerStatus();
 
         // Set Stage-Specific values to GC
         gameConstants.MaxCorruptionTime = maxCorruptionTime;
         gameConstants.NumberOfMemoryShards = numberOfMemoryShards;
+    }
+
+    void Start()
+    {
+        if (useFade && fadeCanvas != null)
+        {
+            fadeCanvas.alpha = 1f;
+            fadeCanvas.gameObject.SetActive(true);
+            StartCoroutine(FadeRoutine(0f));
+        }
     }
 
     float ToDecibel(float v)
@@ -52,32 +77,32 @@ public class GameManager : MonoBehaviour
 
     public void OnRestartGame()
     {
-        // THIS FUNCTION SHOULD BE ONLY INVOKED BY EVENTLISTNER
-        // PLS DON'T CALL THIS FUNCTION VIA INSPECTOR OR CODE
-
-        // Soft Reset Player Status
         SoftResetPlayerStatus();
-
-        // Reset Timescale
         Time.timeScale = 1f;
 
-        // Scene Reload
-        var currentScene = SceneManager.GetActiveScene();
-        SceneManager.LoadScene(currentScene.buildIndex);
+        if (useFade)
+        {
+            FadeScreen(SceneManager.GetActiveScene().name);
+        }
+        else
+        {
+            var currentScene = SceneManager.GetActiveScene();
+            SceneManager.LoadScene(currentScene.buildIndex);
+        }
     }
 
     public void onChangeScene()
     {
-        // Soft Reset Player Status
         SoftResetPlayerStatus();
 
-        SceneManager.LoadScene(nextSceneName);
-        return;
+        if (useFade)
+            FadeScreen(nextSceneName);
+        else
+            SceneManager.LoadScene(nextSceneName, LoadSceneMode.Single);
     }
 
     public void SoftResetPlayerStatus()
     {
-        // Reset player status
         playerStatus.voidMode = false;
         playerStatus.holdingKey = false;
         playerStatus.Corruption = 0f;
@@ -85,22 +110,49 @@ public class GameManager : MonoBehaviour
         playerStatus.MemoryCollection = 0;
     }
 
-    // Pause Game Logic
+    public void FadeScreen(string sceneToLoad)
+    {
+        StopAllCoroutines();
+        StartCoroutine(FadeRoutine(1f, () => SceneManager.LoadScene(sceneToLoad)));
+    }
+
+    IEnumerator FadeRoutine(float targetAlpha, Action onComplete = null)
+    {
+        fadeCanvas.gameObject.SetActive(true);
+        fadeCanvas.blocksRaycasts = true;
+
+        float startAlpha = fadeCanvas.alpha;
+        float time = 0;
+
+        while (time < 1)
+        {
+            time += Time.unscaledDeltaTime / fadeDuration;
+            fadeCanvas.alpha = Mathf.Lerp(startAlpha, targetAlpha, Mathf.SmoothStep(0, 1, time));
+            yield return null;
+        }
+
+        fadeCanvas.alpha = targetAlpha;
+        bool isVisible = targetAlpha > 0.01f;
+        fadeCanvas.blocksRaycasts = isVisible;
+        fadeCanvas.gameObject.SetActive(isVisible);
+
+        onComplete?.Invoke();
+    }
+
+    // ---------------------------
+
     public void PauseGame()
     {
         Time.timeScale = 0f;
     }
 
-    // Continue Game Logic
     public void ResumeGame()
     {
         Time.timeScale = 1f;
     }
 
-    // Mute Game Logic
     public void MuteUnmuteGame()
     {
-        // MUTE EVERYTHING
         if (isMuted == false)
         {
             AudioListener.volume = 0f;
@@ -116,18 +168,21 @@ public class GameManager : MonoBehaviour
     public void ReturnToMainMenu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("MainMenu");
+        if (useFade) FadeScreen("MainMenu");
+        else SceneManager.LoadScene("MainMenu");
     }
 
     public void ReturnToLevelSelect()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("LevelSelect");
+        if (useFade) FadeScreen("LevelSelect");
+        else SceneManager.LoadScene("LevelSelect");
     }
 
     public void UpdateLevelCleared()
     {
         var path = Path.Combine(Application.persistentDataPath, "LevelProgression.jsonl");
+        // Ensure LevelManager exists in context, assuming it's a static helper
         var progresses = LevelManager.LoadAll(path);
 
         var currentScene = SceneManager.GetActiveScene().name;
@@ -157,10 +212,8 @@ public class GameManager : MonoBehaviour
     public void QuitGame()
     {
 #if UNITY_EDITOR
-        // stops Play mode while in Editor
         EditorApplication.isPlaying = false;
 #else
-        // quits standalone player
         Application.Quit();
 #endif
     }

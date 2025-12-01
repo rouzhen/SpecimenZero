@@ -12,7 +12,6 @@ public class SoundSources : ScriptableObject
     public AudioClip Running;
     public AudioClip[] Pushing;
 
-
     [Header("Env SFX")]
     public AudioClip KeyCollect;
     public AudioClip KeyDrop;
@@ -25,10 +24,12 @@ public class SoundSources : ScriptableObject
     [Header("UI SFX")]
     public AudioClip UIInteraction;
     public AudioClip DialogueInteraction;
+    public AudioClip LevelSelectBGM;
 
     [Header("BG SFX")]
     public AudioClip InGameBGM;
     public AudioClip MainMenuBGM;
 
-
+    [Header("CutScene SFX ")]
+    public AudioClip Explosion;
 }

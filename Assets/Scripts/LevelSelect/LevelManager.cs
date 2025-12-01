@@ -8,11 +8,17 @@ using UnityEngine.UI;
 
 public class LevelManager : MonoBehaviour
 {
-    [SerializeField] Transform[] gridParents;
-    [SerializeField] Button backButton;
-    [SerializeField] Button nextButton;
+    [SerializeField]
+    Transform[] gridParents;
 
-    [SerializeField] string jsonlFileName = "LevelProgression.jsonl";
+    [SerializeField]
+    Button backButton;
+
+    [SerializeField]
+    Button nextButton;
+
+    [SerializeField]
+    string jsonlFileName = "LevelProgression.jsonl";
 
     List<LevelProgress> levelProgresses;
     List<List<Button>> buttonsList;
@@ -79,7 +85,8 @@ public class LevelManager : MonoBehaviour
 
     void Page(int idx)
     {
-        if (buttonsList == null || buttonsList.Count == 0) return;
+        if (buttonsList == null || buttonsList.Count == 0)
+            return;
 
         // idx 보정 + 실제 pageIndex 갱신
         idx = Mathf.Clamp(idx, 0, buttonsList.Count - 1);
@@ -108,7 +115,8 @@ public class LevelManager : MonoBehaviour
         int shownMaxExclusive = (idx + 1) * pageSize; // 현재 페이지가 커버하는 마지막 전역 인덱스의 다음(미포함)
 
         bool hasNextPageObject = (idx + 1) < buttonsList.Count;
-        bool hasMoreProgress = (levelProgresses != null) && (levelProgresses.Count > shownMaxExclusive);
+        bool hasMoreProgress =
+            (levelProgresses != null) && (levelProgresses.Count > shownMaxExclusive);
         bool enableNext = hasNextPageObject && hasMoreProgress;
 
         if (nextButton != null)
@@ -134,7 +142,16 @@ public class LevelManager : MonoBehaviour
             Debug.LogError("[LevelManager] 잘못된 LevelProgress");
             return;
         }
-        SceneManager.LoadScene(progress.sceneName, LoadSceneMode.Single);
+
+        // load cutscene if is 1-1
+        if (progress.sceneName == "1-1")
+        {
+            SceneManager.LoadScene("GameStartCutScene", LoadSceneMode.Single);
+        }
+        else
+        {
+            SceneManager.LoadScene(progress.sceneName, LoadSceneMode.Single);
+        }
     }
 
     static void EnsureDefaultIfMissing(string path)
@@ -143,33 +160,130 @@ public class LevelManager : MonoBehaviour
             return;
         var items = new List<LevelProgress>
         {
-             // 1-1 ~ 1-5
-            new LevelProgress { idx = 0,  sceneName = "1-1", cleared = false },
-            new LevelProgress { idx = 1,  sceneName = "1-2", cleared = false },
-            new LevelProgress { idx = 2,  sceneName = "1-3", cleared = false },
-            new LevelProgress { idx = 3,  sceneName = "1-4", cleared = false },
-            new LevelProgress { idx = 4,  sceneName = "1-5", cleared = false },
-
+            // 1-1 ~ 1-5
+            new LevelProgress
+            {
+                idx = 0,
+                sceneName = "1-1",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 1,
+                sceneName = "1-2",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 2,
+                sceneName = "1-3",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 3,
+                sceneName = "1-4",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 4,
+                sceneName = "1-5",
+                cleared = false,
+            },
             // 2-1 ~ 2-5
-            new LevelProgress { idx = 5,  sceneName = "2-1", cleared = false },
-            new LevelProgress { idx = 6,  sceneName = "2-2", cleared = false },
-            new LevelProgress { idx = 7,  sceneName = "2-3", cleared = false },
-            new LevelProgress { idx = 8,  sceneName = "2-4", cleared = false },
-            new LevelProgress { idx = 9,  sceneName = "2-5", cleared = false },
-
+            new LevelProgress
+            {
+                idx = 5,
+                sceneName = "2-1",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 6,
+                sceneName = "2-2",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 7,
+                sceneName = "2-3",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 8,
+                sceneName = "2-4",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 9,
+                sceneName = "2-5",
+                cleared = false,
+            },
             // 3-1 ~ 3-5
-            new LevelProgress { idx = 10, sceneName = "3-1", cleared = false },
-            new LevelProgress { idx = 11, sceneName = "3-2", cleared = false },
-            new LevelProgress { idx = 12, sceneName = "3-3", cleared = false },
-            new LevelProgress { idx = 13, sceneName = "3-4", cleared = false },
-            new LevelProgress { idx = 14, sceneName = "3-5", cleared = false },
-
+            new LevelProgress
+            {
+                idx = 10,
+                sceneName = "3-1",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 11,
+                sceneName = "3-2",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 12,
+                sceneName = "3-3",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 13,
+                sceneName = "3-4",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 14,
+                sceneName = "3-5",
+                cleared = false,
+            },
             // 4-1 ~ 4-5
-            new LevelProgress { idx = 15, sceneName = "4-1", cleared = false },
-            new LevelProgress { idx = 16, sceneName = "4-2", cleared = false },
-            new LevelProgress { idx = 17, sceneName = "4-3", cleared = false },
-            new LevelProgress { idx = 18, sceneName = "4-4", cleared = false },
-            new LevelProgress { idx = 19, sceneName = "4-5", cleared = false },
+            new LevelProgress
+            {
+                idx = 15,
+                sceneName = "4-1",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 16,
+                sceneName = "4-2",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 17,
+                sceneName = "4-3",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 18,
+                sceneName = "4-4",
+                cleared = false,
+            },
+            new LevelProgress
+            {
+                idx = 19,
+                sceneName = "4-5",
+                cleared = false,
+            },
         };
 
         SaveAll(path, items);

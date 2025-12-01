@@ -9,6 +9,8 @@ public class DialogueNode : MonoBehaviour
     public Sprite background;
     public DialogueNode next;
     public UnityEvent ExitFunction;
+    [Header("UI Toggles")]
+    public bool showStandingCG = false;
 
     [TextArea]
     public string label = "PLS make a memo about what this dialogue node does";

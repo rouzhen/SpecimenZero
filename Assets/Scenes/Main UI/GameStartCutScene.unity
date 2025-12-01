@@ -242,8 +242,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lines:
-  - '*.......*'
-  background: {fileID: -4976187625536756278, guid: f04fe3e054bf5f544880cbefe2b9845e, type: 3}
+  - '*Ooo theres a hole in the wall*'
+  background: {fileID: -1256425756917180585, guid: 7b71fe13e7d20bc47862e2eb322a83f3, type: 3}
   next: {fileID: 0}
   ExitFunction:
     m_PersistentCalls:
@@ -260,6 +260,8 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  showStandingCG: 0
+  cgToggles: []
   label: End node test
 --- !u!114 &547281216
 MonoBehaviour:
@@ -274,12 +276,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lines:
+  - '"Maybe... I can escape ..."'
+  - '"But the lab... has so many traps ... "'
+  - '"Gotta be careful..."'
   - '"Let''s go ... "'
   background: {fileID: -1256425756917180585, guid: 7b71fe13e7d20bc47862e2eb322a83f3, type: 3}
   next: {fileID: 547281215}
   ExitFunction:
     m_PersistentCalls:
       m_Calls: []
+  showStandingCG: 0
+  cgToggles:
+  - target: {fileID: 748892606}
+    visible: 0
+  - target: {fileID: 1890327483}
+    visible: 1
   label: Test node 1
 --- !u!114 &547281217
 MonoBehaviour:
@@ -312,6 +323,7 @@ MonoBehaviour:
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
   backgroundImage: {fileID: 653405573}
   bodyText: {fileID: 2062766288}
+  standingCG: {fileID: 1890327483}
 --- !u!1 &645931897
 GameObject:
   m_ObjectHideFlags: 0
@@ -713,7 +725,7 @@ GameObject:
   - component: {fileID: 748892609}
   - component: {fileID: 748892608}
   m_Layer: 5
-  m_Name: CG(Standing)
+  m_Name: Echo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -955,14 +967,17 @@ MonoBehaviour:
   - '"I''m... alive?" '
   - '"The lab... exploded?" '
   - '"Am I... free?"'
-  - '"Ow... I think I can escape" '
-  - '"But the lab, has many traps ... " '
-  - '"Gotta be careful..." '
-  background: {fileID: -1256425756917180585, guid: 7b71fe13e7d20bc47862e2eb322a83f3, type: 3}
+  background: {fileID: -7620603546057317463, guid: dee229f589e43ed468f4b4f1bf7e9fb8, type: 3}
   next: {fileID: 547281216}
   ExitFunction:
     m_PersistentCalls:
       m_Calls: []
+  showStandingCG: 0
+  cgToggles:
+  - target: {fileID: 1890327483}
+    visible: 0
+  - target: {fileID: 748892606}
+    visible: 1
   label: Test node 1
 --- !u!114 &1276356160
 MonoBehaviour:
@@ -995,6 +1010,7 @@ MonoBehaviour:
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
   backgroundImage: {fileID: 653405573}
   bodyText: {fileID: 2062766288}
+  standingCG: {fileID: 748892606}
 --- !u!1 &1573655318
 GameObject:
   m_ObjectHideFlags: 0
@@ -1031,6 +1047,7 @@ MonoBehaviour:
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
   backgroundImage: {fileID: 653405573}
   bodyText: {fileID: 2062766288}
+  standingCG: {fileID: 748892606}
 --- !u!4 &1573655320
 Transform:
   m_ObjectHideFlags: 0
@@ -1059,12 +1076,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lines:
-  - '*KA - BOOOOM! * (click to continue)'
+  - '*KA - BOOOOM! * '
   background: {fileID: -8092295105046505211, guid: f856d5af26a92624aabb984bf5fc54fb, type: 3}
   next: {fileID: 1276356159}
   ExitFunction:
     m_PersistentCalls:
       m_Calls: []
+  showStandingCG: 0
+  cgToggles:
+  - target: {fileID: 1890327483}
+    visible: 0
   label: Test node 1
 --- !u!114 &1573655323
 MonoBehaviour:
@@ -1181,6 +1202,7 @@ RectTransform:
   - {fileID: 186597456}
   - {fileID: 2062766287}
   - {fileID: 748892607}
+  - {fileID: 1890327486}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -1256,6 +1278,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9afeaadfa548f4e46a71e38d7ecdaeef, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1890327483
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1890327486}
+  - component: {fileID: 1890327485}
+  - component: {fileID: 1890327484}
+  m_Layer: 5
+  m_Name: EchoThinking
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1890327484
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890327483}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -3389279988218484787, guid: 39ce2677a22467c4f86d50d97f23cd9a, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1890327485
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890327483}
+  m_CullTransparentMesh: 1
+--- !u!224 &1890327486
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1890327483}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1787566831}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 5.1, y: -42.8}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &2062766286
 GameObject:
   m_ObjectHideFlags: 0

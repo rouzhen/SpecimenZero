@@ -37,6 +37,17 @@ public class DialogueUIRunner : MonoBehaviour
         }
         if (backgroundImage) backgroundImage.sprite = current.background;
         if (standingCG) standingCG.SetActive(current.showStandingCG);
+
+        // Apply per-node CG toggles (multi-CG support)
+        if (current.cgToggles != null)
+        {
+            for (int i = 0; i < current.cgToggles.Count; i++)
+            {
+                var t = current.cgToggles[i];
+                if (t != null && t.target != null)
+                    t.target.SetActive(t.visible);
+            }
+        }
         StopAllCoroutines();
         StartCoroutine(TypeAll());
     }

@@ -1913,6 +1913,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 3057318143619835874, guid: 7e995042976dc424f80ed7594505b8bb, type: 3}
+    - target: {fileID: 5558913241634999831, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5670286542144223038, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
       propertyPath: m_Sprite
       value: 

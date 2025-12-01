@@ -1398,8 +1398,8 @@ MonoBehaviour:
   txtLevelName: {fileID: 0}
   txtKeyCounter: {fileID: 7209579309391205766}
   txtMemoryOrbCounter: {fileID: 0}
-  soundOnSprite: {fileID: 109694032569975190, guid: 7ec00f43bb79f80498b6b89dafe997c9, type: 3}
-  soundOffSprite: {fileID: -6181430948082708949, guid: 7ec00f43bb79f80498b6b89dafe997c9, type: 3}
+  soundOnSprite: {fileID: 109694032569975190, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
+  soundOffSprite: {fileID: -6181430948082708949, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
   muteButtonImage: {fileID: 5670286542144223038}
   pausedSprite: {fileID: -5284916251752580035, guid: 7e995042976dc424f80ed7594505b8bb, type: 3}
   toPauseSprite: {fileID: 21300000, guid: 6aa6e78df25666f48a31fec98d5bb9ed, type: 3}
@@ -4746,7 +4746,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 109694032569975190, guid: 7ec00f43bb79f80498b6b89dafe997c9, type: 3}
+  m_Sprite: {fileID: 109694032569975190, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

@@ -8389,16 +8389,6 @@ Tilemap:
       m_TileObjectToInstantiateIndex: 65535
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
-  - first: {x: -11, y: 2, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 17
-      m_TileSpriteIndex: 4
-      m_TileMatrixIndex: 2
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
   - first: {x: 27, y: 2, z: 0}
     second:
       serializedVersion: 2
@@ -15405,7 +15395,7 @@ Tilemap:
     m_Data: {fileID: 11400000, guid: 6e18a6a83db83b14aa5a4034a41ca01f, type: 2}
   - m_RefCount: 10
     m_Data: {fileID: 11400000, guid: 2a2d7e617371aab469dbc6c291b76ee4, type: 2}
-  - m_RefCount: 126
+  - m_RefCount: 125
     m_Data: {fileID: 11400000, guid: 3916613f6ba9c694f907096c0950ee1a, type: 2}
   - m_RefCount: 456
     m_Data: {fileID: 11400000, guid: 26af661cce7972d4ba6c6a4cf516194b, type: 2}
@@ -15430,7 +15420,7 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 12
     m_Data: {fileID: 250810719, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
-  - m_RefCount: 126
+  - m_RefCount: 125
     m_Data: {fileID: -1869922333, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
   - m_RefCount: 352
     m_Data: {fileID: 4189928062179972869, guid: 3274d46aafb696f4daa7000b5cd99495, type: 3}
@@ -15509,7 +15499,7 @@ Tilemap:
       e31: 0
       e32: 0
       e33: 1
-  - m_RefCount: 1107
+  - m_RefCount: 1106
     m_Data:
       e00: 1
       e01: 0
@@ -15582,7 +15572,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 1210
+  - m_RefCount: 1209
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   - m_RefCount: 0
     m_Data: {r: 4.5e-44, g: 4.5e-44, b: 4.5e-44, a: 4.5e-44}
@@ -15698,10 +15688,6 @@ CompositeCollider2D:
       - X: -110000000
         Y: 50000000
       - X: -110000000
-        Y: 20000000
-      - X: -100000000
-        Y: 20000000
-      - X: -100000000
         Y: 30000000
       - X: -90000000
         Y: 30000000
@@ -16033,9 +16019,7 @@ CompositeCollider2D:
       - {x: -19, y: -0.9982341}
       - {x: -18.999971, y: 5}
       - {x: -11, y: 4.9999704}
-      - {x: -10.99997, y: 2}
-      - {x: -10, y: 2.0000293}
-      - {x: -9.99997, y: 3}
+      - {x: -10.99997, y: 3}
       - {x: -9, y: 3.0000293}
       - {x: -8.99997, y: 4}
       - {x: -3, y: 3.9999704}
@@ -125971,11 +125955,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.9
+      value: 26.14
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.9
+      value: 30.15
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.z

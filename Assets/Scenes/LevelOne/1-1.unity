@@ -26974,6 +26974,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 191652532676261652, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 491795060029642206, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 491795060029642206, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1852313395600982067, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
       propertyPath: m_Name
       value: OverlayGameUI
@@ -27057,6 +27069,42 @@ PrefabInstance:
     - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2489335304474786520, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2489335304474786520, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3380973973219871714, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

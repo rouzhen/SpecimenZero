@@ -3,6 +3,7 @@ using UnityEngine;
 public class FallingObstacle : MonoBehaviour
 {
     public GameConstants gameConstants;
+    public EnvironmentSounds environmentSounds; // assign in Inspector
 
     [Header("Pencil Settings")]
     public float fallSpeed = 5f;
@@ -39,6 +40,11 @@ public class FallingObstacle : MonoBehaviour
         hasFallen = true;
         rb.bodyType = RigidbodyType2D.Dynamic;
         rb.linearVelocity = new Vector2(0f, -fallSpeed);
+
+        if (environmentSounds != null)
+        {
+            environmentSounds.PlaySpikeTrapFallingSFX();
+        }
     }
 
     void OnTriggerEnter2D(Collider2D collision)

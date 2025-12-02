@@ -482,8 +482,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1822650897
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 1167913064472611828, guid: 2e66c9cf57a5d7a4a8747a27014f6664, type: 3}
   m_Color: {r: 0.99215686, g: 0.2901961, b: 0.5411765, a: 1}
@@ -868,6 +868,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 45.904446
@@ -982,6 +990,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallingTrap (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 2281335540101999430, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: environmentSounds
+      value: 
+      objectReference: {fileID: 1921759908}
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalPosition.x
       value: 28.93
@@ -1167,6 +1179,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (9)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1456,6 +1476,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 45.32
@@ -1693,6 +1721,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2492,8 +2528,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1822650897
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 1167913064472611828, guid: 2e66c9cf57a5d7a4a8747a27014f6664, type: 3}
   m_Color: {r: 0.99215686, g: 0.2901961, b: 0.5411765, a: 1}
@@ -2932,6 +2968,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallingTrap (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 2281335540101999430, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: environmentSounds
+      value: 
+      objectReference: {fileID: 1921759908}
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalPosition.x
       value: 26.87
@@ -2971,6 +3011,14 @@ PrefabInstance:
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3561,6 +3609,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 47.65
@@ -3788,6 +3844,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -58358,6 +58422,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallingTrap (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 2281335540101999430, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: environmentSounds
+      value: 
+      objectReference: {fileID: 1921759908}
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalPosition.x
       value: 33.29
@@ -58397,6 +58465,14 @@ PrefabInstance:
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -165905,6 +165981,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 48.464447
@@ -166111,6 +166195,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallingTrap (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 2281335540101999430, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: environmentSounds
+      value: 
+      objectReference: {fileID: 1921759908}
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalPosition.x
       value: 31.03
@@ -166150,6 +166238,14 @@ PrefabInstance:
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7038400579122620645, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -166715,6 +166811,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround (10)
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 47.77
@@ -167204,6 +167308,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: FrozenGround
       objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
+      objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
       value: 49.104446
@@ -167481,6 +167593,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -167980,6 +168100,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -168523,8 +168651,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1822650897
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 1167913064472611828, guid: 2e66c9cf57a5d7a4a8747a27014f6664, type: 3}
   m_Color: {r: 0.99215686, g: 0.2901961, b: 0.5411765, a: 1}
@@ -168542,6 +168670,151 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4394105082652687287, guid: eb24ed2840c0dca40a9e359739c00cc9, type: 3}
   m_PrefabInstance: {fileID: 1835676995}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1921759906
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1921759909}
+  - component: {fileID: 1921759908}
+  - component: {fileID: 1921759907}
+  m_Layer: 0
+  m_Name: EnvironmentSOund
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1921759907
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921759906}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 1114258073076451039, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1921759908
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921759906}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40b2861f90c53964d86709fca4484ec7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  audioSource: {fileID: 1921759907}
+  gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
+  soundSources: {fileID: 11400000, guid: 4b1e82252b703db4da11305d7add6f4e, type: 2}
+--- !u!4 &1921759909
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921759906}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.5475938, y: 5.5453453, z: -0.089448586}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &1931076613 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4394105082652687287, guid: eb24ed2840c0dca40a9e359739c00cc9, type: 3}
@@ -168620,6 +168893,14 @@ PrefabInstance:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayer
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_SortingLayerID
+      value: -1822650897
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -168740,8 +169021,8 @@ SpriteRenderer:
   m_AutoUVMaxDistance: 0.5
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -1822650897
+  m_SortingLayer: 4
   m_SortingOrder: 0
   m_Sprite: {fileID: 1167913064472611828, guid: 2e66c9cf57a5d7a4a8747a27014f6664, type: 3}
   m_Color: {r: 0.99215686, g: 0.2901961, b: 0.5411765, a: 1}
@@ -169385,6 +169666,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallingTrap
       objectReference: {fileID: 0}
+    - target: {fileID: 2281335540101999430, guid: a933099e647262741a02578b77936412, type: 3}
+      propertyPath: environmentSounds
+      value: 
+      objectReference: {fileID: 1921759908}
     - target: {fileID: 3870830846409302691, guid: a933099e647262741a02578b77936412, type: 3}
       propertyPath: m_LocalPosition.x
       value: 24.56228
@@ -169646,3 +169931,4 @@ SceneRoots:
   - {fileID: 339834401}
   - {fileID: 87505056}
   - {fileID: 1435999693}
+  - {fileID: 1921759909}

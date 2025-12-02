@@ -20,4 +20,10 @@ public class EnvironmentSounds : MonoBehaviour
     {
         audioSource.PlayOneShot(soundSources.MemoryTouched);
     }
+
+    public void PlaySpikeTrapFallingSFX()
+    {
+        if (soundSources.SpikeTrapFalling != null)
+            audioSource.PlayOneShot(soundSources.SpikeTrapFalling);
+    }
 }

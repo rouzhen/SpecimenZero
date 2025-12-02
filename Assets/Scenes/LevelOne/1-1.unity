@@ -26974,14 +26974,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 491795060029642206, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 491795060029642206, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 1852313395600982067, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
       propertyPath: m_Name
       value: OverlayGameUI
@@ -27066,62 +27058,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 2489335304474786520, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2489335304474786520, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4547070944451477926, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5269183035175315374, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 44
-      objectReference: {fileID: 0}
-    - target: {fileID: 5269183035175315374, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 32
-      objectReference: {fileID: 0}
-    - target: {fileID: 5558913241634999831, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 5670286542144223038, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 109694032569975190, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
-    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7577000311508155244, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: m_AnchorMin.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 9153930414053023525, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: soundOnSprite
-      value: 
-      objectReference: {fileID: 109694032569975190, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
-    - target: {fileID: 9153930414053023525, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
-      propertyPath: soundOffSprite
-      value: 
-      objectReference: {fileID: -6181430948082708949, guid: d3a6d6c33ce73c148892d17183c809a4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

@@ -110200,6 +110200,10 @@ PrefabInstance:
       propertyPath: pointB.y
       value: 7.875
       objectReference: {fileID: 0}
+    - target: {fileID: 5782139227152364665, guid: 62f196cbfb091d24f93c59640fa67072, type: 3}
+      propertyPath: startWithMoving
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6753964537988913010, guid: 62f196cbfb091d24f93c59640fa67072, type: 3}
       propertyPath: m_LocalPosition.x
       value: 4
@@ -110614,6 +110618,14 @@ PrefabInstance:
     - target: {fileID: 569166727868061650, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
+      propertyPath: leftState
+      value: Activate
+      objectReference: {fileID: 0}
+    - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
+      propertyPath: rightState
+      value: Deactivate
       objectReference: {fileID: 0}
     - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: callableObjects.Array.size

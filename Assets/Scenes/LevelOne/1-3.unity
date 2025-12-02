@@ -110193,6 +110193,10 @@ PrefabInstance:
       value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5782139227152364665, guid: 62f196cbfb091d24f93c59640fa67072, type: 3}
+      propertyPath: pointA.y
+      value: -3.875
+      objectReference: {fileID: 0}
+    - target: {fileID: 5782139227152364665, guid: 62f196cbfb091d24f93c59640fa67072, type: 3}
       propertyPath: pointB.x
       value: 4
       objectReference: {fileID: 0}

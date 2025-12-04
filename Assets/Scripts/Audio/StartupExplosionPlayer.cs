@@ -4,7 +4,9 @@ using UnityEngine;
 public class StartupExplosionPlayer : MonoBehaviour
 {
     public SoundSources soundSources;
-    [Range(0f, 1f)] public float volume = 1f;
+
+    [Range(0f, 1f)]
+    public float volume = 1f;
 
     AudioSource audioSource;
 

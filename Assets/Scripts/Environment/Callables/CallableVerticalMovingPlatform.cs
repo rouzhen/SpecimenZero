@@ -24,6 +24,12 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
     public Vector2 CurrentVelocity { get; private set; }
     public bool IsNearEndpoint { get; private set; }
 
+    [Header("Audio")]
+    public AudioSource audioSource; // assign an AudioSource on this platform
+    public SoundSources soundSources; // assign your SoundSources asset
+    [Range(0f, 1f)] public float sfxVolume = 1f;
+    public bool sfx2D = true; // set false for 3D spatial sound
+
     private Rigidbody2D rb;
     private Vector2 a, b;
     private float t01 = 0f;
@@ -64,6 +70,19 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
 
         // 여기서 시작 상태 반영
         isMoving = startWithMoving;
+
+        // Audio init
+        if (audioSource != null)
+        {
+            audioSource.playOnAwake = false;
+            audioSource.loop = true;
+            audioSource.spatialBlend = sfx2D ? 0f : 1f;
+            audioSource.volume = sfxVolume;
+        }
+        if (audioSource != null && soundSources != null && soundSources.MovingPlatform != null)
+        {
+            audioSource.clip = soundSources.MovingPlatform;
+        }
     }
 
     void FixedUpdate()
@@ -134,6 +153,26 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
         }
 
         lastPos = rb.position;
+
+        // --- Audio play/pause ---
+        if (audioSource != null && audioSource.clip != null)
+        {
+            bool actuallyMoving = isMoving && !waiting && (CurrentVelocity.sqrMagnitude > 0.00001f);
+            if (actuallyMoving)
+            {
+                if (!audioSource.isPlaying)
+                {
+                    audioSource.Play();
+                }
+            }
+            else
+            {
+                if (audioSource.isPlaying)
+                {
+                    audioSource.Pause();
+                }
+            }
+        }
     }
 
     void OnDrawGizmosSelected()
@@ -152,6 +191,11 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
             isMoving = true;
             waiting = false;
             lastPos = rb.position;
+            // resume audio if clip is set
+            if (audioSource != null && audioSource.clip != null && !audioSource.isPlaying)
+            {
+                audioSource.Play();
+            }
         }
         else if (state == "Deactivate")
         {
@@ -160,6 +204,11 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
             Delta = Vector2.zero;
             CurrentVelocity = Vector2.zero;
             lastPos = rb.position;
+            // pause audio on deactivate
+            if (audioSource != null && audioSource.isPlaying)
+            {
+                audioSource.Pause();
+            }
         }
     }
 
@@ -170,5 +219,17 @@ public class CallableVerticalMovingPlatform : MonoBehaviour, ICallable
         Delta = Vector2.zero;
         CurrentVelocity = Vector2.zero;
         lastPos = rb.position;
+        // toggle audio accordingly
+        if (audioSource != null && audioSource.clip != null)
+        {
+            if (isMoving)
+            {
+                if (!audioSource.isPlaying) audioSource.Play();
+            }
+            else
+            {
+                if (audioSource.isPlaying) audioSource.Pause();
+            }
+        }
     }
 }

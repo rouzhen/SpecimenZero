@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class InvisibleForce : MonoBehaviour
+public class CallableInvisibleForce : MonoBehaviour, ICallable
 {
     [Header("References")]
     public PlayerStatus playerStatus;          
@@ -20,12 +20,16 @@ public class InvisibleForce : MonoBehaviour
     public Vector2 pullDirection = Vector2.left;  
     public bool distanceFalloff = true;       
 
-    // internal
     Rigidbody2D _lastActiveBody;
     bool _wasInside = false;
 
+    [Header("Button Control")]
+    public bool forceEnabled = true;
+
     void FixedUpdate()
     {
+        if (!forceEnabled) return;
+        
         if (playerStatus == null) return;
 
         var activeBody = playerStatus.voidMode ? playerBodyVoid : playerBodyNormal;
@@ -82,5 +86,21 @@ public class InvisibleForce : MonoBehaviour
         Vector3 dir = (playerStatus != null && playerStatus.voidMode) ? (Vector3)pullDirection : (Vector3)pushDirection;
         Gizmos.color = Color.cyan;
         Gizmos.DrawRay(transform.position, dir.normalized * Mathf.Min(1.5f, radius * 0.6f));
+    }
+
+    public void OnCalled(string state)
+    {
+        if (state == "Activate")
+        {
+            forceEnabled = true;
+        }
+        else if (state == "Deactivate")
+        {
+            forceEnabled = false;
+        }
+        else if (state == "Toggle")
+        {
+            forceEnabled = !forceEnabled;
+        }
     }
 }

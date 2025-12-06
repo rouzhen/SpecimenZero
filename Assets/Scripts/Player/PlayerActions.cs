@@ -13,6 +13,7 @@ public class PlayerActions : MonoBehaviour
             if (!playerStatus.voidMode)
             {
                 PlayerDieAnimation();
+                
             }
         }
     }

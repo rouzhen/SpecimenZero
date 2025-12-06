@@ -8527,14 +8527,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
-      propertyPath: startWithLeft
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
-      propertyPath: callableObjects.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: 'callableObjects.Array.data[0]'
       value: 
       objectReference: {fileID: 1364085356}

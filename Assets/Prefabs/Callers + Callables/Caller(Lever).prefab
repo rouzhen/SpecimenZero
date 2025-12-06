@@ -148,9 +148,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: da2ffd9eaf2c21b46b72dc816e7834cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  callableObjects: []
+  callableObjects:
+  - {fileID: 0}
+  - {fileID: 0}
   leftState: Activate
   rightState: Deactivate
+  activeColor: {r: 0, g: 1, b: 0, a: 1}
+  inactiveColor: {r: 1, g: 0, b: 0, a: 1}
+  startWithLeft: 1
 --- !u!95 &664285046150768765
 Animator:
   serializedVersion: 7

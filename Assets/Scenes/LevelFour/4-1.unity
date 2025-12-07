@@ -23881,11 +23881,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.24
+      value: 0.02
       objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.7174335
+      value: -3.9899998
       objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.z
@@ -23918,6 +23918,18 @@ PrefabInstance:
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Size.x
+      value: 3.035225
+      objectReference: {fileID: 0}
+    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.13173103
+      objectReference: {fileID: 0}
+    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Size.x
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -26257,7 +26269,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.7174335
+      value: -3.99
       objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.z
@@ -26290,6 +26302,18 @@ PrefabInstance:
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Size.x
+      value: 3.0035257
+      objectReference: {fileID: 0}
+    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Offset.x
+      value: -0.13173151
+      objectReference: {fileID: 0}
+    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Size.x
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

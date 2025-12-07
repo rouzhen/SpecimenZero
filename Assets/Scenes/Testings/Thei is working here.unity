@@ -984,7 +984,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: startWithLeft
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: callableObjects.Array.size
@@ -8832,6 +8832,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1503275169482994329, guid: 829a62069ec27b54aba0d3dc8eea9c10, type: 3}
+      propertyPath: forceEnabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1503275169482994329, guid: 829a62069ec27b54aba0d3dc8eea9c10, type: 3}
       propertyPath: forceStrength
       value: 350

@@ -3,7 +3,11 @@ using UnityEngine;
 public class FallingObstacle : MonoBehaviour
 {
     public GameConstants gameConstants;
-    public EnvironmentSounds environmentSounds; // assign in Inspector
+    [Header("Audio")]
+    public AudioSource audioSource; // assign an AudioSource on this platform
+    public SoundSources soundSources; // assign your SoundSources asset
+    [Range(0f, 1f)] public float sfxVolume = 1f;
+    public bool sfx2D = true; // set false for 3D spatial sound
 
     [Header("Pencil Settings")]
     public float fallSpeed = 5f;
@@ -17,6 +21,18 @@ public class FallingObstacle : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         rb.bodyType = RigidbodyType2D.Kinematic;
+
+        if (audioSource != null)
+        {
+            audioSource.playOnAwake = false;
+            audioSource.loop = false;
+            audioSource.spatialBlend = sfx2D ? 0f : 1f;
+            audioSource.volume = sfxVolume;
+        }
+        if (audioSource != null && soundSources != null && soundSources.SpikeTrapFalling != null)
+        {
+            audioSource.clip = soundSources.SpikeTrapFalling;
+        }
     }
 
     void Start()
@@ -41,9 +57,9 @@ public class FallingObstacle : MonoBehaviour
         rb.bodyType = RigidbodyType2D.Dynamic;
         rb.linearVelocity = new Vector2(0f, -fallSpeed);
 
-        if (environmentSounds != null)
+        if (soundSources != null)
         {
-            environmentSounds.PlaySpikeTrapFallingSFX();
+            audioSource.Play();
         }
     }
 

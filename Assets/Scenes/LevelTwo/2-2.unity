@@ -489,7 +489,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1172432059}
+    m_TransformParent: {fileID: 1165749934}
     m_Modifications:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
@@ -509,11 +509,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -24.098524
+      value: -24.068523
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 10.664317
+      value: 11.114317
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1216,34 +1216,6 @@ PrefabInstance:
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2.0050125
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.y
-      value: 0.2556696
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.13965607
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.y
-      value: 2.1585612
-      objectReference: {fileID: 0}
-    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 8026046849628476774, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.14
-      objectReference: {fileID: 0}
-    - target: {fileID: 8026046849628476774, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 2.16
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9913,7 +9885,9 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 128602189}
+  - {fileID: 1766609377}
   m_Father: {fileID: 837090419}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1172432058
@@ -9949,8 +9923,6 @@ Transform:
   - {fileID: 307936912}
   - {fileID: 1803422865}
   - {fileID: 241306905}
-  - {fileID: 128602189}
-  - {fileID: 1766609377}
   m_Father: {fileID: 837090419}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1192626025
@@ -255758,7 +255730,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1172432059}
+    m_TransformParent: {fileID: 1165749934}
     m_Modifications:
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
@@ -255778,11 +255750,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -17.734396
+      value: -17.704395
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 8.134316
+      value: 8.584316
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.z

@@ -88,7 +88,7 @@ public class UIController : MonoBehaviour
         if (pauseUI)
             pauseUI.SetActive(false);
         if (deadUI)
-            deadUI.SetActive(true);
+            deadUI.SetActive(false);
     }
 
     public void OnKeyCollected()

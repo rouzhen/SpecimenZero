@@ -43,7 +43,7 @@ Material:
     m_Floats:
     - Refraction_Blend_Amount: 0.3
     - Refraction_Noise_Scale: 11.2
-    - Smoke_Color_Thickness: 0.5
+    - Smoke_Color_Thickness: 1
     m_Colors:
     - Refraction_Scroll_Speed: {r: -0.35, g: 0.1, b: 0, a: 0}
     - Smoke_Detail_Scroll_Speed: {r: 0, g: 0.05, b: 0, a: 0}

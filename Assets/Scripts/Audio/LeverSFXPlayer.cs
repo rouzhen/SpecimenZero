@@ -7,9 +7,6 @@ public class LeverSFXPlayer : MonoBehaviour
 
     public void PlayLeverSFX()
     {
-        if (soundSources == null || soundSources.LeverSFX == null)
-            return;
-
         audioSource.PlayOneShot(soundSources.LeverSFX);
     }
 }

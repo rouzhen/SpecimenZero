@@ -7,9 +7,6 @@ public class ButtonSFXPlayer : MonoBehaviour
 
     public void PlayButtonPushSFX()
     {
-        if (soundSources == null || soundSources.ButtonPushed == null)
-            return;
-
         audioSource.PlayOneShot(soundSources.ButtonPressedSFX);
     }
 }

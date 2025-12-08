@@ -11,6 +11,7 @@ public class SoundSources : ScriptableObject
     public AudioClip Floating;
     public AudioClip Running;
     public AudioClip[] Pushing;
+    public AudioClip SwapSFX;
 
     [Header("Env SFX")]
     public AudioClip KeyCollect;

@@ -21,6 +21,8 @@ public class PlayerStatus : ScriptableObject
     public float Corruption = 0;
     public int MemoryCollection = 0;
     public bool swapping = false;
+    public float temperature = 0; // [-1, 1]
+
 
     [Header("Player Progression Tracking")]
     public string currentLevel = "";

@@ -32,6 +32,22 @@ public class HeatPlatform : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Echo") && !hasFallen)
         {
+            if (!collision.gameObject.CompareTag("Echo") || hasFallen) return;
+
+            var rb = collision.gameObject.GetComponent<Rigidbody2D>();
+            if (rb == null) return;
+
+            bool hitFromTop = false;
+            foreach (var contact in collision.contacts)
+            {
+                if (contact.normal.y < -0.5f)
+                {
+                    hitFromTop = true;
+                    break;
+                }
+            }
+
+            if (!hitFromTop) return;
             StartCoroutine(CrumbleSequence());
         }
     }

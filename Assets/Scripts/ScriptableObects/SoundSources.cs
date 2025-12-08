@@ -11,6 +11,7 @@ public class SoundSources : ScriptableObject
     public AudioClip Floating;
     public AudioClip Running;
     public AudioClip[] Pushing;
+    public AudioClip SwapSFX;
 
     [Header("Env SFX")]
     public AudioClip KeyCollect;
@@ -22,6 +23,8 @@ public class SoundSources : ScriptableObject
     public AudioClip MemoryTouched;
     public AudioClip SpikeTrapFalling;
     public AudioClip MovingPlatform;
+    public AudioClip ButtonPressedSFX;
+    public AudioClip LeverSFX;
 
     [Header("UI SFX")]
     public AudioClip UIInteraction;
@@ -31,6 +34,9 @@ public class SoundSources : ScriptableObject
     [Header("BG SFX")]
     public AudioClip InGameBGM;
     public AudioClip MainMenuBGM;
+    
+    [Header("BGM Playlist")]
+    public List<AudioClip> bgmPlaylist = new List<AudioClip>();
 
     [Header("CutScene SFX ")]
     public AudioClip Explosion;

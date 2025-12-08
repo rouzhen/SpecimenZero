@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Jumping: {fileID: 8300000, guid: 06396dd1f945b9a488c13f51689947e1, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
-  Dying: {fileID: 8300000, guid: b69dfe1f224eeab45b2a9c02020ff846, type: 3}
+  Dying: {fileID: 8300000, guid: c4de831321b5949409d6439594718653, type: 3}
   Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
   Running: {fileID: 8300000, guid: f73f202435647f54fa30a9e03d74b964, type: 3}
   Pushing:
@@ -24,8 +24,8 @@ MonoBehaviour:
   DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   DoorClosing: {fileID: 8300000, guid: e0fcb6dd7c078e346ad3f21324155df6, type: 3}
   ButtonPushed: {fileID: 8300000, guid: bcc5b87b5fc94e34d8ead3422ff15123, type: 3}
-  FogVanishing: {fileID: 8300000, guid: 2c66b07f2e3386d40be8c291d34667bb, type: 3}
-  MemoryTouched: {fileID: 8300000, guid: 79465cc31ea591c43b3cab8c034fcb62, type: 3}
+  FogVanishing: {fileID: 8300000, guid: 8184cdc678d28b3489c595a68db07cc8, type: 3}
+  MemoryTouched: {fileID: 8300000, guid: c923e0d890cb2fc4ab873fa3c8169c6d, type: 3}
   SpikeTrapFalling: {fileID: 8300000, guid: 1d2c3b8774e5550478316a9989755b12, type: 3}
   MovingPlatform: {fileID: 8300000, guid: 2153045521191a5458a999c94402c8e9, type: 3}
   UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}

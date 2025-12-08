@@ -20,6 +20,7 @@ public class PlayerStatus : ScriptableObject
     public bool disableInput = false;
     public float Corruption = 0;
     public int MemoryCollection = 0;
+    public bool swapping = false;
 
     [Header("Player Progression Tracking")]
     public string currentLevel = "";

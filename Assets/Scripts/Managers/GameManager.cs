@@ -111,6 +111,8 @@ public class GameManager : MonoBehaviour
         playerStatus.Corruption = 0f;
         playerStatus.disableInput = false;
         playerStatus.MemoryCollection = 0;
+        playerStatus.swapping = false;
+        playerStatus.inFog = false;
     }
 
     public void FadeScreen(string sceneToLoad)

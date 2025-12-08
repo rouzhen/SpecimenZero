@@ -23,13 +23,14 @@ MonoBehaviour:
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
   PlayerGroundCheckDistance: 0.01
-  PlayerGroundCheckBoxWidth: 0.8
+  PlayerGroundCheckBoxWidth: 1
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
+  swapDisableTime: 0.5
   InteractBoxSize: {x: 1, y: 1}
   flyAccel: 20
   flyMaxSpeed: 7
-  MaxCorruptionTime: 30
+  MaxCorruptionTime: 20
   NumberOfMemoryShards: 1
   frozenAccelMultiplier: 0.5
   frozenDeccelMultiplier: 0.03

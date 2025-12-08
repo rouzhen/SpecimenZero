@@ -166844,14 +166844,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1814018529738684666, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -18.34
-      objectReference: {fileID: 0}
-    - target: {fileID: 1814018529738684666, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.91
-      objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 30.51
@@ -166892,30 +166884,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4973862129432122230, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -18.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4973862129432122230, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -3.15
-      objectReference: {fileID: 0}
     - target: {fileID: 6088300461463757713, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    - target: {fileID: 6777139119432006078, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 625eef86d75b69d43b4aa46c5546aa83, type: 2}
-    - target: {fileID: 8772032410025495482, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 3030195750884686632, guid: 755105f13e5f7b745b79d81b54dfeb75, type: 3}
-    - target: {fileID: 8772032410025495482, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 4d76b28229a61ca4a9bc932c01e65d00, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

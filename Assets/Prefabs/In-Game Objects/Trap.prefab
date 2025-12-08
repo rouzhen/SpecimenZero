@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4394105082652687287}
   - component: {fileID: 2846168697400835501}
-  - component: {fileID: 2918906664779338049}
+  - component: {fileID: 4084014614225210918}
   m_Layer: 6
   m_Name: Trap
   m_TagString: Untagged
@@ -88,8 +88,8 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!61 &2918906664779338049
-BoxCollider2D:
+--- !u!60 &4084014614225210918
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -122,7 +122,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0031470358, y: -0.007005334}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -132,5 +132,29 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.5148284, y: 1.0140107}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.058903694, y: 0.2837141}
+      - {x: 0.004243374, y: 0.50023353}
+      - {x: -0.0038137436, y: 0.5001854}
+      - {x: -0.06608057, y: 0.25258696}
+      - {x: -0.10802269, y: 0.091228366}
+      - {x: -0.12596607, y: 0.012358755}
+      - {x: -0.14862871, y: -0.08316925}
+      - {x: -0.2096281, y: -0.3133654}
+      - {x: -0.25008917, y: -0.48475522}
+      - {x: -0.2513218, y: -0.49986714}
+      - {x: -0.045601368, y: -0.5000808}
+      - {x: -0.025311947, y: -0.5002359}
+      - {x: -0.011462212, y: -0.50014645}
+      - {x: -0.0078125, y: -0.5}
+      - {x: 0.0078125, y: -0.5}
+      - {x: 0.019186497, y: -0.5001172}
+      - {x: 0.031076431, y: -0.5000448}
+      - {x: 0.0372324, y: -0.5000471}
+      - {x: 0.08910799, y: -0.4997909}
+      - {x: 0.25323915, y: -0.50051904}
+      - {x: 0.2524495, y: -0.49130863}
+      - {x: 0.16207361, y: -0.12991619}
+      - {x: 0.08758831, y: 0.16903454}
+  m_UseDelaunayMesh: 0

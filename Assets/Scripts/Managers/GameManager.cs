@@ -17,7 +17,9 @@ public class GameManager : MonoBehaviour
     [Header("Scene Transition Settings")]
     public CanvasGroup fadeCanvas;
     public bool useFade = true;
-    [UnityEngine.Range(0.1f, 5f)] public float fadeDuration = 1.0f;
+
+    [UnityEngine.Range(0.1f, 5f)]
+    public float fadeDuration = 1.0f;
     public string nextSceneName;
 
     [Header("Level Settings")]
@@ -79,6 +81,8 @@ public class GameManager : MonoBehaviour
         SoftResetPlayerStatus();
         Time.timeScale = 1f;
 
+        AudioListener.volume = isMuted ? 0f : 1f;
+
         if (useFade)
         {
             FadeScreen(SceneManager.GetActiveScene().name);
@@ -107,6 +111,8 @@ public class GameManager : MonoBehaviour
         playerStatus.Corruption = 0f;
         playerStatus.disableInput = false;
         playerStatus.MemoryCollection = 0;
+        playerStatus.swapping = false;
+        playerStatus.inFog = false;
     }
 
     public void FadeScreen(string sceneToLoad)
@@ -167,15 +173,19 @@ public class GameManager : MonoBehaviour
     public void ReturnToMainMenu()
     {
         Time.timeScale = 1f;
-        if (useFade) FadeScreen("MainMenu");
-        else SceneManager.LoadScene("MainMenu");
+        if (useFade)
+            FadeScreen("MainMenu");
+        else
+            SceneManager.LoadScene("MainMenu");
     }
 
     public void ReturnToLevelSelect()
     {
         Time.timeScale = 1f;
-        if (useFade) FadeScreen("LevelSelect");
-        else SceneManager.LoadScene("LevelSelect");
+        if (useFade)
+            FadeScreen("LevelSelect");
+        else
+            SceneManager.LoadScene("LevelSelect");
     }
 
     public void UpdateLevelCleared()

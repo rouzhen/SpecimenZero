@@ -6,7 +6,6 @@ public class VoidMovement : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
-    [NonSerialized] public float temperature = 0; // [-1, 1]
     [NonSerialized] public int frozenCount = 0;
     [NonSerialized] public int heatCount = 0;
 
@@ -45,11 +44,11 @@ public class VoidMovement : MonoBehaviour
         // Debug.Log(rb.linearVelocity);
 
         var targetVY = 5f;
-        if (temperature < 0)
+        if (playerStatus.temperature < 0)
         {
             targetVY *= TemperatureAccel();
         }
-        if (temperature > 0)
+        if (playerStatus.temperature > 0)
         {
             cr.heatCorruptionAccel = TemperatureAccel();
             targetVY *= TemperatureAccel();
@@ -64,26 +63,26 @@ public class VoidMovement : MonoBehaviour
         float dt = Time.deltaTime;
         var inFrozen = frozenCount > 0;
         var inHeat = heatCount > 0;
-        // Debug.Log(temperature);
+        // Debug.Log(playerStatus.temperature);
 
-        if (!inFrozen && temperature < 0)
-            temperature = math.min(0, temperature + gameConstants.restoreDeltaTemperaturePerSec * dt);
+        if (!inFrozen && playerStatus.temperature < 0)
+            playerStatus.temperature = math.min(0, playerStatus.temperature + gameConstants.restoreDeltaTemperaturePerSec * dt);
 
-        if (!inHeat && temperature > 0)
-            temperature = math.max(0, temperature - gameConstants.restoreDeltaTemperaturePerSec * dt);
+        if (!inHeat && playerStatus.temperature > 0)
+            playerStatus.temperature = math.max(0, playerStatus.temperature - gameConstants.restoreDeltaTemperaturePerSec * dt);
 
         if (inFrozen)
-            temperature = math.min(0, temperature - gameConstants.frozenDeltaTemperaturePerSec * dt);
+            playerStatus.temperature = math.min(0, playerStatus.temperature - gameConstants.frozenDeltaTemperaturePerSec * dt);
 
         if (inHeat)
-            temperature = math.max(0, temperature + gameConstants.heatDeltaTemperaturePerSec * dt);
+            playerStatus.temperature = math.max(0, playerStatus.temperature + gameConstants.heatDeltaTemperaturePerSec * dt);
 
-        temperature = math.clamp(temperature, -1, 1);
+        playerStatus.temperature = math.clamp(playerStatus.temperature, -1, 1);
     }
 
     public float TemperatureAccel()
     {
-        return math.pow(1 + temperature, 2);
+        return math.pow(1 + playerStatus.temperature, 2);
     }
 
     public void OnFly(Vector2 dir)

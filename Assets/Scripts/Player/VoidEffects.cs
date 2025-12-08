@@ -2,20 +2,15 @@ using UnityEngine;
 
 public class VoidEffects : MonoBehaviour
 {
-    private VoidMovement vm;
-
-    void Awake()
-    {
-        vm = GetComponent<VoidMovement>();
-    }
+    public PlayerStatus ps;
 
     void Update()
     {
-        if (vm.temperature < -0.05)
+        if (ps.temperature < -0.05)
         {
             // frozen effect transparency 조정
         }
-        if (vm.temperature > 0.05)
+        if (ps.temperature > 0.05)
         {
             // 카메라 흔들기
         }

@@ -140405,7 +140405,6 @@ GameObject:
   m_Component:
   - component: {fileID: 1487176428}
   - component: {fileID: 1487176427}
-  - component: {fileID: 1487176426}
   m_Layer: 0
   m_Name: EnvironmentSounds
   m_TagString: Untagged
@@ -140413,20 +140412,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &1487176426
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1487176425}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 892efb303f5d2514097a226263c6e282, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  soundSources: {fileID: 11400000, guid: 4b1e82252b703db4da11305d7add6f4e, type: 2}
-  volume: 1
 --- !u!82 &1487176427
 AudioSource:
   m_ObjectHideFlags: 0

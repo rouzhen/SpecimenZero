@@ -5,6 +5,8 @@ public class CharacterSwap : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+    public AudioSource audioSource;
+    public SoundSources soundSources;
 
     private GameObject echo;
     private GameObject vvoid;
@@ -69,6 +71,8 @@ public class CharacterSwap : MonoBehaviour
 
     private IEnumerator SwapCoroutine()
     {
+                audioSource.PlayOneShot(soundSources.SwapSFX);
+
         playerStatus.disableInput = true;
         playerStatus.swapping = true;
         echoAnim.SetTrigger("swap");

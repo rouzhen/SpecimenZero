@@ -110632,6 +110632,10 @@ PrefabInstance:
       value: Deactivate
       objectReference: {fileID: 0}
     - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
+      propertyPath: startWithLeft
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3707947553174638762, guid: 1a11cce091c80634d8649f132b973a52, type: 3}
       propertyPath: callableObjects.Array.size
       value: 1
       objectReference: {fileID: 0}

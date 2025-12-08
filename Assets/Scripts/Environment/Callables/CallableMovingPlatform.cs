@@ -21,6 +21,12 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
     public float endpointDeadzone = 0.05f;
     public bool hardZeroAtFlip = true;
 
+    [Header("Audio")]
+    public AudioSource audioSource; // assign an AudioSource on this platform
+    public SoundSources soundSources; // assign your SoundSources asset
+    [Range(0f, 1f)] public float sfxVolume = 1f;
+    public bool sfx2D = true; // set false for 3D spatial sound
+
     private Rigidbody2D rb;
 
     private bool isMoving = false;
@@ -40,6 +46,19 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
     {
         rb = GetComponent<Rigidbody2D>();
         isMoving = startWithMoving;
+
+        // Audio init
+        if (audioSource != null)
+        {
+            audioSource.playOnAwake = false;
+            audioSource.loop = true;
+            audioSource.spatialBlend = sfx2D ? 0f : 1f;
+            audioSource.volume = sfxVolume;
+        }
+        if (audioSource != null && soundSources != null && soundSources.MovingPlatform != null)
+        {
+            audioSource.clip = soundSources.MovingPlatform;
+        }
     }
 
     private void Start()
@@ -142,6 +161,24 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
         }
 
         lastPosition = rb.position;
+
+        if (audioSource != null && audioSource.clip != null)
+        {
+            // We only play if:
+            // 1. The script says we are in 'Moving' mode
+            // 2. We are not currently waiting at an endpoint
+            // 3. We physically moved this frame (delta > 0)
+            bool actuallyMoving = isMoving && !waiting && (delta.sqrMagnitude > 0.00001f);
+
+            if (actuallyMoving)
+            {
+                if (!audioSource.isPlaying) audioSource.Play();
+            }
+            else
+            {
+                if (audioSource.isPlaying) audioSource.Pause();
+            }
+        }
     }
 
     // ----- ICallable -----
@@ -165,6 +202,12 @@ public class CallableRoundTripPlatform : MonoBehaviour, ICallable
         if (!isMoving)
         {
             lastPosition = rb.position;
+        }
+
+        if (audioSource != null && audioSource.clip != null)
+        {
+            if (isMoving && !audioSource.isPlaying) audioSource.Play();
+            else if (!isMoving && audioSource.isPlaying) audioSource.Pause();
         }
     }
 

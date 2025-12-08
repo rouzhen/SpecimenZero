@@ -8991,6 +8991,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: In-Game-Background
       objectReference: {fileID: 0}
+    - target: {fileID: 4910317414964144874, guid: 7016175cee5fb7748a210e32c724f5b4, type: 3}
+      propertyPath: m_Layer
+      value: 8
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -101040,7 +101044,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1525273953
 Transform:
   m_ObjectHideFlags: 0

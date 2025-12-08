@@ -166909,6 +166909,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2100000, guid: 625eef86d75b69d43b4aa46c5546aa83, type: 2}
     - target: {fileID: 8772032410025495482, guid: adfa178683282ca43b11148f70c090fa, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 3030195750884686632, guid: 755105f13e5f7b745b79d81b54dfeb75, type: 3}
+    - target: {fileID: 8772032410025495482, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 4d76b28229a61ca4a9bc932c01e65d00, type: 2}

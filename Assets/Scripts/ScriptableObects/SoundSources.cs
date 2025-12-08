@@ -31,6 +31,9 @@ public class SoundSources : ScriptableObject
     [Header("BG SFX")]
     public AudioClip InGameBGM;
     public AudioClip MainMenuBGM;
+    
+    [Header("BGM Playlist")]
+    public List<AudioClip> bgmPlaylist = new List<AudioClip>();
 
     [Header("CutScene SFX ")]
     public AudioClip Explosion;

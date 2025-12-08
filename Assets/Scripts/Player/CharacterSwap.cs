@@ -8,6 +8,8 @@ public class CharacterSwap : MonoBehaviour
 
     private GameObject echo;
     private GameObject vvoid;
+    private Animator echoAnim;
+    private Animator voidAnim;
 
     void Awake()
     {
@@ -23,6 +25,8 @@ public class CharacterSwap : MonoBehaviour
         // Init Status
         playerStatus.voidMode = false;
         playerStatus.inFog = false;
+        echoAnim = echo.GetComponent<Animator>();
+        voidAnim = vvoid.GetComponent<Animator>();
         echo.SetActive(!playerStatus.voidMode);
         vvoid.SetActive(playerStatus.voidMode);
     }
@@ -47,7 +51,7 @@ public class CharacterSwap : MonoBehaviour
         if (!playerStatus.holdingKey)
             return;
 
-        if (!playerStatus.voidMode)
+        if (playerStatus.voidMode)
         {
             gameConstants.onKeyDrop.Raise();
 
@@ -65,6 +69,14 @@ public class CharacterSwap : MonoBehaviour
 
     private IEnumerator SwapCoroutine()
     {
+        playerStatus.disableInput = true;
+        playerStatus.swapping = true;
+        echoAnim.SetTrigger("swap");
+        voidAnim.SetTrigger("swap");
+        yield return new WaitForSeconds(gameConstants.swapDisableTime);
+        playerStatus.disableInput = false;
+        playerStatus.swapping = false;
+
         playerStatus.voidMode = !playerStatus.voidMode;
         gameConstants.onPlayerSwap.Raise();
 
@@ -75,9 +87,12 @@ public class CharacterSwap : MonoBehaviour
         if (!playerStatus.twoBody)
         {
             activePlayer.SetActive(false);
+            DropKey();
             yield return null;
             nextPlayer.transform.position = playerStatus.position;
             nextPlayer.SetActive(true);
+            echo.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
+            vvoid.GetComponent<Rigidbody2D>().linearVelocity = Vector2.zero;
         }
         else
         {

@@ -23,7 +23,7 @@ public class MemoryShard : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D other)
     {
-        if (other.CompareTag("Void"))
+        if (other.CompareTag("Echo"))
         {
             cd.enabled = false;
             am.SetTrigger("disappear");

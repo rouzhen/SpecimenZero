@@ -11,7 +11,8 @@ public class Corruption : MonoBehaviour
     {
         if (playerStatus.Corruption > 1)
         {
-            gameConstants.onPlayerDie.Raise();
+            // gameConstants.onPlayerDie.Raise();
+            gameConstants.onGameRestart.Raise();
             return;
         }
         playerStatus.Corruption += heatCorruptionAccel * Time.fixedDeltaTime * (1f / gameConstants.MaxCorruptionTime);

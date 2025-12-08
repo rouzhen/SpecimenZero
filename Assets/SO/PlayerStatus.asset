@@ -12,10 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 73b350d083feceb4abb43d8d7352edd4, type: 3}
   m_Name: PlayerStatus
   m_EditorClassIdentifier: 
-  position: {x: -9.33, y: 1.5915384, z: 0}
+  position: {x: 22.240557, y: -12.286933, z: 0}
   voidMode: 0
   holdingKey: 0
   disableInput: 0
-  Corruption: 0
+  Corruption: -10288.172
+  MemoryCollection: 1
   currentLevel: 
+  twoBody: 0
   inFog: 0
+  eventName: Intro_Cutscene

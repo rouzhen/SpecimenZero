@@ -18,7 +18,7 @@ public class MemoryShard : MonoBehaviour
     {
         cd = gameObject.GetComponent<Collider2D>();
         am = gameObject.GetComponent<Animator>();
-        volume = saturationVolume.GetComponent<Volume>();
+        if (saturationVolume != null) volume = saturationVolume.GetComponent<Volume>();
     }
 
     void OnTriggerEnter2D(Collider2D other)
@@ -26,9 +26,12 @@ public class MemoryShard : MonoBehaviour
         if (other.CompareTag("Void"))
         {
             cd.enabled = false;
-            am.SetTrigger("Disappear");
+            am.SetTrigger("disappear");
             playerStatus.MemoryCollection++;       // Add 1 to playerStatus.MemoryCollection
-            StartCoroutine(SaturationFade());      // Corutine Start
+            if (saturationVolume != null)
+            {
+                StartCoroutine(SaturationFade()); // Corutine Start
+            }
             gameConstants.onMemoryTouched.Raise(); // -> EnvironmentSounds.PlayMemoryTouchedSFX()
             gameConstants.onFogOff.Raise();
             if (darkFog.activeSelf) darkFog.GetComponent<DarkFog>().VanishFog();

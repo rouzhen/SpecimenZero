@@ -12,22 +12,30 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 03608c35221c15844adc1c059727fb5a, type: 3}
   m_Name: GameConstants
   m_EditorClassIdentifier: 
-  InitialSaturation: -80
+  InitialSaturation: 0
   PlayerAccelX: 100
   PlayerMaxSpeedX: 4.5
   PlayerDeccelX: 100
-  PlayerJumpForce: 7
+  InitJumpSpeed: 7.5
+  FallGravityScale: 3
+  RiseGravityScale: 2
+  PlayerJumpForce: 2.3
   PlayerFallingForce: 16
   PlayerInitialFallingSpeed: 5.5
-  PlayerGroundCheckDistance: 0.8
+  PlayerGroundCheckDistance: 0.01
   PlayerGroundCheckBoxWidth: 0.8
   PlayerGroundCheckBoxHeight: 0.05
   InteractBoxOffset: 1
   InteractBoxSize: {x: 1, y: 1}
-  flyAccel: 10
-  flyMaxSpeed: 10
-  MaxCorruptionTime: 10
-  NumberOfMemoryShards: 2
+  flyAccel: 20
+  flyMaxSpeed: 7
+  MaxCorruptionTime: 20
+  NumberOfMemoryShards: 1
+  frozenAccelMultiplier: 0.5
+  frozenDeccelMultiplier: 0.03
+  heatDeltaTemperaturePerSec: 0.25
+  frozenDeltaTemperaturePerSec: 0.25
+  restoreDeltaTemperaturePerSec: 1
   groundLayer:
     serializedVersion: 2
     m_Bits: 8
@@ -37,6 +45,9 @@ MonoBehaviour:
   playerLayer:
     serializedVersion: 2
     m_Bits: 128
+  voidLayer:
+    serializedVersion: 2
+    m_Bits: 512
   trapLayer:
     serializedVersion: 2
     m_Bits: 64
@@ -64,6 +75,8 @@ MonoBehaviour:
   onButtonPushed: {fileID: 11400000, guid: b6344fcc2a0f67b43aa348f6ed4503cb, type: 2}
   onMemoryTouched: {fileID: 11400000, guid: 268ff696e21dcc44287e39d77f025a4d, type: 2}
   onFogOff: {fileID: 11400000, guid: 2e6bcbbdeed8bf34ea09a7468c5fbf47, type: 2}
+  onForceSwap: {fileID: 11400000, guid: 8a3392a4644f17e45b2e74c11232590f, type: 2}
+  onLevelClear: {fileID: 11400000, guid: 34e416465346d2247b58e836e910bcf4, type: 2}
   onEnableIngameCG: {fileID: 11400000, guid: 00719cd72f0dd0f4f89c6f73a05b61cb, type: 2}
   onDisableIngameCG: {fileID: 11400000, guid: 884e55d82ad93cc428448e40b18f2bc7, type: 2}
   OnEnableDialogue: {fileID: 11400000, guid: bd25af252242cd8468753301b051e911, type: 2}

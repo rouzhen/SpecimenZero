@@ -1,32 +1,80 @@
 using System;
+using Unity.Mathematics;
 using UnityEngine;
 
 public class VoidMovement : MonoBehaviour
 {
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
+    [NonSerialized] public float temperature = 0; // [-1, 1]
+    [NonSerialized] public int frozenCount = 0;
+    [NonSerialized] public int heatCount = 0;
 
     private Vector2 inputDir;
     private Rigidbody2D rb;
     private SpriteRenderer sr;
+    private Corruption cr;
 
 
     void OnEnable()
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        cr = GetComponent<Corruption>();
     }
 
     void Update()
     {
         // Player Position Storing
-        playerStatus.position = transform.position;
+        if (!playerStatus.twoBody) { playerStatus.position = transform.position; }
     }
     void FixedUpdate()
     {
         if (playerStatus.disableInput)
             return;
         Fly();
+        // Debug.Log(rb.linearVelocity);
+
+        var targetVY = 5f;
+        if (temperature < 0)
+        {
+            targetVY *= TemperatureAccel();
+        }
+        if (temperature > 0)
+        {
+            cr.heatCorruptionAccel = TemperatureAccel();
+            targetVY *= TemperatureAccel();
+        }
+        else
+        {
+            cr.heatCorruptionAccel = 1;
+        }
+
+        rb.linearVelocity = new Vector2(rb.linearVelocityX, targetVY);
+
+        float dt = Time.deltaTime;
+        var inFrozen = frozenCount > 0;
+        var inHeat = heatCount > 0;
+        // Debug.Log(temperature);
+
+        if (!inFrozen && temperature < 0)
+            temperature = math.min(0, temperature + gameConstants.restoreDeltaTemperaturePerSec * dt);
+
+        if (!inHeat && temperature > 0)
+            temperature = math.max(0, temperature - gameConstants.restoreDeltaTemperaturePerSec * dt);
+
+        if (inFrozen)
+            temperature = math.min(0, temperature - gameConstants.frozenDeltaTemperaturePerSec * dt);
+
+        if (inHeat)
+            temperature = math.max(0, temperature + gameConstants.heatDeltaTemperaturePerSec * dt);
+
+        temperature = math.clamp(temperature, -1, 1);
+    }
+
+    public float TemperatureAccel()
+    {
+        return math.pow(1 + temperature, 2);
     }
 
     public void OnFly(Vector2 dir)
@@ -41,11 +89,12 @@ public class VoidMovement : MonoBehaviour
         var i = inputDir;
         Facing(i);
         if (i.sqrMagnitude > 1f) i.Normalize();
-        var target = i * gameConstants.flyMaxSpeed;
+        var target = i * gameConstants.flyMaxSpeed * TemperatureAccel();
 
         var newV = Vector2.MoveTowards(v, target, gameConstants.flyAccel * Time.fixedDeltaTime);
         rb.linearVelocity = newV;
     }
+
 
     public void Facing(Vector2 dir)
     {
@@ -57,5 +106,21 @@ public class VoidMovement : MonoBehaviour
         {
             sr.flipX = false;
         }
+    }
+
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Frozen"))
+            frozenCount++;
+        if (collision.CompareTag("Heated"))
+            heatCount++;
+    }
+
+    void OnTriggerExit2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Frozen"))
+            frozenCount--;
+        if (collision.CompareTag("Heated"))
+            heatCount--;
     }
 }

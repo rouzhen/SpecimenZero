@@ -12,21 +12,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 00a08cc52c017f64a8b2e82b23fa8179, type: 3}
   m_Name: SoundSources
   m_EditorClassIdentifier: 
-  Jumping: {fileID: 8300000, guid: b252b19372c8388489ea4430f277f810, type: 3}
+  Jumping: {fileID: 8300000, guid: 06396dd1f945b9a488c13f51689947e1, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
-  Dying: {fileID: 8300000, guid: 6e1cb5db094cc8d45b798e8e016488b9, type: 3}
+  Dying: {fileID: 8300000, guid: b69dfe1f224eeab45b2a9c02020ff846, type: 3}
   Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
-  Running: {fileID: 8300000, guid: 3224665d279a477459e377fcbb902723, type: 3}
+  Running: {fileID: 8300000, guid: f73f202435647f54fa30a9e03d74b964, type: 3}
   Pushing:
   - {fileID: 8300000, guid: 4bdc4a5fcc7ce46438c47c4344ab5082, type: 3}
-  KeyCollect: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
+  KeyCollect: {fileID: 8300000, guid: 5a34378cd70f000479e422752ee03e62, type: 3}
   KeyDrop: {fileID: 8300000, guid: bd497ff0248482b408b099dc8c5fa086, type: 3}
   DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
-  DoorClosing: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
-  ButtonPushed: {fileID: 8300000, guid: 3e296b482284c66429ca8f00f298940d, type: 3}
+  DoorClosing: {fileID: 8300000, guid: e0fcb6dd7c078e346ad3f21324155df6, type: 3}
+  ButtonPushed: {fileID: 8300000, guid: bcc5b87b5fc94e34d8ead3422ff15123, type: 3}
   FogVanishing: {fileID: 8300000, guid: 2c66b07f2e3386d40be8c291d34667bb, type: 3}
-  MemoryTouched: {fileID: 8300000, guid: 9865fe1536716aa44b3548b134407e73, type: 3}
+  MemoryTouched: {fileID: 8300000, guid: 79465cc31ea591c43b3cab8c034fcb62, type: 3}
+  SpikeTrapFalling: {fileID: 8300000, guid: 1d2c3b8774e5550478316a9989755b12, type: 3}
+  MovingPlatform: {fileID: 8300000, guid: 2153045521191a5458a999c94402c8e9, type: 3}
   UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
-  DialogueInteraction: {fileID: 8300000, guid: 9865fe1536716aa44b3548b134407e73, type: 3}
-  InGameBGM: {fileID: 8300000, guid: a4a2618878b05de4d832629c1b71b318, type: 3}
-  MainMenuBGM: {fileID: 8300000, guid: 04955b8e8c0869f47877538976ee4b5e, type: 3}
+  DialogueInteraction: {fileID: 8300000, guid: bc5fdc585a153584dbcec3c0dbd77feb, type: 3}
+  LevelSelectBGM: {fileID: 8300000, guid: 0c9be4fd9a0be7e4cb7624237311dfa0, type: 3}
+  InGameBGM: {fileID: 8300000, guid: 9c5c9a68febf7d740a04ccbfa894f8ce, type: 3}
+  MainMenuBGM: {fileID: 8300000, guid: 9c5c9a68febf7d740a04ccbfa894f8ce, type: 3}
+  Explosion: {fileID: 8300000, guid: b408cb7aa2cc35649b447e798898a791, type: 3}

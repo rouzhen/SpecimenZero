@@ -5,12 +5,11 @@ public class SceneChange : MonoBehaviour
     public GameConstants gameConstants;
     public PlayerStatus playerStatus;
 
-    public string playerTag = "Player";
-
     void OnTriggerEnter2D(Collider2D other)
     {
         if (gameConstants.onSceneChange != null && playerStatus.holdingKey)
         {
+            gameConstants.onLevelClear.Raise();
             gameConstants.onSceneChange.Raise();
         }
     }

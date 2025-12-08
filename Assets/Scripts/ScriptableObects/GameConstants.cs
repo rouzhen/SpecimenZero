@@ -11,6 +11,10 @@ public class GameConstants : ScriptableObject
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;
     public float PlayerDeccelX = 10f;
+    public float InitJumpSpeed = 4f;
+    public float FallGravityScale = 2f;
+    public float RiseGravityScale = 1.5f;
+
     public float PlayerJumpForce = 8f;
     public float PlayerFallingForce = 5f;
     public float PlayerInitialFallingSpeed = 5f;
@@ -26,11 +30,18 @@ public class GameConstants : ScriptableObject
     [Header("Stage-specific Variables")]
     public float MaxCorruptionTime = 10f;
     public int NumberOfMemoryShards = 1;
+    [Header("Heat / Frozen")]
+    public float frozenAccelMultiplier = 0.5f;
+    public float frozenDeccelMultiplier = 0.03f;
+    public float heatDeltaTemperaturePerSec = 0.25f;
+    public float frozenDeltaTemperaturePerSec = 0.25f;
+    public float restoreDeltaTemperaturePerSec = 1f;
 
     [Header("Layers")]
     public LayerMask groundLayer;
     public LayerMask oneWayGroundLayer;
     public LayerMask playerLayer;
+    public LayerMask voidLayer;
     public LayerMask trapLayer;
     public LayerMask physicalLayer;
     public LayerMask abstractLayer;
@@ -57,6 +68,8 @@ public class GameConstants : ScriptableObject
     public SimpleGameEvent onButtonPushed;
     public SimpleGameEvent onMemoryTouched;
     public SimpleGameEvent onFogOff;
+    public SimpleGameEvent onForceSwap;
+    public SimpleGameEvent onLevelClear;
     [Header("UI - Game Events")]
     public ImageGameEvent onEnableIngameCG;
     public SimpleGameEvent onDisableIngameCG;

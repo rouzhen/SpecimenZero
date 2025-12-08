@@ -23,10 +23,11 @@ public class PlayerStatus : ScriptableObject
 
     [Header("Player Progression Tracking")]
     public string currentLevel = "";
+    public bool twoBody = false;
 
     [Header("Environment Interaction Tracking")]
     public bool inFog = false;
 
     [Header("Cut Scene Event")]
-    public string eventName = "Test1";
+    public string eventName = "Intro_Cutscene";
 }

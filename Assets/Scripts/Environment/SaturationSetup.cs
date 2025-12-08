@@ -5,8 +5,7 @@ using UnityEngine.Rendering.Universal;
 public class SaturationSetup : MonoBehaviour
 {
     public GameConstants gameConstants;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Awake()
+    void Start()
     {
         var volume = GetComponent<Volume>();
         var profile = volume.profile;

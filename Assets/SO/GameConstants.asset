@@ -29,7 +29,7 @@ MonoBehaviour:
   InteractBoxSize: {x: 1, y: 1}
   flyAccel: 20
   flyMaxSpeed: 7
-  MaxCorruptionTime: 20
+  MaxCorruptionTime: 30
   NumberOfMemoryShards: 1
   frozenAccelMultiplier: 0.5
   frozenDeccelMultiplier: 0.03

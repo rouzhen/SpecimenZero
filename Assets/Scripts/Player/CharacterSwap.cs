@@ -51,7 +51,7 @@ public class CharacterSwap : MonoBehaviour
         if (!playerStatus.holdingKey)
             return;
 
-        if (!playerStatus.voidMode)
+        if (playerStatus.voidMode)
         {
             gameConstants.onKeyDrop.Raise();
 
@@ -87,6 +87,7 @@ public class CharacterSwap : MonoBehaviour
         if (!playerStatus.twoBody)
         {
             activePlayer.SetActive(false);
+            DropKey();
             yield return null;
             nextPlayer.transform.position = playerStatus.position;
             nextPlayer.SetActive(true);

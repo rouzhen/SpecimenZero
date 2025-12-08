@@ -30,6 +30,15 @@ public class VoidMovement : MonoBehaviour
     }
     void FixedUpdate()
     {
+        if (playerStatus.swapping)
+        {
+            rb.constraints = RigidbodyConstraints2D.FreezePosition;
+            rb.linearVelocity = Vector2.zero;
+        }
+        else
+        {
+            rb.constraints = RigidbodyConstraints2D.FreezeRotation;
+        }
         if (playerStatus.disableInput)
             return;
         Fly();

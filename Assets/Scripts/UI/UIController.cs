@@ -89,6 +89,11 @@ public class UIController : MonoBehaviour
             pauseUI.SetActive(false);
         if (deadUI)
             deadUI.SetActive(false);
+
+        if (isMuted)
+            muteButtonImage.sprite = soundOffSprite;
+        else
+            muteButtonImage.sprite = soundOnSprite;
     }
 
     public void OnKeyCollected()

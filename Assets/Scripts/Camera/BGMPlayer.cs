@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BGMPlayer : MonoBehaviour
 {
@@ -25,6 +26,15 @@ public class BGMPlayer : MonoBehaviour
     {
         if (soundSources == null)
             return;
+
+        // Special-case Stage 1-1 (and its intro cutscene) BGM
+        var sceneName = SceneManager.GetActiveScene().name;
+        if ((sceneName == "1-1" || sceneName == "GameStartCutScene") && soundSources.Stage1_1BGM)
+        {
+            audioSource.clip = soundSources.Stage1_1BGM;
+            audioSource.loop = true;
+            return;
+        }
 
         var playlist = soundSources.bgmPlaylist;
         if (playlist != null && playlist.Count > 0)

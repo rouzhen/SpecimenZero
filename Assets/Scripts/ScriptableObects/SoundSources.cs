@@ -34,6 +34,8 @@ public class SoundSources : ScriptableObject
     [Header("BG SFX")]
     public AudioClip InGameBGM;
     public AudioClip MainMenuBGM;
+    [Tooltip("Specific BGM to use for Stage 1-1 (and its intro cutscene).")]
+    public AudioClip Stage1_1BGM;
     
     [Header("BGM Playlist")]
     public List<AudioClip> bgmPlaylist = new List<AudioClip>();

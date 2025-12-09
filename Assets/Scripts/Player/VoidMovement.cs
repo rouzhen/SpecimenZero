@@ -31,7 +31,7 @@ public class VoidMovement : MonoBehaviour
     {
         if (playerStatus.swapping)
         {
-            rb.constraints = RigidbodyConstraints2D.FreezePosition;
+            rb.constraints |= RigidbodyConstraints2D.FreezePosition;
             rb.linearVelocity = Vector2.zero;
         }
         else

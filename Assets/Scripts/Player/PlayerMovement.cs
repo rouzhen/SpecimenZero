@@ -83,7 +83,7 @@ public class PlayerMovement : MonoBehaviour
     {
         if (playerStatus.swapping)
         {
-            rb.constraints = RigidbodyConstraints2D.FreezePosition;
+            rb.constraints |= RigidbodyConstraints2D.FreezePosition;
             dir = 0;
             rb.linearVelocity = Vector2.zero;
         }

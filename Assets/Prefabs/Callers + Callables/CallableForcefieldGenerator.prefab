@@ -76,10 +76,10 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: -1822650897
-  m_SortingLayer: 5
+  m_SortingLayer: 4
   m_SortingOrder: 0
-  m_Sprite: {fileID: -9069324516086370572, guid: 0846f42b013384343b13a7613cc24863, type: 3}
-  m_Color: {r: 1, g: 0.6, b: 0.68235296, a: 1}
+  m_Sprite: {fileID: 7745182323043649116, guid: de87e9c99d1b39645a7d5e191c8c6a1e, type: 3}
+  m_Color: {r: 1, g: 0.8236497, b: 0.4669811, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -118,6 +118,7 @@ MonoBehaviour:
   pullDirection: {x: -1, y: 0}
   distanceFalloff: 1
   vfxObject: {fileID: 5538468367556062895}
+  vfxParticleSystem: {fileID: 0}
   forceEnabled: 1
 --- !u!1001 &3665847218564545223
 PrefabInstance:
@@ -129,11 +130,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4299738629470430756, guid: 8bf181170c2bd914f8e36dd5d0232517, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.20286417
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4299738629470430756, guid: 8bf181170c2bd914f8e36dd5d0232517, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.47383308
+      value: 0.506
       objectReference: {fileID: 0}
     - target: {fileID: 4299738629470430756, guid: 8bf181170c2bd914f8e36dd5d0232517, type: 3}
       propertyPath: m_LocalPosition.z
@@ -170,6 +171,10 @@ PrefabInstance:
     - target: {fileID: 9080140021571130472, guid: 8bf181170c2bd914f8e36dd5d0232517, type: 3}
       propertyPath: m_Name
       value: vfx_Shockwave_01
+      objectReference: {fileID: 0}
+    - target: {fileID: 9080140021571130472, guid: 8bf181170c2bd914f8e36dd5d0232517, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

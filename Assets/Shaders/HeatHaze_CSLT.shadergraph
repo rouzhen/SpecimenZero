@@ -776,8 +776,8 @@
     "m_ObjectId": "1df920424b7244cd985d73baaba52a90",
     "m_Title": "Smoke Detail Texture",
     "m_Position": {
-        "x": 10.0,
-        "y": 10.0
+        "x": -671.0,
+        "y": 24.999996185302736
     }
 }
 
@@ -822,10 +822,10 @@
         "w": 1.0
     },
     "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0,
+        "w": 1.0
     },
     "m_Labels": []
 }
@@ -851,8 +851,8 @@
     "m_ObjectId": "23bd17e91b4649a2b32679677a8d67aa",
     "m_Title": "Noise UV and Scale",
     "m_Position": {
-        "x": -2039.999755859375,
-        "y": -658.0
+        "x": -2040.0001220703125,
+        "y": -657.9998168945313
     }
 }
 
@@ -923,8 +923,8 @@
     "m_ObjectId": "2af2dfd8dcff4c78a05036d3f6511e96",
     "m_Title": "Scroll Noise UV Over Time",
     "m_Position": {
-        "x": -2840.550537109375,
-        "y": -653.250244140625
+        "x": -2841.000244140625,
+        "y": -653.0001220703125
     }
 }
 
@@ -1711,7 +1711,7 @@
         "m_SerializableColors": []
     },
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"89cb7352553c0ea499b275a54574114a\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     }
 }
@@ -1907,7 +1907,7 @@
     "hlslDeclarationOverride": 1,
     "m_Hidden": false,
     "m_Value": {
-        "m_SerializedTexture": "{\"texture\":{\"instanceID\":0}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isMainTexture": false,
@@ -2031,11 +2031,14 @@
     "m_SurfaceType": 0,
     "m_ZTestMode": 4,
     "m_ZWriteControl": 0,
-    "m_AlphaMode": 0,
+    "m_AlphaMode": 2,
     "m_RenderFace": 2,
     "m_AlphaClip": false,
     "m_CastShadows": true,
     "m_ReceiveShadows": true,
+    "m_DisableTint": false,
+    "m_AdditionalMotionVectorMode": 0,
+    "m_AlembicMotionVectors": false,
     "m_SupportsLODCrossFade": false,
     "m_CustomEditorGUI": "",
     "m_SupportVFX": false
@@ -2047,7 +2050,7 @@
     "m_ObjectId": "782430cfbcb54651862b175627e9a680",
     "m_Title": "Refraction Blend with Screen Position UV",
     "m_Position": {
-        "x": -1507.9996337890625,
+        "x": -1508.0001220703125,
         "y": -833.0
     }
 }
@@ -2097,8 +2100,8 @@
     "m_ObjectId": "7b1ca80ad99d4a8b9841766e789c61b9",
     "m_Title": "Combine Smoke Detail Alpha with Line Renderer Color Alpha",
     "m_Position": {
-        "x": 10.0,
-        "y": 10.0
+        "x": 443.0,
+        "y": 500.9999694824219
     }
 }
 
@@ -2339,10 +2342,10 @@
         "w": 1.0
     },
     "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0,
-        "z": 0.0,
-        "w": 0.0
+        "x": 1.0,
+        "y": 1.0,
+        "z": 1.0,
+        "w": 1.0
     },
     "m_Labels": []
 }
@@ -2417,7 +2420,7 @@
     "m_StageCapability": 3,
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"instanceID\":0}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "m_DefaultType": 0
@@ -2671,8 +2674,8 @@
         "y": 1.0
     },
     "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0
+        "x": 1.0,
+        "y": 1.0
     },
     "m_Labels": [
         "X",
@@ -3346,8 +3349,8 @@
         "y": 1.0
     },
     "m_DefaultValue": {
-        "x": 0.0,
-        "y": 0.0
+        "x": 1.0,
+        "y": 1.0
     },
     "m_Labels": []
 }
@@ -3455,7 +3458,7 @@
     "m_ObjectId": "c180941382a7408d80c8f9abd041066c",
     "m_Title": "Smoke Detail Scroll UV",
     "m_Position": {
-        "x": -1779.0,
+        "x": -1779.0001220703125,
         "y": 82.0
     }
 }
@@ -3472,7 +3475,7 @@
     "m_StageCapability": 3,
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"instanceID\":0}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "m_DefaultType": 0
@@ -3707,8 +3710,8 @@
     "m_ObjectId": "d78343ac82664353bf9f4f753e17d988",
     "m_Title": "Combine Line Renderer Color with Refracted Camera Texture",
     "m_Position": {
-        "x": -164.99978637695313,
-        "y": -356.00006103515627
+        "x": -164.99996948242188,
+        "y": -355.9999694824219
     }
 }
 
@@ -3718,8 +3721,8 @@
     "m_ObjectId": "d7af7aae503e429cabb25a6422d3c91d",
     "m_Title": "Access Camera Sorting Layer Texture and Apply Refraction UV",
     "m_Position": {
-        "x": -520.9998779296875,
-        "y": -877.9999389648438
+        "x": -521.0,
+        "y": -878.0000610351563
     }
 }
 
@@ -3963,8 +3966,8 @@
     "m_ObjectId": "ef1cc22aac8041808fb77d2bf3125c1b",
     "m_Title": "Combine Smoke Detail with Refracted Camera Texture",
     "m_Position": {
-        "x": 601.8751220703125,
-        "y": -115.31865692138672
+        "x": 601.9996337890625,
+        "y": -114.99996185302735
     }
 }
 

@@ -16,6 +16,12 @@ public class DialogueNode : MonoBehaviour
     public Sprite background;
     public DialogueNode next;
     public UnityEvent ExitFunction;
+    [Header("Audio")]
+    [Tooltip("Optional: SFX to play when this node starts typing.")]
+    public AudioClip nodeSFX;
+    [Range(0f,1f)] public float nodeSFXVolume = 1f;
+    [Tooltip("Optional: Multiple SFX clips to play concurrently when this node starts.")]
+    public List<AudioClip> nodeSFXSet = new();
     [Header("UI Toggles")]
     public bool showStandingCG = false;
     [Tooltip("Optional: Toggle any CG GameObjects on/off for this node.")]

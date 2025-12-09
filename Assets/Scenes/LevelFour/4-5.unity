@@ -386,7 +386,7 @@ TilemapRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 335442569
-  m_SortingLayer: 4
+  m_SortingLayer: 3
   m_SortingOrder: 1
   m_ChunkSize: {x: 32, y: 32, z: 32}
   m_ChunkCullingBounds: {x: 0, y: 0, z: 0}
@@ -195693,10 +195693,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: HeatGround (1)
       objectReference: {fileID: 0}
-    - target: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3
@@ -195737,21 +195733,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2.0371284
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.1451168
-      objectReference: {fileID: 0}
-    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: crumbleDelay
-      value: 0.5
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -196494,10 +196478,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: HeatGround
       objectReference: {fileID: 0}
-    - target: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.x
       value: -5
@@ -196538,21 +196518,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2.0371284
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.1451168
-      objectReference: {fileID: 0}
-    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: crumbleDelay
-      value: 0.5
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -197064,10 +197032,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: HeatGround (2)
       objectReference: {fileID: 0}
-    - target: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11
@@ -197108,21 +197072,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2.0371284
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.1451168
-      objectReference: {fileID: 0}
-    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: crumbleDelay
-      value: 0.5
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -202867,10 +202819,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: HeatGround (3)
       objectReference: {fileID: 0}
-    - target: {fileID: 486035606281196360, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_IsActive
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2642918005175124258, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: m_LocalPosition.x
       value: 19
@@ -202911,21 +202859,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2.0371284
-      objectReference: {fileID: 0}
-    - target: {fileID: 3983723819689987399, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Offset.x
-      value: -0.1451168
-      objectReference: {fileID: 0}
-    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: m_Size.x
-      value: 2
-      objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
-      propertyPath: crumbleDelay
-      value: 0.5
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -203348,7 +203284,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3308839782616190716, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
       propertyPath: nextSceneName
-      value: MainMenu
+      value: EndGameCutScene
       objectReference: {fileID: 0}
     - target: {fileID: 5921433391480408193, guid: 157697edd58d3594fbe68dc1b018b212, type: 3}
       propertyPath: m_Name

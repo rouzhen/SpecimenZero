@@ -27720,11 +27720,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
---- !u!4 &987907532 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 7553045708072911253, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
-  m_PrefabInstance: {fileID: 1061887575}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1006757826
 GameObject:
   m_ObjectHideFlags: 0
@@ -27766,7 +27761,6 @@ Transform:
   - {fileID: 1842126662}
   - {fileID: 566504074}
   - {fileID: 23921900}
-  - {fileID: 987907532}
   - {fileID: 757869852}
   - {fileID: 893908451}
   - {fileID: 372691558}
@@ -27851,7 +27845,7 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 1006757827}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4337995070130074654, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
       propertyPath: m_Name
@@ -27867,15 +27861,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7553045708072911253, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.2446756
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7553045708072911253, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 6.6
+      value: 6.875
       objectReference: {fileID: 0}
     - target: {fileID: 7553045708072911253, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -0.120571256
+      value: -0.034405664
       objectReference: {fileID: 0}
     - target: {fileID: 7553045708072911253, guid: cba380a3a559973489a9de8f828e51c3, type: 3}
       propertyPath: m_LocalRotation.w
@@ -30995,6 +30989,7 @@ SceneRoots:
   - {fileID: 731054456}
   - {fileID: 1407859116}
   - {fileID: 1767752367}
+  - {fileID: 1061887575}
   - {fileID: 1006757827}
   - {fileID: 1899684980}
   - {fileID: 375509221}

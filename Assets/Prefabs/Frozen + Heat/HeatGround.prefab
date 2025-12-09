@@ -98,6 +98,11 @@ MonoBehaviour:
   blinkDuration: 0.5
   shakeIntensity: 0.1
   blinkSpeed: 15
+  steamVFXList:
+  - {fileID: 576528701975207313}
+  - {fileID: 899388967391305818}
+  - {fileID: 2947473441873873644}
+  - {fileID: 8156382545966856547}
   visual: {fileID: 8026046849628476774}
 --- !u!1 &793838205204226306
 GameObject:

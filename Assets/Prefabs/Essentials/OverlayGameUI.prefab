@@ -4999,6 +4999,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4706424371252428060}
+  - component: {fileID: 6243350024615547888}
   m_Layer: 0
   m_Name: Sliders
   m_TagString: Untagged
@@ -5023,6 +5024,21 @@ Transform:
   - {fileID: 7268141324894423978}
   m_Father: {fileID: 2953794540762235314}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6243350024615547888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6587259723931954044}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c48f1b11eb78ee14b8005c15cc913432, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sfxSlider: {fileID: 2619873646852311957}
+  bgmSlider: {fileID: 5851689628006608584}
+  gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
 --- !u!1 &6789559839033967918
 GameObject:
   m_ObjectHideFlags: 0

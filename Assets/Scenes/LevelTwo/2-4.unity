@@ -171277,21 +171277,13 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 1814018529738684666, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -18.34
-      objectReference: {fileID: 0}
-    - target: {fileID: 1814018529738684666, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.91
-      objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.7
+      value: -16.57
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.3
+      value: 0.51
       objectReference: {fileID: 0}
     - target: {fileID: 3446057389885087798, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -171325,14 +171317,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 4973862129432122230, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -18.35
-      objectReference: {fileID: 0}
-    - target: {fileID: 4973862129432122230, guid: adfa178683282ca43b11148f70c090fa, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -3.15
-      objectReference: {fileID: 0}
     - target: {fileID: 6088300461463757713, guid: adfa178683282ca43b11148f70c090fa, type: 3}
       propertyPath: m_Name
       value: Player
@@ -171350,14 +171334,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 2732786121003243624, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 0.43366668
-      objectReference: {fileID: 0}
-    - target: {fileID: 5776120031383005845, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
-      propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 0.43366668
-      objectReference: {fileID: 0}
     - target: {fileID: 7826918412886232064, guid: 9f54db07e689f2a4792116240efd2605, type: 3}
       propertyPath: m_LocalPosition.x
       value: -4.08
@@ -171469,13 +171445,13 @@ SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 406074318}
-  - {fileID: 584454275}
-  - {fileID: 1549204119}
   - {fileID: 349674054143837792}
-  - {fileID: 4713469714982891968}
   - {fileID: 3316432288705425516}
   - {fileID: 3508510909107944917}
   - {fileID: 866531176}
+  - {fileID: 584454275}
+  - {fileID: 1549204119}
+  - {fileID: 4713469714982891968}
   - {fileID: 31243120}
   - {fileID: 1310167373}
   - {fileID: 1435999693}

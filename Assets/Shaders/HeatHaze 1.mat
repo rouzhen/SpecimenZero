@@ -18,7 +18,8 @@ Material:
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
   stringTagMap: {}
-  disabledShaderPasses: []
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -44,6 +45,8 @@ Material:
     - Refraction_Blend_Amount: 0.3
     - Refraction_Noise_Scale: 11.2
     - Smoke_Color_Thickness: 1
+    - _QueueControl: 0
+    - _QueueOffset: 0
     m_Colors:
     - Refraction_Scroll_Speed: {r: -0.35, g: 0.1, b: 0, a: 0}
     - Smoke_Detail_Scroll_Speed: {r: 0, g: 0.05, b: 0, a: 0}

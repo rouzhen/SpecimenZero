@@ -136,7 +136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &24209439
 RectTransform:
   m_ObjectHideFlags: 0
@@ -176,8 +176,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "W  Jump / Float up\nA  Move Left \nS  Crouch / Float down\nD  Move right\nE 
-    Swap Echo / Void"
+  m_text: "W  Jump / Float up\nA  Move Left \nD  Move right\nE  Swap Echo / Void"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4b6a976b9ee452c4496e757f4cdfae49, type: 2}
   m_sharedMaterial: {fileID: 7576905381585835388, guid: 4b6a976b9ee452c4496e757f4cdfae49, type: 2}
@@ -4751,7 +4750,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &2061514826
 RectTransform:
   m_ObjectHideFlags: 0

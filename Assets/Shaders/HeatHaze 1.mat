@@ -41,12 +41,12 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - Refraction_Blend_Amount: 0.5
-    - Refraction_Noise_Scale: 5.29
+    - Refraction_Blend_Amount: 0.3
+    - Refraction_Noise_Scale: 11.2
     - Smoke_Color_Thickness: 1
     m_Colors:
-    - Refraction_Scroll_Speed: {r: 0.1, g: 0.1, b: 0, a: 0}
-    - Smoke_Detail_Scroll_Speed: {r: -0.2, g: 0, b: 0, a: 0}
+    - Refraction_Scroll_Speed: {r: -0.35, g: 0.1, b: 0, a: 0}
+    - Smoke_Detail_Scroll_Speed: {r: 0, g: 0.05, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &4586500397084466803

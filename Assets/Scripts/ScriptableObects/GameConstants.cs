@@ -7,6 +7,7 @@ public class GameConstants : ScriptableObject
 {
     [Header("Env-related Values")]
     public float InitialSaturation = -80f;
+    public int DeathCounter = 0;
     [Header("Player-related Values")]
     public float PlayerAccelX = 20f;
     public float PlayerMaxSpeedX = 20f;

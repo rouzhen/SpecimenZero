@@ -82,13 +82,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
-  m_Name: FrostFullScreen
+  m_Name: FireFullScreen
   m_EditorClassIdentifier: 
-  m_Active: 1
+  m_Active: 0
   injectionPoint: 600
   fetchColorBuffer: 1
-  requirements: 0
-  passMaterial: {fileID: 2100000, guid: c879c502babcbbc4c89425855a551d5d, type: 2}
+  requirements: -1
+  passMaterial: {fileID: 2100000, guid: bf6f99d428f74cc428b734a12f41dc00, type: 2}
   passIndex: 0
   bindDepthStencilAttachment: 0
   m_Version: 1

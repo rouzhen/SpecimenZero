@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Frost
-  m_Shader: {fileID: -6465566751694194690, guid: 63e03df0bf2d18749b39d9b2cb15cf32, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: c798a42f010ea17428a93acb89b86130, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -23,18 +23,6 @@ Material:
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
-    - _FrostTexture:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _NoiseTexture:
-        m_Texture: {fileID: 2800000, guid: ed05a5954ee698a4f96335f5bec1ce67, type: 3}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
-    - _NormalMap:
-        m_Texture: {fileID: 0}
-        m_Scale: {x: 1, y: 1}
-        m_Offset: {x: 0, y: 0}
     - unity_Lightmaps:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
@@ -49,23 +37,21 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _DistortionStrength: 0.2
-    - _EdgeSharpness: 2
-    - _FrostAmount: 0
     - _Fullscreen_AlphaBlendOperation: 0
-    - _Fullscreen_BlendMode: 2
+    - _Fullscreen_BlendMode: 1
     - _Fullscreen_ColorBlendOperation: 0
     - _Fullscreen_DepthWrite: 0
     - _Fullscreen_DstAlphaBlend: 10
     - _Fullscreen_DstColorBlend: 10
     - _Fullscreen_SrcAlphaBlend: 1
-    - _Fullscreen_SrcColorBlend: 1
-    - _TransparencyBlend: 0.2
-    - _VignettePower: 5
-    - _Vignetteintensity: 4
+    - _Fullscreen_SrcColorBlend: 5
+    - _VignetteIntensity: 1.47
+    - _VignettePower: 7.21
+    - _VoronoiDensity: 47.4
+    - _VoronoiIntensity: 0.65
+    - _VoronoiPower: 2.27
+    - _VoronoiSpeed: 2
     m_Colors:
-    - _Color: {r: 3.4668646, g: 0.3973515, b: 0, a: 0}
-    - _NoiseSpeed: {r: 0, g: 0, b: 0, a: 0}
-    - _NoiseTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _VignetteColor: {r: 0, g: 0.2736156, b: 1, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

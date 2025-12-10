@@ -26471,6 +26471,18 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: steamVFXList.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1239603132}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[5]'
+      value: 
+      objectReference: {fileID: 1019381106}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -26813,6 +26825,18 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: steamVFXList.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[4]'
+      value: 
+      objectReference: {fileID: 489591967}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[5]'
+      value: 
+      objectReference: {fileID: 1688605262}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -29539,6 +29563,18 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: steamVFXList.Array.size
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[4]'
+      value: 
+      objectReference: {fileID: 495104135}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[5]'
+      value: 
+      objectReference: {fileID: 1960926687}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:

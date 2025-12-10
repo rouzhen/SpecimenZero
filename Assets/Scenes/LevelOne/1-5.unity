@@ -29908,6 +29908,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5628355340713421864, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6673312695985084743, guid: 827d95ef782b8bd4ba03a49e6d1e9260, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

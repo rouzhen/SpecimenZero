@@ -83,10 +83,11 @@ public class PlayerMovement : MonoBehaviour
     {
         if (playerStatus.swapping)
         {
-            rb.constraints = RigidbodyConstraints2D.FreezePosition;
+            rb.constraints |= RigidbodyConstraints2D.FreezePosition;
             dir = 0;
             rb.linearVelocity = Vector2.zero;
-        } else
+        }
+        else
         {
             rb.constraints = RigidbodyConstraints2D.FreezeRotation;
         }
@@ -97,6 +98,8 @@ public class PlayerMovement : MonoBehaviour
         }
         if (outOfBody) return;
         if (playerStatus.disableInput) return;
+
+        float dt = Time.deltaTime;
 
         // Movement (x axis)
         Move(dir);
@@ -151,6 +154,13 @@ public class PlayerMovement : MonoBehaviour
         {
             rb.linearVelocity = new Vector2(rb.linearVelocityX, math.max(7, rb.linearVelocityY));
         }
+
+        // Temperature reset
+        if (playerStatus.temperature < 0)
+            playerStatus.temperature = math.min(0, playerStatus.temperature + gameConstants.restoreDeltaTemperaturePerSec * dt);
+
+        if (playerStatus.temperature > 0)
+            playerStatus.temperature = math.max(0, playerStatus.temperature - gameConstants.restoreDeltaTemperaturePerSec * dt);
     }
 
     public void ApplyBetterGravity()

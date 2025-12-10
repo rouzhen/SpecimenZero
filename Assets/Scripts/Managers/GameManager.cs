@@ -113,6 +113,7 @@ public class GameManager : MonoBehaviour
         playerStatus.MemoryCollection = 0;
         playerStatus.swapping = false;
         playerStatus.inFog = false;
+        playerStatus.temperature = 0;
     }
 
     public void FadeScreen(string sceneToLoad)

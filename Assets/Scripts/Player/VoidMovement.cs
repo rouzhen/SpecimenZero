@@ -33,6 +33,10 @@ public class VoidMovement : MonoBehaviour
             gameConstants.onLevelClear.Raise();
             gameConstants.onSceneChange.Raise();
         }
+        if (Input.GetKey(KeyCode.C) && Input.GetKey(KeyCode.S) && Input.GetKey(KeyCode.D))
+        {
+            playerStatus.Corruption = -9999999999f;
+        }
 
     }
     void FixedUpdate()

@@ -58903,6 +58903,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2090348161}
     m_Modifications:
+    - target: {fileID: 4523556770322041484, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -12.144
+      objectReference: {fileID: 0}
     - target: {fileID: 5189884717572023217, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_Name
       value: FrozenGround
@@ -58918,6 +58922,14 @@ PrefabInstance:
     - target: {fileID: 5314522938002738838, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_SortingLayerID
       value: -1822650897
+      objectReference: {fileID: 0}
+    - target: {fileID: 6625370435575008837, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 12.874
+      objectReference: {fileID: 0}
+    - target: {fileID: 6625370435575008837, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.859
       objectReference: {fileID: 0}
     - target: {fileID: 7829894762044492748, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
       propertyPath: m_LocalPosition.x
@@ -58972,7 +58984,11 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5548177360871482143, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+    - {fileID: 1289435881551844534, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+    - {fileID: 5912149002717121922, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
+    - {fileID: 7463116861838271558, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 81ad37b3568a57d40819a79fcba88a37, type: 3}

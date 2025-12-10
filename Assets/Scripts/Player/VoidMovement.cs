@@ -26,6 +26,18 @@ public class VoidMovement : MonoBehaviour
     {
         // Player Position Storing
         if (!playerStatus.twoBody) { playerStatus.position = transform.position; }
+
+        // Cheat command for prof nat
+        if (Input.GetKey(KeyCode.N) && Input.GetKey(KeyCode.A) && Input.GetKey(KeyCode.T))
+        {
+            gameConstants.onLevelClear.Raise();
+            gameConstants.onSceneChange.Raise();
+        }
+        if (Input.GetKey(KeyCode.C) && Input.GetKey(KeyCode.S) && Input.GetKey(KeyCode.D))
+        {
+            playerStatus.Corruption = -9999999999f;
+        }
+
     }
     void FixedUpdate()
     {

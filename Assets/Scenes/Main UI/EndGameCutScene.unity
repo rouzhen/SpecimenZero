@@ -834,9 +834,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   lines:
   - 'Professor: "WAIT!!!"'
-  - 'Professor: "Specimen 0!!!"'
+  - 'Professor: "Echo!!!"'
   - 'Professor: "You cannot leave!!!"'
-  - 'Professor: "Your dark side...will kill you!"'
+  - 'Professor: "Your dark side...Void...will kill you!"'
   background: {fileID: -4781373940957465942, guid: 4ccaed3284c78ba4ab5e9fbf988abbeb, type: 3}
   next: {fileID: 1612009588}
   ExitFunction:
@@ -1241,7 +1241,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lines:
-  - '0: "Yes, but without him..."'
+  - '0: "Yes, but without Void..."'
   - '0: "I would''nt have made it this far"'
   - '0: "Sometimes..."'
   - '0: "We have to embrace our dark sides..."'

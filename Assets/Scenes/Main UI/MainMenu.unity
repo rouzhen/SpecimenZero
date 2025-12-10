@@ -153,8 +153,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -50}
-  m_SizeDelta: {x: 850, y: 500}
+  m_AnchoredPosition: {x: 381.5, y: 8.3}
+  m_SizeDelta: {x: 1500, y: 500}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &24209440
 MonoBehaviour:
@@ -176,7 +176,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "W  Jump / Float up\nA  Move Left \nD  Move right\nE  Swap Echo / Void"
+  m_text: "W  - Jump / Float up\nA  - Move Left \nD  - Move right\nE  - Swap Echo
+    / Void\nGod Mode - In void, press  c+s+d \nskip stage - in void, press n+a+t"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 4b6a976b9ee452c4496e757f4cdfae49, type: 2}
   m_sharedMaterial: {fileID: 7576905381585835388, guid: 4b6a976b9ee452c4496e757f4cdfae49, type: 2}
@@ -203,14 +204,14 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 90
-  m_fontSizeBase: 90
+  m_fontSize: 65
+  m_fontSizeBase: 65
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 8
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 8
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: -0.09
@@ -2422,7 +2423,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -37, y: 364}
+  m_AnchoredPosition: {x: -12.9, y: 334.4}
   m_SizeDelta: {x: 1000, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1065248314

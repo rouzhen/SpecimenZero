@@ -113568,6 +113568,133 @@ PrefabInstance:
 --- !u!224 &4918710279145552476
 RectTransform:
   m_ObjectHideFlags: 0
+<<<<<<< HEAD:Assets/Scenes/Tutorial_Level.unity
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1852313395600982067, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Name
+      value: OverlayGameUI
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2197223522172898084, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+<<<<<<< Updated upstream
+=======
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.a
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.b
+      value: 0.23231757
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.g
+      value: 0.23231757
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201915140083600207, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Color.r
+      value: 0.2528302
+      objectReference: {fileID: 0}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: ff820a7657c62de4a8f73e575bf82dfd, type: 3}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: m_PlayOnAwake
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4796580890353456802, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+      propertyPath: OutputAudioMixerGroup
+      value: 
+      objectReference: {fileID: -4322859802079317291, guid: 17764624739e26c46afaa5cc68a915d8, type: 2}
+>>>>>>> Stashed changes
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
+=======
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -113584,6 +113711,7 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+>>>>>>> b3e0fcc3d6161cafdfdaa5687e7e55eb45293b82:Assets/Scenes/Legacy/Tutorial_Level.unity
 --- !u!1001 &6464119762633788273
 PrefabInstance:
   m_ObjectHideFlags: 0

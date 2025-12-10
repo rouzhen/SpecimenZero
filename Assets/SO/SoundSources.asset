@@ -14,23 +14,41 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Jumping: {fileID: 8300000, guid: 06396dd1f945b9a488c13f51689947e1, type: 3}
   Swapping: {fileID: 8300000, guid: e355d0c10640abd4c9106688ffab6dbc, type: 3}
-  Dying: {fileID: 8300000, guid: b69dfe1f224eeab45b2a9c02020ff846, type: 3}
+  Dying: {fileID: 8300000, guid: c4de831321b5949409d6439594718653, type: 3}
   Floating: {fileID: 8300000, guid: 392bec88187a3404d9c73194f42b1732, type: 3}
   Running: {fileID: 8300000, guid: f73f202435647f54fa30a9e03d74b964, type: 3}
   Pushing:
   - {fileID: 8300000, guid: 4bdc4a5fcc7ce46438c47c4344ab5082, type: 3}
-  KeyCollect: {fileID: 8300000, guid: 5a34378cd70f000479e422752ee03e62, type: 3}
+  SwapSFX: {fileID: 8300000, guid: 3dec82f5ab3cf154a99720b340e25f4e, type: 3}
+  KeyCollect: {fileID: 8300000, guid: caa42a0289f26bf4bafe6aa5b893f563, type: 3}
   KeyDrop: {fileID: 8300000, guid: bd497ff0248482b408b099dc8c5fa086, type: 3}
   DoorOpening: {fileID: 8300000, guid: 6508ee9fa84a769408ff372df18c611d, type: 3}
   DoorClosing: {fileID: 8300000, guid: e0fcb6dd7c078e346ad3f21324155df6, type: 3}
   ButtonPushed: {fileID: 8300000, guid: bcc5b87b5fc94e34d8ead3422ff15123, type: 3}
-  FogVanishing: {fileID: 8300000, guid: 2c66b07f2e3386d40be8c291d34667bb, type: 3}
-  MemoryTouched: {fileID: 8300000, guid: 79465cc31ea591c43b3cab8c034fcb62, type: 3}
+  FogVanishing: {fileID: 8300000, guid: 8184cdc678d28b3489c595a68db07cc8, type: 3}
+  MemoryTouched: {fileID: 8300000, guid: c923e0d890cb2fc4ab873fa3c8169c6d, type: 3}
   SpikeTrapFalling: {fileID: 8300000, guid: 1d2c3b8774e5550478316a9989755b12, type: 3}
-  MovingPlatform: {fileID: 8300000, guid: 2153045521191a5458a999c94402c8e9, type: 3}
+  MovingPlatform: {fileID: 8300000, guid: 42e66f6461cca9c4a8c55a9d0617923a, type: 3}
+  ButtonPressedSFX: {fileID: 8300000, guid: ea63c9a2f8080034e9bbf8e250d18020, type: 3}
+  LeverSFX: {fileID: 8300000, guid: 48cc6489e6a4f8f4cb8caf1909af4649, type: 3}
   UIInteraction: {fileID: 8300000, guid: 3a571b1703947df41ac8cb929c62b02c, type: 3}
   DialogueInteraction: {fileID: 8300000, guid: bc5fdc585a153584dbcec3c0dbd77feb, type: 3}
   LevelSelectBGM: {fileID: 8300000, guid: 0c9be4fd9a0be7e4cb7624237311dfa0, type: 3}
   InGameBGM: {fileID: 8300000, guid: 9c5c9a68febf7d740a04ccbfa894f8ce, type: 3}
   MainMenuBGM: {fileID: 8300000, guid: 9c5c9a68febf7d740a04ccbfa894f8ce, type: 3}
+  Stage1_1BGM: {fileID: 8300000, guid: 7a224fed0c2dd7443bc4ceca1f1ff10f, type: 3}
+  bgmPlaylist:
+  - {fileID: 8300000, guid: 7a224fed0c2dd7443bc4ceca1f1ff10f, type: 3}
+  - {fileID: 8300000, guid: 9c5c9a68febf7d740a04ccbfa894f8ce, type: 3}
+  - {fileID: 8300000, guid: dbf6c9f80c7aa074d9a40b7caeb5ac61, type: 3}
+  - {fileID: 8300000, guid: 2ee3a79ef625cdb4984a9f4488962377, type: 3}
+  - {fileID: 8300000, guid: f0b7624e37ac55846b70af3f1948c60a, type: 3}
+  - {fileID: 8300000, guid: c2589b811adfb8741943c4c490959fe3, type: 3}
+  - {fileID: 8300000, guid: a9f5014ea6db83a4d8d8b99fa80901ae, type: 3}
+  - {fileID: 8300000, guid: 0f02121e9e8ab524cb03eb1522ae9112, type: 3}
+  - {fileID: 8300000, guid: 6cd0948c39a5466408e5049bab13bfde, type: 3}
+  - {fileID: 8300000, guid: a60ae7735cac71e4a8003d57673e7962, type: 3}
+  - {fileID: 8300000, guid: cd59032b741cb1e4093f7b940185c601, type: 3}
+  - {fileID: 8300000, guid: 0f8bdf95f3e652b449df0e1df19fd53e, type: 3}
+  - {fileID: 8300000, guid: 677e6fce0a7733f4a89841ff91fa8aa6, type: 3}
   Explosion: {fileID: 8300000, guid: b408cb7aa2cc35649b447e798898a791, type: 3}

@@ -48,9 +48,6 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
-  - name: CameraSortingLayer
-    uniqueID: 2549667699
-    locked: 0
   - name: Background
     uniqueID: 314764283
     locked: 0
@@ -62,6 +59,9 @@ TagManager:
     locked: 0
   - name: Player_Obstacles
     uniqueID: 2472316399
+    locked: 0
+  - name: CSLT Effects
+    uniqueID: 3174476653
     locked: 0
   m_RenderingLayers:
   - Default

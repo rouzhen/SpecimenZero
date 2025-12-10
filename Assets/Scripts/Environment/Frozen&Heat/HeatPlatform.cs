@@ -1,5 +1,7 @@
 using UnityEngine;
 using System.Collections;
+using System.Collections.Generic;
+using UnityEngine.VFX;
 
 public class HeatPlatform : MonoBehaviour
 {
@@ -11,6 +13,9 @@ public class HeatPlatform : MonoBehaviour
     [Header("Effects")]
     [SerializeField] private float shakeIntensity = 0.05f;
     [SerializeField] private float blinkSpeed = 15f;
+
+    [SerializeField] private List<VisualEffect> steamVFXList;
+
 
     private bool hasFallen = false;
 
@@ -32,6 +37,22 @@ public class HeatPlatform : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Echo") && !hasFallen)
         {
+            if (!collision.gameObject.CompareTag("Echo") || hasFallen) return;
+
+            var rb = collision.gameObject.GetComponent<Rigidbody2D>();
+            if (rb == null) return;
+
+            bool hitFromTop = false;
+            foreach (var contact in collision.contacts)
+            {
+                if (contact.normal.y < -0.5f)
+                {
+                    hitFromTop = true;
+                    break;
+                }
+            }
+
+            if (!hitFromTop) return;
             StartCoroutine(CrumbleSequence());
         }
     }
@@ -71,5 +92,18 @@ public class HeatPlatform : MonoBehaviour
         // DISAPPEAR
         sr.enabled = false;
         tileCollider.enabled = false;
+
+        // STOP STEAM VFX 
+        if (steamVFXList != null && steamVFXList.Count > 0)
+        {
+
+            yield return new WaitForSeconds(0.1f);
+
+            foreach (var vfx in steamVFXList)
+            {
+                if (vfx != null)
+                    vfx.gameObject.SetActive(false); // hide completely
+            }
+        }
     }
 }

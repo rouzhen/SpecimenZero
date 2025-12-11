@@ -133,7 +133,7 @@ public class VoidMovement : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.layer != gameConstants.abstractLayer) return;
+        if ((gameConstants.abstractLayer.value & (1 << collision.gameObject.layer)) == 0) return;
         if (collision.CompareTag("Frozen"))
             frozenCount++;
         if (collision.CompareTag("Heated"))
@@ -142,7 +142,7 @@ public class VoidMovement : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D collision)
     {
-        if (collision.gameObject.layer != gameConstants.abstractLayer) return;
+        if ((gameConstants.abstractLayer.value & (1 << collision.gameObject.layer)) == 0) return;
         if (collision.CompareTag("Frozen"))
             frozenCount--;
         if (collision.CompareTag("Heated"))

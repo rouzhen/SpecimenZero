@@ -1241,11 +1241,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   lines:
-  - '0: "Yes, but without Void..."'
-  - '0: "I would''nt have made it this far"'
-  - '0: "Sometimes..."'
-  - '0: "We have to embrace our dark sides..."'
-  - '0: "Goodbye Professor..."'
+  - 'Echo: "Yes, but without Void..."'
+  - 'Echo: "I would''nt have made it this far"'
+  - 'Echo: "Sometimes..."'
+  - 'Echo: "We have to embrace our dark sides..."'
+  - 'Echo: "Goodbye Professor..."'
   background: {fileID: 4457835537561387818, guid: 23ae95feb6b4f6b42abb781ff1b1396e, type: 3}
   next: {fileID: 1612009587}
   ExitFunction:

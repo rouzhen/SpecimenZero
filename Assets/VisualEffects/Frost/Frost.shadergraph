@@ -23,6 +23,9 @@
         },
         {
             "m_Id": "502fb5a296fd4477a469f76c4b052bcb"
+        },
+        {
+            "m_Id": "01d3a09111a5411683d523cf15f4182d"
         }
     ],
     "m_Keywords": [],
@@ -465,6 +468,36 @@
             "m_Id": "4cadab048dc74753b80ffbb44e96b12c"
         }
     ]
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.Internal.Texture2DShaderProperty",
+    "m_ObjectId": "01d3a09111a5411683d523cf15f4182d",
+    "m_Guid": {
+        "m_GuidSerialized": "cfbe2b8b-e660-43ef-af68-3d307c1b3d98"
+    },
+    "m_Name": "NoiseTexture",
+    "m_DefaultRefNameVersion": 1,
+    "m_RefNameGeneratedByDisplayName": "NoiseTexture",
+    "m_DefaultReferenceName": "_NoiseTexture",
+    "m_OverrideReferenceName": "",
+    "m_GeneratePropertyBlock": true,
+    "m_UseCustomSlotLabel": false,
+    "m_CustomSlotLabel": "",
+    "m_DismissedVersion": 0,
+    "m_Precision": 0,
+    "overrideHLSLDeclaration": false,
+    "hlslDeclarationOverride": 0,
+    "m_Hidden": false,
+    "m_Value": {
+        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"c96646c24e337604abae198d0e7e8143\",\"type\":3}}",
+        "m_Guid": ""
+    },
+    "isMainTexture": false,
+    "useTilingAndOffset": false,
+    "m_Modifiable": true,
+    "m_DefaultType": 0
 }
 
 {
@@ -1066,8 +1099,8 @@
     "m_ObjectId": "435d241b279d4c76ab505dc47be90579",
     "m_Title": "VIGNETTE",
     "m_Position": {
-        "x": -696.9999389648438,
-        "y": -482.9998779296875
+        "x": -697.0,
+        "y": -482.9999084472656
     }
 }
 
@@ -2282,10 +2315,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -650.6337890625,
-            "y": 1181.39501953125,
-            "width": 0.0,
-            "height": 0.0
+            "x": -760.0000610351563,
+            "y": 1171.0,
+            "width": 149.0,
+            "height": 34.0001220703125
         }
     },
     "m_Slots": [
@@ -2582,6 +2615,9 @@
         },
         {
             "m_Id": "502fb5a296fd4477a469f76c4b052bcb"
+        },
+        {
+            "m_Id": "01d3a09111a5411683d523cf15f4182d"
         }
     ]
 }
@@ -2843,10 +2879,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -283.8261413574219,
-            "y": 1010.3871459960938,
-            "width": 0.0,
-            "height": 0.0
+            "x": -455.0,
+            "y": 1118.9998779296875,
+            "width": 154.99996948242188,
+            "height": 34.0
         }
     },
     "m_Slots": [

@@ -215,6 +215,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void Move(int dir)
     {
+        if (playerStatus.disableInput) return;
         // Debug.Log($"Dir value {dir}");
         var v = rb.linearVelocity;
         float targetVX = dir * gameConstants.PlayerMaxSpeedX;
@@ -255,8 +256,7 @@ public class PlayerMovement : MonoBehaviour
 
     public void MoveCheck(int value)
     {
-        if (playerStatus.disableInput)
-            return;
+        if (playerStatus.disableInput) return;
         dir = value;
         Facing(dir);
     }

@@ -13,7 +13,7 @@ public class PlayerActions : MonoBehaviour
             if (!playerStatus.voidMode)
             {
                 PlayerDieAnimation();
-                
+
             }
         }
     }
@@ -29,7 +29,8 @@ public class PlayerActions : MonoBehaviour
     public void DisableInput()
     {
         var rb = gameObject.GetComponent<Rigidbody2D>();
-        rb.bodyType = RigidbodyType2D.Static;
+        rb.linearVelocity = Vector2.zero;
+        // rb.bodyType = RigidbodyType2D.Static;
 
         playerStatus.disableInput = true;
     }

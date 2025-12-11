@@ -6,6 +6,7 @@ using UnityEngine.Rendering;
 
 public class ActionManager : MonoBehaviour
 {
+    public PlayerStatus ps;
     public UnityEvent<bool> jump;
     public UnityEvent<int> move;
     public UnityEvent<Vector2> fly;
@@ -15,6 +16,7 @@ public class ActionManager : MonoBehaviour
 
     public void OnJumpAction(InputAction.CallbackContext context)
     {
+        if (ps.disableInput) jump.Invoke(false);
         if (context.started)
             jump.Invoke(true);
         else if (context.canceled)
@@ -23,6 +25,7 @@ public class ActionManager : MonoBehaviour
 
     public void OnMoveAction(InputAction.CallbackContext context)
     {
+        if (ps.disableInput) move.Invoke(0);
         if (context.started || context.performed)
         {
             int dir = context.ReadValue<float>() > 0 ? 1 : -1;
@@ -36,6 +39,7 @@ public class ActionManager : MonoBehaviour
 
     public void OnVoidMoveAction(InputAction.CallbackContext context)
     {
+        if (ps.disableInput) fly.Invoke(Vector2.zero);
         if (context.started || context.performed)
         {
             Vector2 dir = context.ReadValue<Vector2>();
@@ -49,6 +53,7 @@ public class ActionManager : MonoBehaviour
 
     public void OnSwap(InputAction.CallbackContext context)
     {
+        if (ps.disableInput) return;
         if (context.started)
         {
             swap.Invoke();
@@ -56,6 +61,7 @@ public class ActionManager : MonoBehaviour
     }
     public void OnInteract(InputAction.CallbackContext context)
     {
+        if (ps.disableInput) return;
         if (context.started)
         {
             interact.Invoke();

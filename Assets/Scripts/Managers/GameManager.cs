@@ -78,7 +78,7 @@ public class GameManager : MonoBehaviour
 
     public void OnRestartGame()
     {
-        SoftResetPlayerStatus();
+        // SoftResetPlayerStatus();
         Time.timeScale = 1f;
 
         AudioListener.volume = isMuted ? 0f : 1f;
@@ -96,7 +96,7 @@ public class GameManager : MonoBehaviour
 
     public void onChangeScene()
     {
-        SoftResetPlayerStatus();
+        // SoftResetPlayerStatus();
 
         if (useFade)
             FadeScreen(nextSceneName);

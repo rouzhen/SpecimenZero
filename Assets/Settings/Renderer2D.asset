@@ -1,5 +1,40 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-4679139990052129156
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 647acbf17225bb04dae286cab7f0cf78, type: 3}
+  m_Name: FrostRendererFeature
+  m_EditorClassIdentifier: 
+  m_Active: 0
+  frostMaterial: {fileID: 2100000, guid: c879c502babcbbc4c89425855a551d5d, type: 2}
+  FrostAmount: 0.269
+--- !u!114 &-4594505753603401435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
+  m_Name: FrostFullScreen
+  m_EditorClassIdentifier: 
+  m_Active: 0
+  injectionPoint: 600
+  fetchColorBuffer: 1
+  requirements: 7
+  passMaterial: {fileID: 2100000, guid: ea687b22779243846a659918944be97b, type: 2}
+  passIndex: 0
+  bindDepthStencilAttachment: 0
+  m_Version: 1
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26,7 +61,8 @@ MonoBehaviour:
     probeVolumeBlendStatesCS: {fileID: 0}
   m_RendererFeatures:
   - {fileID: 34291705959882638}
-  m_RendererFeatureMap: 8e1f7bf81fd47900
+  - {fileID: -4594505753603401435}
+  m_RendererFeatureMap: 8e1f7bf81fd479002519fb1d5c093dc0
   m_UseNativeRenderPass: 0
   m_LayerMask:
     serializedVersion: 2
@@ -67,13 +103,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b00045f12942b46c698459096c89274e, type: 3}
-  m_Name: FullScreenPassRendererFeature
+  m_Name: FireFullScreen
   m_EditorClassIdentifier: 
-  m_Active: 1
+  m_Active: 0
   injectionPoint: 600
   fetchColorBuffer: 1
-  requirements: 0
-  passMaterial: {fileID: -876546973899608171, guid: f1640be22e864c84b808aa8c8a7a4b12, type: 3}
+  requirements: 7
+  passMaterial: {fileID: 2100000, guid: bf6f99d428f74cc428b734a12f41dc00, type: 2}
   passIndex: 0
   bindDepthStencilAttachment: 0
   m_Version: 1

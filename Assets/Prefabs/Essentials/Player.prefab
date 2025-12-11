@@ -21,8 +21,6 @@ GameObject:
   - component: {fileID: 6312378000408868383}
   - component: {fileID: 2072456590253387499}
   - component: {fileID: 7195898756420915679}
-  - component: {fileID: 2902727793361791207}
-  - component: {fileID: 3587389485154046530}
   m_Layer: 9
   m_Name: Void
   m_TagString: Void
@@ -346,44 +344,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
---- !u!114 &2902727793361791207
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900616979248140604}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06154565f362335419a7c31b09eaee52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _fadeTime: 0.5
-  _fullScreenHeatFeature: {fileID: 34291705959882638, guid: 424799608f7334c24bf367e4bbfa7f9a, type: 2}
-  _material: {fileID: 2100000, guid: bf6f99d428f74cc428b734a12f41dc00, type: 2}
-  targetTag: Heated
-  targetLayer:
-    serializedVersion: 2
-    m_Bits: 2048
-  _maxVoronoiIntensity: 1
-  _maxVignetteIntensity: 1
---- !u!114 &3587389485154046530
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1900616979248140604}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 162f43d54556d1a4790cb1cf1fd4bf03, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _fullScreenFrostFeature: {fileID: -4594505753603401435, guid: 424799608f7334c24bf367e4bbfa7f9a, type: 2}
-  targetTag: Frozen
-  targetLayer:
-    serializedVersion: 2
-    m_Bits: 2048
 --- !u!1 &3262310187282945659
 GameObject:
   m_ObjectHideFlags: 0
@@ -636,8 +596,6 @@ GameObject:
   - component: {fileID: 3100412620445334444}
   - component: {fileID: 2508098020227608354}
   - component: {fileID: 1969405575575367245}
-  - component: {fileID: 9113328124674937861}
-  - component: {fileID: 692424810011750309}
   m_Layer: 7
   m_Name: Echo
   m_TagString: Echo
@@ -960,44 +918,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   gameConstants: {fileID: 11400000, guid: eb51bfef2ee9abb4f966dcca063cf6ad, type: 2}
   playerStatus: {fileID: 11400000, guid: 4798490cc1277cc46bd9ce4a1aea9b2e, type: 2}
---- !u!114 &9113328124674937861
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3908085015472332551}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06154565f362335419a7c31b09eaee52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _fadeTime: 0.5
-  _fullScreenHeatFeature: {fileID: 34291705959882638, guid: 424799608f7334c24bf367e4bbfa7f9a, type: 2}
-  _material: {fileID: 2100000, guid: bf6f99d428f74cc428b734a12f41dc00, type: 2}
-  targetTag: Heated
-  targetLayer:
-    serializedVersion: 2
-    m_Bits: 2048
-  _maxVoronoiIntensity: 1
-  _maxVignetteIntensity: 1
---- !u!114 &692424810011750309
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3908085015472332551}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 162f43d54556d1a4790cb1cf1fd4bf03, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  _fullScreenFrostFeature: {fileID: -4594505753603401435, guid: 424799608f7334c24bf367e4bbfa7f9a, type: 2}
-  targetTag: Frozen
-  targetLayer:
-    serializedVersion: 2
-    m_Bits: 2048
 --- !u!1 &4777391585797347642
 GameObject:
   m_ObjectHideFlags: 0

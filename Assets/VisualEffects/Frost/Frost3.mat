@@ -41,7 +41,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _BreedFrequency: 0.61
+    - _BreedFrequency: 0
     - _Fullscreen_AlphaBlendOperation: 0
     - _Fullscreen_BlendMode: 2
     - _Fullscreen_ColorBlendOperation: 0
@@ -51,7 +51,7 @@ Material:
     - _Fullscreen_SrcAlphaBlend: 1
     - _Fullscreen_SrcColorBlend: 1
     - _VignettePower: 4.49
-    - _Vignetteintensity: 4
+    - _Vignetteintensity: 0
     m_Colors:
     - _Color: {r: 0.20681454, g: 1.153066, b: 2.087842, a: 0}
     - _NoiseTiling: {r: 1, g: 1, b: 0, a: 0}

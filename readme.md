@@ -86,6 +86,12 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
 
 ### Gameplay
 
+<p align="center">
+    <a href="https://www.youtube.com/watch?v=z-UMv24D7pI">
+    <img src="/Images/Thumnail.png" width="400">
+    </a>
+</p>
+
 - **Core loop:**  
   _Explore world → Swap forms to navigate → Solve Puzzles → Collect keycard → Reach exit in Echo form with keycard before the Void meter fills._
 
@@ -104,11 +110,9 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
   - Buttons, platforms, and hazards are strongly colour-coded to their effects.
   - Death fades the screen and instantly restarts the chamber for quick iteration.
 
-  <p align="center">
+<p align="center">
   <img src="/Images/Frozen.gif" width="400">
 </p>
-
-> **Gameplay video:** https://www.youtube.com/watch?v=IbuSTwOEULk
 
 ---
 

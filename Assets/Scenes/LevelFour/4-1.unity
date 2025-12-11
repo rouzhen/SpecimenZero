@@ -24812,7 +24812,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: crumbleDelay
-      value: 1.5
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -27102,7 +27106,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: crumbleDelay
-      value: 1.5
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -29944,7 +29952,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
       propertyPath: crumbleDelay
-      value: 1.5
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: shakeDuration
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

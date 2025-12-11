@@ -13,7 +13,7 @@ public class FullScreenFrostController : MonoBehaviour
 
     private void Start()
     {
-        // Start with the effect OFF
+        // Start with the effect OFF 
         if (_fullScreenFrostFeature != null)
             _fullScreenFrostFeature.SetActive(false);
     }

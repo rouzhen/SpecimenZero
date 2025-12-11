@@ -84,7 +84,10 @@ public class VoidMovement : MonoBehaviour
             playerStatus.temperature = math.max(0, playerStatus.temperature - gameConstants.restoreDeltaTemperaturePerSec * dt);
 
         if (inFrozen)
+        {
+            Debug.Log($"씨발먼데 {frozenCount}");
             playerStatus.temperature = math.min(0, playerStatus.temperature - gameConstants.frozenDeltaTemperaturePerSec * dt);
+        }
 
         if (inHeat)
             playerStatus.temperature = math.max(0, playerStatus.temperature + gameConstants.heatDeltaTemperaturePerSec * dt);
@@ -130,6 +133,7 @@ public class VoidMovement : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
+        if (collision.gameObject.layer != gameConstants.abstractLayer) return;
         if (collision.CompareTag("Frozen"))
             frozenCount++;
         if (collision.CompareTag("Heated"))
@@ -138,6 +142,7 @@ public class VoidMovement : MonoBehaviour
 
     void OnTriggerExit2D(Collider2D collision)
     {
+        if (collision.gameObject.layer != gameConstants.abstractLayer) return;
         if (collision.CompareTag("Frozen"))
             frozenCount--;
         if (collision.CompareTag("Heated"))

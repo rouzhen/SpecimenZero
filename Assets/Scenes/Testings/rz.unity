@@ -109398,40 +109398,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: b13c30900b2729b44b9cd67676d03abc, type: 3}
---- !u!1 &972510086 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 6625897458738161449, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
-  m_PrefabInstance: {fileID: 2093099882}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &972510087
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 972510086}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9044ef733a99ffa4aa7a986bb5e9a7f3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  FrostAmount: 0.5
-  EdgeSharpness: 10
-  minFrost: 0.25
-  maxFrost: 0.75
-  seethroughness: 0.1
-  distortion: 0
-  Frost: {fileID: 2800000, guid: 210743b88c99bcf45b28c3a4a4a3e178, type: 3}
-  FrostNormals: {fileID: 2800000, guid: 065247d136abaa042a330ab6a7b030fc, type: 3}
-  Shader: {fileID: 4800000, guid: db8aebe950ae3794aae5ed890f38549b, type: 3}
---- !u!124 &972510088
-Behaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 972510086}
-  m_Enabled: 1
 --- !u!1 &1007080794
 GameObject:
   m_ObjectHideFlags: 0
@@ -169334,13 +169300,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 6625897458738161449, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 972510088}
-    - targetCorrespondingSourceObject: {fileID: 6625897458738161449, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 972510087}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 1404b4ad9348e28478b4657288659f5c, type: 3}
 --- !u!1001 &2129385664
 PrefabInstance:

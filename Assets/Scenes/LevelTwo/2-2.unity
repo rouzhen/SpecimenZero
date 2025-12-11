@@ -9928,14 +9928,6 @@ CompositeCollider2D:
         Y: 80000000
       - X: -140000000
         Y: -170000000
-    - - X: 0
-        Y: 0
-      - X: 0
-        Y: 10000000
-      - X: 10000000
-        Y: 10000000
-      - X: 10000000
-        Y: 0
   m_CompositePaths:
     m_Paths:
     - - {x: 60.99997, y: -32}
@@ -9990,10 +9982,6 @@ CompositeCollider2D:
       - {x: -12, y: 7.0000296}
       - {x: -12.00003, y: 8}
       - {x: -14, y: 7.9999704}
-    - - {x: 1, y: 0.0000294}
-      - {x: 0, y: 0.0000294}
-      - {x: 0.0000294, y: 1}
-      - {x: 1, y: 0.9999706}
   m_VertexDistance: 0.0005
   m_OffsetDistance: 0.00005
   m_UseDelaunayMesh: 0
@@ -40465,6 +40453,16 @@ Tilemap:
       dummyAlignment: 0
       m_AllTileFlags: 1073741825
   - first: {x: -1, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: 0, z: 0}
     second:
       serializedVersion: 2
       m_TileIndex: 0
@@ -83926,7 +83924,7 @@ Tilemap:
       m_AllTileFlags: 1073741825
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 6563
+  - m_RefCount: 6564
     m_Data: {fileID: 11400000, guid: 26af661cce7972d4ba6c6a4cf516194b, type: 2}
   - m_RefCount: 0
     m_Data: {fileID: 0}
@@ -83971,7 +83969,7 @@ Tilemap:
   - m_RefCount: 43
     m_Data: {fileID: 11400000, guid: 24f33f6814801ac48b2ae59d05f4e5ae, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 6563
+  - m_RefCount: 6564
     m_Data: {fileID: 1729571656, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
   - m_RefCount: 0
     m_Data: {fileID: 0}
@@ -84014,7 +84012,7 @@ Tilemap:
   - m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileMatrixArray:
-  - m_RefCount: 6836
+  - m_RefCount: 6837
     m_Data:
       e00: 1
       e01: 0
@@ -84159,7 +84157,7 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 7380
+  - m_RefCount: 7381
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1

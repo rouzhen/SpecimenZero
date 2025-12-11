@@ -216,6 +216,26 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: steamVFXList.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1124411126}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[5]'
+      value: 
+      objectReference: {fileID: 512342019}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[6]'
+      value: 
+      objectReference: {fileID: 1607696558}
+    - target: {fileID: 6573067636313381860, guid: 5fbd6e3aea1724a4f8fed2b50b6a63de, type: 3}
+      propertyPath: 'steamVFXList.Array.data[7]'
+      value: 
+      objectReference: {fileID: 1050826088}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -13700,7 +13720,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 9
-      m_TileSpriteIndex: 19
+      m_TileSpriteIndex: 21
       m_TileMatrixIndex: 4
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -13710,7 +13730,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 7
-      m_TileSpriteIndex: 16
+      m_TileSpriteIndex: 19
       m_TileMatrixIndex: 1
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -13730,7 +13750,7 @@ Tilemap:
     second:
       serializedVersion: 2
       m_TileIndex: 11
-      m_TileSpriteIndex: 15
+      m_TileSpriteIndex: 16
       m_TileMatrixIndex: 3
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -59129,20 +59149,20 @@ Tilemap:
     m_Data: {fileID: 0}
   - m_RefCount: 0
     m_Data: {fileID: 0}
+  - m_RefCount: 0
+    m_Data: {fileID: 0}
   - m_RefCount: 1
     m_Data: {fileID: -1183529136, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
-  - m_RefCount: 1
-    m_Data: {fileID: 1993428367, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
   - m_RefCount: 49
     m_Data: {fileID: 1785424228, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
   - m_RefCount: 5021
     m_Data: {fileID: 1729571656, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
   - m_RefCount: 1
-    m_Data: {fileID: 2065133775, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
+    m_Data: {fileID: 1993428367, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
   - m_RefCount: 23
     m_Data: {fileID: 1904480631, guid: 224c8d34a69029f44a9feaeaae8ec766, type: 3}
-  - m_RefCount: 0
-    m_Data: {fileID: 0}
+  - m_RefCount: 1
+    m_Data: {fileID: 2065133775, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
   - m_RefCount: 1
     m_Data: {fileID: 359949681, guid: fb9a6bf657a302741be5cf74c7b2a42b, type: 3}
   - m_RefCount: 140

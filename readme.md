@@ -13,7 +13,7 @@ Specimen Zero is a single-player 2D puzzle-platformer where you play as **Echo**
 2D puzzle-platformer with dual-form character control
 
 <p align="center">
-  <img src="/Images/Platformer.gif" width="400">
+  <img src="/Images/Platformer-loop.gif" width="400">
 </p>
 
 ### Premise
@@ -30,7 +30,7 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
 - 4 Main Stages containing 5 substage each with increasing difficulty
 
 <p align="center">
-  <img src="/Images/Lever.gif" width="400">
+  <img src="/Images/Lever-loop.gif" width="400">
 </p>
 
 ---
@@ -79,7 +79,7 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
 - Manage the **Void meter**: spending too long in Void—or entering heated areas—will overfill the bar and instantly reset the stage.
 
 <p align="center">
-  <img src="/Images/Door.gif" width="400">
+  <img src="/Images/Door-loop.gif" width="400">
 </p>
 
 ---
@@ -111,7 +111,7 @@ Escape a compromised laboratory by switching between Echo (physical, interacts w
   - Death fades the screen and instantly restarts the chamber for quick iteration.
 
 <p align="center">
-  <img src="/Images/Frozen.gif" width="400">
+  <img src="/Images/Frozen-loop.gif" width="400">
 </p>
 
 ---
